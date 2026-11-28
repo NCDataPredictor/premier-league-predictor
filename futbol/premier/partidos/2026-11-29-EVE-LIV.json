@@ -30,16 +30,16 @@
   "clima": {
    "temperature": 9,
    "windSpeed": 4,
-   "windDirectionCardinal": "SW",
+   "windDirectionCardinal": "SSW",
    "iconCode": 11,
    "relativeHumidity": 84,
-   "precipChance": 31,
-   "precipitation": 0.1,
+   "precipChance": 39,
+   "precipitation": 0.2,
    "snow": 0,
-   "cloudCover": 40,
-   "description": "Few Showers",
+   "cloudCover": 69,
+   "description": "Showers",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-28T06:00:08Z",
+   "lastUpdated": "2026-11-28T15:00:03Z",
    "localizedKey": "weather_condition_light_rain",
    "defaultTitle": "Light Rain"
   }

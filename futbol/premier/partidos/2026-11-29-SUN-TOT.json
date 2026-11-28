@@ -28,20 +28,20 @@
    "penaltis": 12
   },
   "clima": {
-   "temperature": 8,
+   "temperature": 9,
    "windSpeed": 5,
    "windDirectionCardinal": "SW",
-   "iconCode": 30,
-   "relativeHumidity": 82,
-   "precipChance": 5,
+   "iconCode": 32,
+   "relativeHumidity": 79,
+   "precipChance": 4,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 35,
-   "description": "Partly Cloudy",
+   "cloudCover": 18,
+   "description": "Sunny",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-28T03:00:05Z",
-   "localizedKey": "weather_condition_partly_cloudy",
-   "defaultTitle": "Partly Cloudy"
+   "lastUpdated": "2026-11-28T15:00:05Z",
+   "localizedKey": "weather_condition_sunny",
+   "defaultTitle": "Sunny"
   }
  },
  "alineaciones": {
