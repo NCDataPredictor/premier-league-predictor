@@ -24,16 +24,16 @@
   "clima": {
    "temperature": 6,
    "windSpeed": 3,
-   "windDirectionCardinal": "NNW",
+   "windDirectionCardinal": "NW",
    "iconCode": 31,
-   "relativeHumidity": 86,
+   "relativeHumidity": 87,
    "precipChance": 6,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 7,
+   "cloudCover": 4,
    "description": "Clear",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-29T08:00:03Z",
+   "lastUpdated": "2026-11-29T20:00:03Z",
    "localizedKey": "weather_condition_clear",
    "defaultTitle": "Clear"
   }
@@ -46,6 +46,13 @@
    {
     "jugador": "LIV-1553105",
     "nombre": "Víctor Muñoz",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "LIV-956683",
+    "nombre": "Ryan Gravenberch",
     "motivo": "lesion",
     "regreso": "Doubtful",
     "p_juega": 0.5
@@ -65,13 +72,6 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "LIV-956683",
-    "nombre": "Ryan Gravenberch",
-    "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
-   },
-   {
     "jugador": "LIV-806552",
     "nombre": "Cody Gakpo",
     "motivo": "lesion",
@@ -88,10 +88,10 @@
   ],
   "SUN": [
    {
-    "jugador": "SUN-940446",
-    "nombre": "Brian Brobbey",
+    "jugador": "SUN-974268",
+    "nombre": "Daniel Ballard",
     "motivo": "lesion",
-    "regreso": "Late November 2026",
+    "regreso": "Mid December 2026",
     "p_juega": 0.0
    },
    {
@@ -109,10 +109,10 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "SUN-974268",
-    "nombre": "Daniel Ballard",
+    "jugador": "SUN-940446",
+    "nombre": "Brian Brobbey",
     "motivo": "lesion",
-    "regreso": "Mid December 2026",
+    "regreso": "Late November 2026",
     "p_juega": 0.0
    },
    {

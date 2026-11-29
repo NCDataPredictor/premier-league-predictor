@@ -36,10 +36,10 @@
    "precipChance": 8,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 37,
+   "cloudCover": 30,
    "description": "Partly Cloudy",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-29T08:00:05Z",
+   "lastUpdated": "2026-11-29T20:00:04Z",
    "localizedKey": "weather_condition_partly_cloudy",
    "defaultTitle": "Partly Cloudy"
   }

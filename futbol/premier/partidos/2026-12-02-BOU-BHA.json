@@ -50,6 +50,13 @@
  "bajas": {
   "BOU": [
    {
+    "jugador": "BOU-794253",
+    "nombre": "Justin Kluivert",
+    "motivo": "sancion",
+    "regreso": "Early December 2026",
+    "p_juega": 0.0
+   },
+   {
     "jugador": "BOU-1324871",
     "nombre": "Ben Gannon-Doak",
     "motivo": "lesion",
@@ -86,6 +93,27 @@
    }
   ],
   "BHA": [
+   {
+    "jugador": "BHA-613715",
+    "nombre": "Olivier Boscagli",
+    "motivo": "sancion",
+    "regreso": "Early December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BHA-201690",
+    "nombre": "Lewis Dunk",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "BHA-1413996",
+    "nombre": "Luka Vušković",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
    {
     "jugador": "BHA-1602352",
     "nombre": "Malick Junior Yalcouyé",

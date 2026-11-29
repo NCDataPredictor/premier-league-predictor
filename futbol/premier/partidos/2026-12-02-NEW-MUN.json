@@ -50,6 +50,13 @@
  "bajas": {
   "NEW": [
    {
+    "jugador": "NEW-1643770",
+    "nombre": "Sean Steur",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
+   {
     "jugador": "NEW-1438570",
     "nombre": "Ewen Jaouen",
     "motivo": "lesion",
@@ -65,6 +72,13 @@
    }
   ],
   "MUN": [
+   {
+    "jugador": "MUN-255610",
+    "nombre": "Harry Maguire",
+    "motivo": "sancion",
+    "regreso": "Early December 2026",
+    "p_juega": 0.0
+   },
    {
     "jugador": "MUN-1352713",
     "nombre": "Carlos Baleba",

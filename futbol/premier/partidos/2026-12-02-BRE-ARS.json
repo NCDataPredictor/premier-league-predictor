@@ -50,6 +50,13 @@
  "bajas": {
   "BRE": [
    {
+    "jugador": "BRE-184321",
+    "nombre": "Callum Wilson",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
+   {
     "jugador": "BRE-1157236",
     "nombre": "Yehor Yarmoliuk",
     "motivo": "lesion",
@@ -93,6 +100,13 @@
    }
   ],
   "ARS": [
+   {
+    "jugador": "ARS-654096",
+    "nombre": "Declan Rice",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
    {
     "jugador": "ARS-562727",
     "nombre": "David Raya",
