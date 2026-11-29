@@ -9,7 +9,7 @@
   "fecha": "2026-11-28",
   "hora_local": "15:00",
   "hora_bogota": "10:00",
-  "utc": "2026-11-28T15:00:00Z",
+  "utc": "2026-11-28T15:00:00.000Z",
   "local": "LEE",
   "visitante": "COV",
   "estadio": "Elland Road",
@@ -29,17 +29,17 @@
   },
   "clima": {
    "temperature": 6,
-   "windSpeed": 6,
-   "windDirectionCardinal": "SE",
+   "windSpeed": 7,
+   "windDirectionCardinal": "SSE",
    "iconCode": 12,
-   "relativeHumidity": 96,
+   "relativeHumidity": 95,
    "precipChance": 88,
-   "precipitation": 0.99,
+   "precipitation": 0.92,
    "snow": 0,
    "cloudCover": 100,
    "description": "Rain",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-27T18:00:02Z",
+   "lastUpdated": "2026-11-28T06:00:06Z",
    "localizedKey": "weather_condition_rain",
    "defaultTitle": "Rain"
   }
@@ -83,14 +83,14 @@
     "jugador": "COV-866688",
     "nombre": "Luke Woolfenden",
     "motivo": "lesion",
-    "regreso": "Late November 2026",
+    "regreso": "Early December 2026",
     "p_juega": 0.0
    },
    {
     "jugador": "COV-962000",
     "nombre": "Josh Eccles",
     "motivo": "lesion",
-    "regreso": "Late November 2026",
+    "regreso": "Mid December 2026",
     "p_juega": 0.0
    },
    {

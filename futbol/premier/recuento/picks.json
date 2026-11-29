@@ -1,4 +1,240 @@
 {
- "picks": {},
- "partidos": {}
+ "picks": {
+  "2026-11-28-IPS-AVL|equipo|partido|corners|9.5|under": {
+   "id": "2026-11-28-IPS-AVL",
+   "fecha": "2026-11-28",
+   "local": "IPS",
+   "visitante": "AVL",
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "corners",
+   "linea": 9.5,
+   "lado": "under",
+   "cuota": 1.83,
+   "casa": "Kambi (Unibet)",
+   "p": 0.572,
+   "p_modelo": 0.691,
+   "p_casa": 0.503,
+   "ev": 0.046,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 11,
+   "u": -1.0
+  },
+  "2026-11-28-LEE-COV|equipo|LEE|remates_puerta|5.5|under": {
+   "id": "2026-11-28-LEE-COV",
+   "fecha": "2026-11-28",
+   "local": "LEE",
+   "visitante": "COV",
+   "tipo": "equipo",
+   "jugador": "LEE",
+   "equipo": "LEE",
+   "stat": "remates_puerta",
+   "linea": 5.5,
+   "lado": "under",
+   "cuota": 2.08,
+   "casa": "Kambi (Unibet)",
+   "p": 0.539,
+   "p_modelo": 0.779,
+   "p_casa": 0.432,
+   "ev": 0.121,
+   "error_cuota": true,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 6,
+   "u": -1.0
+  },
+  "2026-11-28-LEE-COV|equipo|COV|remates|10.5|over": {
+   "id": "2026-11-28-LEE-COV",
+   "fecha": "2026-11-28",
+   "local": "LEE",
+   "visitante": "COV",
+   "tipo": "equipo",
+   "jugador": "COV",
+   "equipo": "COV",
+   "stat": "remates",
+   "linea": 10.5,
+   "lado": "over",
+   "cuota": 2.08,
+   "casa": "Kambi (Unibet)",
+   "p": 0.498,
+   "p_modelo": 0.502,
+   "p_casa": 0.432,
+   "ev": 0.035,
+   "error_cuota": true,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 8,
+   "u": -1.0
+  },
+  "2026-11-28-LEE-COV|equipo|LEE|corners|6.5|under": {
+   "id": "2026-11-28-LEE-COV",
+   "fecha": "2026-11-28",
+   "local": "LEE",
+   "visitante": "COV",
+   "tipo": "equipo",
+   "jugador": "LEE",
+   "equipo": "LEE",
+   "stat": "corners",
+   "linea": 6.5,
+   "lado": "under",
+   "cuota": 1.48,
+   "casa": "Kambi (Unibet)",
+   "p": 0.719,
+   "p_modelo": 0.861,
+   "p_casa": 0.621,
+   "ev": 0.064,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 9,
+   "u": -1.0
+  },
+  "2026-11-28-LEE-COV|equipo|COV|remates_puerta|2.5|over": {
+   "id": "2026-11-28-LEE-COV",
+   "fecha": "2026-11-28",
+   "local": "LEE",
+   "visitante": "COV",
+   "tipo": "equipo",
+   "jugador": "COV",
+   "equipo": "COV",
+   "stat": "remates_puerta",
+   "linea": 2.5,
+   "lado": "over",
+   "cuota": 1.64,
+   "casa": "Kambi (Unibet)",
+   "p": 0.643,
+   "p_modelo": 0.793,
+   "p_casa": 0.549,
+   "ev": 0.055,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 3,
+   "u": 0.64
+  },
+  "2026-11-28-LEE-COV|equipo|partido|corners|10.5|under": {
+   "id": "2026-11-28-LEE-COV",
+   "fecha": "2026-11-28",
+   "local": "LEE",
+   "visitante": "COV",
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "corners",
+   "linea": 10.5,
+   "lado": "under",
+   "cuota": 1.5,
+   "casa": "Kambi (Unibet)",
+   "p": 0.697,
+   "p_modelo": 0.845,
+   "p_casa": 0.615,
+   "ev": 0.046,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 12,
+   "u": -1.0
+  }
+ },
+ "partidos": {
+  "2026-11-27-NFO-CHE": {
+   "fecha": "2026-11-27",
+   "local": "NFO",
+   "visitante": "CHE",
+   "marcador": "3-2",
+   "resultado": 0,
+   "modelo": [
+    0.431,
+    0.292,
+    0.277
+   ],
+   "mercado": [
+    0.3987,
+    0.2799,
+    0.3214
+   ],
+   "pinnacle": [
+    0.3951751866743251,
+    0.28374497415278577,
+    0.3210798391728892
+   ],
+   "over25_modelo": 0.512,
+   "goles": 5
+  },
+  "2026-11-28-IPS-AVL": {
+   "fecha": "2026-11-28",
+   "local": "IPS",
+   "visitante": "AVL",
+   "marcador": "2-2",
+   "resultado": 1,
+   "modelo": [
+    0.299,
+    0.274,
+    0.427
+   ],
+   "mercado": [
+    0.271,
+    0.2499,
+    0.4791
+   ],
+   "pinnacle": [
+    0.26947647888492493,
+    0.25263419895461714,
+    0.47788932216045804
+   ],
+   "over25_modelo": 0.631,
+   "goles": 4
+  },
+  "2026-11-28-LEE-COV": {
+   "fecha": "2026-11-28",
+   "local": "LEE",
+   "visitante": "COV",
+   "marcador": "3-0",
+   "resultado": 0,
+   "modelo": [
+    0.603,
+    0.241,
+    0.157
+   ],
+   "mercado": [
+    0.641,
+    0.2097,
+    0.1493
+   ],
+   "pinnacle": [
+    0.6437699680511182,
+    0.20766773162939295,
+    0.14856230031948883
+   ],
+   "over25_modelo": 0.556,
+   "goles": 3
+  },
+  "2026-11-28-MUN-BRE": {
+   "fecha": "2026-11-28",
+   "local": "MUN",
+   "visitante": "BRE",
+   "marcador": "0-4",
+   "resultado": 2,
+   "modelo": [
+    0.422,
+    0.271,
+    0.307
+   ],
+   "mercado": [
+    0.4364,
+    0.2534,
+    0.3101
+   ],
+   "pinnacle": [
+    0.4351830531890398,
+    0.25673497582316374,
+    0.30808197098779644
+   ],
+   "over25_modelo": 0.621,
+   "goles": 4
+  }
+ }
 }

@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-02-HUL-NFO",
+ "fuente": "fotmob",
+ "fuente_id": "5795540",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 13,
+  "fecha": "2026-12-02",
+  "hora_local": "19:30",
+  "hora_bogota": "14:30",
+  "utc": "2026-12-02T19:30:00Z",
+  "local": "HUL",
+  "visitante": "NFO",
+  "estadio": "MKM Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": "Craig Pawson",
+  "arbitro_fotmob": {
+   "nombre": "Craig Pawson",
+   "partidos": 42,
+   "amarillas_pp": 3.55,
+   "liga_amarillas_pp": 3.87,
+   "faltas_pp": 22.24,
+   "rojas": 5,
+   "penaltis": 11
+  },
+  "clima": {
+   "temperature": 6,
+   "windSpeed": 3,
+   "windDirectionCardinal": "NW",
+   "iconCode": 31,
+   "relativeHumidity": 90,
+   "precipChance": 10,
+   "precipitation": 0,
+   "snow": 0,
+   "cloudCover": 16,
+   "description": "Clear",
+   "apiUsed": "forecast",
+   "lastUpdated": "2026-11-29T08:00:03Z",
+   "localizedKey": "weather_condition_clear",
+   "defaultTitle": "Clear"
+  }
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "HUL": [
+   {
+    "jugador": "HUL-956161",
+    "nombre": "Joe Gelhardt",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-1203512",
+    "nombre": "Tim Iroegbunam",
+    "motivo": "lesion",
+    "regreso": "Late February 2027",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-1331703",
+    "nombre": "Charlie Hughes",
+    "motivo": "lesion",
+    "regreso": "Late November 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-538112",
+    "nombre": "Matt Targett",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-1178514",
+    "nombre": "Eliot Matazo",
+    "motivo": "lesion",
+    "regreso": "Early February 2027",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-915102",
+    "nombre": "Hidemasa Morita",
+    "motivo": "lesion",
+    "regreso": "Late November 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-1515977",
+    "nombre": "Ilyas Ansah",
+    "motivo": "lesion",
+    "regreso": "Early December 2026",
+    "p_juega": 0.0
+   }
+  ],
+  "NFO": [
+   {
+    "jugador": "NFO-1622290",
+    "nombre": "Nicolò Savona",
+    "motivo": "lesion",
+    "regreso": "Early December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NFO-827315",
+    "nombre": "Nicolás Domínguez",
+    "motivo": "lesion",
+    "regreso": "Early January 2027",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

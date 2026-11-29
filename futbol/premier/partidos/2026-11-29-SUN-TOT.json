@@ -9,7 +9,7 @@
   "fecha": "2026-11-29",
   "hora_local": "14:05",
   "hora_bogota": "09:05",
-  "utc": "2026-11-29T14:05:00Z",
+  "utc": "2026-11-29T14:05:00.000Z",
   "local": "SUN",
   "visitante": "TOT",
   "estadio": "Stadium of Light",
@@ -28,18 +28,18 @@
    "penaltis": 12
   },
   "clima": {
-   "temperature": 8,
-   "windSpeed": 6,
+   "temperature": 9,
+   "windSpeed": 5,
    "windDirectionCardinal": "SW",
    "iconCode": 30,
    "relativeHumidity": 81,
-   "precipChance": 5,
+   "precipChance": 3,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 34,
+   "cloudCover": 41,
    "description": "Partly Cloudy",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-27T15:00:02Z",
+   "lastUpdated": "2026-11-29T07:00:06Z",
    "localizedKey": "weather_condition_partly_cloudy",
    "defaultTitle": "Partly Cloudy"
   }
@@ -86,6 +86,13 @@
    }
   ],
   "TOT": [
+   {
+    "jugador": "TOT-1386775",
+    "nombre": "Lucas Bergvall",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
    {
     "jugador": "TOT-683402",
     "nombre": "Tosin Adarabioyo",

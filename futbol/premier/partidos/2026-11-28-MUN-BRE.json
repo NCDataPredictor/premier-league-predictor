@@ -9,7 +9,7 @@
   "fecha": "2026-11-28",
   "hora_local": "15:00",
   "hora_bogota": "10:00",
-  "utc": "2026-11-28T15:00:00Z",
+  "utc": "2026-11-28T15:00:00.000Z",
   "local": "MUN",
   "visitante": "BRE",
   "estadio": "Old Trafford",
@@ -29,17 +29,17 @@
   },
   "clima": {
    "temperature": 9,
-   "windSpeed": 6,
+   "windSpeed": 7,
    "windDirectionCardinal": "SSE",
    "iconCode": 12,
-   "relativeHumidity": 87,
-   "precipChance": 99,
-   "precipitation": 1.72,
+   "relativeHumidity": 89,
+   "precipChance": 82,
+   "precipitation": 0.89,
    "snow": 0,
    "cloudCover": 100,
    "description": "Rain",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-27T18:00:02Z",
+   "lastUpdated": "2026-11-28T07:00:04Z",
    "localizedKey": "weather_condition_rain",
    "defaultTitle": "Rain"
   }
@@ -118,7 +118,7 @@
     "jugador": "BRE-1276312",
     "nombre": "Antoni Milambo",
     "motivo": "lesion",
-    "regreso": "Late November 2026",
+    "regreso": "Back in training",
     "p_juega": 0.0
    },
    {

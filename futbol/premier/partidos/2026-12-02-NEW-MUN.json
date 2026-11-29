@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-02-NEW-MUN",
+ "fuente": "fotmob",
+ "fuente_id": "5795543",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 13,
+  "fecha": "2026-12-02",
+  "hora_local": "20:15",
+  "hora_bogota": "15:15",
+  "utc": "2026-12-02T20:15:00Z",
+  "local": "NEW",
+  "visitante": "MUN",
+  "estadio": "St. James' Park",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": "Darren England",
+  "arbitro_fotmob": {
+   "nombre": "Darren England",
+   "partidos": 46,
+   "amarillas_pp": 4.17,
+   "liga_amarillas_pp": 3.87,
+   "faltas_pp": 22.26,
+   "rojas": 2,
+   "penaltis": 6
+  },
+  "clima": {
+   "temperature": 4,
+   "windSpeed": 3,
+   "windDirectionCardinal": "W",
+   "iconCode": 31,
+   "relativeHumidity": 88,
+   "precipChance": 5,
+   "precipitation": 0,
+   "snow": 0,
+   "cloudCover": 1,
+   "description": "Clear",
+   "apiUsed": "forecast",
+   "lastUpdated": "2026-11-29T09:00:04Z",
+   "localizedKey": "weather_condition_clear",
+   "defaultTitle": "Clear"
+  }
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "NEW": [
+   {
+    "jugador": "NEW-1438570",
+    "nombre": "Ewen Jaouen",
+    "motivo": "lesion",
+    "regreso": "Early December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NEW-535936",
+    "nombre": "Joelinton",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   }
+  ],
+  "MUN": [
+   {
+    "jugador": "MUN-1352713",
+    "nombre": "Carlos Baleba",
+    "motivo": "lesion",
+    "regreso": "Late November 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-1035614",
+    "nombre": "Manuel Ugarte",
+    "motivo": "lesion",
+    "regreso": "Early April 2027",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-1073977",
+    "nombre": "Benjamin Šeško",
+    "motivo": "lesion",
+    "regreso": "Early January 2027",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-696365",
+    "nombre": "Marcus Rashford",
+    "motivo": "lesion",
+    "regreso": "Back in training",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

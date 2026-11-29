@@ -9,7 +9,7 @@
   "fecha": "2026-11-29",
   "hora_local": "12:00",
   "hora_bogota": "07:00",
-  "utc": "2026-11-29T12:00:00Z",
+  "utc": "2026-11-29T12:00:00.000Z",
   "local": "EVE",
   "visitante": "LIV",
   "estadio": "Hill Dickinson Stadium",
@@ -29,19 +29,19 @@
   },
   "clima": {
    "temperature": 9,
-   "windSpeed": 4,
-   "windDirectionCardinal": "SW",
-   "iconCode": 34,
-   "relativeHumidity": 83,
-   "precipChance": 24,
+   "windSpeed": 5,
+   "windDirectionCardinal": "SSW",
+   "iconCode": 30,
+   "relativeHumidity": 79,
+   "precipChance": 11,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 27,
-   "description": "Mostly Sunny",
+   "cloudCover": 50,
+   "description": "Partly Cloudy",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-27T18:00:02Z",
-   "localizedKey": "weather_condition_sunny",
-   "defaultTitle": "Sunny"
+   "lastUpdated": "2026-11-29T07:00:05Z",
+   "localizedKey": "weather_condition_partly_cloudy",
+   "defaultTitle": "Partly Cloudy"
   }
  },
  "alineaciones": {
