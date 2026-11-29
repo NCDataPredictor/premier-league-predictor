@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-01-COV-IPS",
+ "fuente": "fotmob",
+ "fuente_id": "5795539",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 13,
+  "fecha": "2026-12-01",
+  "hora_local": "20:00",
+  "hora_bogota": "15:00",
+  "utc": "2026-12-01T20:00:00Z",
+  "local": "COV",
+  "visitante": "IPS",
+  "estadio": "Coventry Building Society Arena",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": "Andrew Kitchen",
+  "arbitro_fotmob": {
+   "nombre": "Andrew Kitchen"
+  },
+  "clima": {
+   "temperature": 14,
+   "windSpeed": 6,
+   "windDirectionCardinal": "SSW",
+   "iconCode": 11,
+   "relativeHumidity": 92,
+   "precipChance": 35,
+   "precipitation": 0.13,
+   "snow": 0,
+   "cloudCover": 100,
+   "description": "Light Rain",
+   "apiUsed": "forecast",
+   "lastUpdated": "2026-11-29T08:00:03Z",
+   "localizedKey": "weather_condition_light_rain",
+   "defaultTitle": "Light Rain"
+  }
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "COV": [
+   {
+    "jugador": "COV-1615927",
+    "nombre": "Caleb Yirenkyi",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "COV-1257648",
+    "nombre": "Aurèle Amenda",
+    "motivo": "lesion",
+    "regreso": "Early January 2027",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-866688",
+    "nombre": "Luke Woolfenden",
+    "motivo": "lesion",
+    "regreso": "Early December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-962000",
+    "nombre": "Josh Eccles",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-848268",
+    "nombre": "Haji Wright",
+    "motivo": "lesion",
+    "regreso": "Back in training",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-643717",
+    "nombre": "Taiwo Awoniyi",
+    "motivo": "lesion",
+    "regreso": "Late December 2026",
+    "p_juega": 0.0
+   }
+  ],
+  "IPS": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}
