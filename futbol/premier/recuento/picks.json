@@ -137,6 +137,52 @@
    "estado": "perdido",
    "real": 12,
    "u": -1.0
+  },
+  "2026-11-29-ARS-MCI|equipo|ARS|remates|13.5|under": {
+   "id": "2026-11-29-ARS-MCI",
+   "fecha": "2026-11-29",
+   "local": "ARS",
+   "visitante": "MCI",
+   "tipo": "equipo",
+   "jugador": "ARS",
+   "equipo": "ARS",
+   "stat": "remates",
+   "linea": 13.5,
+   "lado": "under",
+   "cuota": 1.79,
+   "casa": "Kambi (Unibet)",
+   "p": 0.586,
+   "p_modelo": 0.776,
+   "p_casa": 0.501,
+   "ev": 0.049,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 13,
+   "u": 0.79
+  },
+  "2026-11-29-EVE-LIV|equipo|EVE|tarjetas|2.5|under": {
+   "id": "2026-11-29-EVE-LIV",
+   "fecha": "2026-11-29",
+   "local": "EVE",
+   "visitante": "LIV",
+   "tipo": "equipo",
+   "jugador": "EVE",
+   "equipo": "EVE",
+   "stat": "tarjetas",
+   "linea": 2.5,
+   "lado": "under",
+   "cuota": 1.67,
+   "casa": "Kambi (Unibet)",
+   "p": 0.617,
+   "p_modelo": 0.767,
+   "p_casa": 0.55,
+   "ev": 0.03,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 2,
+   "u": 0.67
   }
  },
  "partidos": {
@@ -235,6 +281,150 @@
    ],
    "over25_modelo": 0.621,
    "goles": 4
+  },
+  "2026-11-29-ARS-MCI": {
+   "fecha": "2026-11-29",
+   "local": "ARS",
+   "visitante": "MCI",
+   "marcador": "2-2",
+   "resultado": 1,
+   "modelo": [
+    0.468,
+    0.28,
+    0.252
+   ],
+   "mercado": [
+    0.4832,
+    0.2553,
+    0.2615
+   ],
+   "pinnacle": [
+    0.487439733517521,
+    0.25526449202628076,
+    0.25729577445619817
+   ],
+   "over25_modelo": 0.532,
+   "goles": 4
+  },
+  "2026-11-29-BHA-NEW": {
+   "fecha": "2026-11-29",
+   "local": "BHA",
+   "visitante": "NEW",
+   "marcador": "0-1",
+   "resultado": 2,
+   "modelo": [
+    0.551,
+    0.249,
+    0.2
+   ],
+   "mercado": [
+    0.6165,
+    0.2107,
+    0.1728
+   ],
+   "pinnacle": [
+    0.6192473769932957,
+    0.2141964319533351,
+    0.1665561910533692
+   ],
+   "over25_modelo": 0.63,
+   "goles": 1
+  },
+  "2026-11-29-CRY-HUL": {
+   "fecha": "2026-11-29",
+   "local": "CRY",
+   "visitante": "HUL",
+   "marcador": "2-3",
+   "resultado": 2,
+   "modelo": [
+    0.468,
+    0.287,
+    0.245
+   ],
+   "mercado": [
+    0.4926,
+    0.2592,
+    0.2483
+   ],
+   "pinnacle": [
+    0.48712562516384483,
+    0.265583560020836,
+    0.24729081481531923
+   ],
+   "over25_modelo": 0.504,
+   "goles": 5
+  },
+  "2026-11-29-EVE-LIV": {
+   "fecha": "2026-11-29",
+   "local": "EVE",
+   "visitante": "LIV",
+   "marcador": "1-1",
+   "resultado": 1,
+   "modelo": [
+    0.198,
+    0.246,
+    0.556
+   ],
+   "mercado": [
+    0.2077,
+    0.2411,
+    0.5511
+   ],
+   "pinnacle": [
+    0.2061278058311852,
+    0.24341725814235435,
+    0.5504549360264605
+   ],
+   "over25_modelo": 0.61,
+   "goles": 2
+  },
+  "2026-11-29-FUL-BOU": {
+   "fecha": "2026-11-29",
+   "local": "FUL",
+   "visitante": "BOU",
+   "marcador": "1-2",
+   "resultado": 2,
+   "modelo": [
+    0.315,
+    0.298,
+    0.387
+   ],
+   "mercado": [
+    0.3369,
+    0.2771,
+    0.386
+   ],
+   "pinnacle": [
+    0.33380039049041,
+    0.28073963477661656,
+    0.38545997473297344
+   ],
+   "over25_modelo": 0.491,
+   "goles": 3
+  },
+  "2026-11-29-SUN-TOT": {
+   "fecha": "2026-11-29",
+   "local": "SUN",
+   "visitante": "TOT",
+   "marcador": "0-2",
+   "resultado": 2,
+   "modelo": [
+    0.206,
+    0.292,
+    0.502
+   ],
+   "mercado": [
+    0.2319,
+    0.2736,
+    0.4945
+   ],
+   "pinnacle": [
+    0.22397591912310752,
+    0.27868268097788956,
+    0.49734139989900294
+   ],
+   "over25_modelo": 0.449,
+   "goles": 2
   }
  }
 }
