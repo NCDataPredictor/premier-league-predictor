@@ -28,18 +28,18 @@
    "penaltis": 6
   },
   "clima": {
-   "temperature": 4,
+   "temperature": 3,
    "windSpeed": 3,
    "windDirectionCardinal": "W",
    "iconCode": 31,
-   "relativeHumidity": 88,
-   "precipChance": 5,
+   "relativeHumidity": 91,
+   "precipChance": 6,
    "precipitation": 0,
    "snow": 0,
    "cloudCover": 1,
    "description": "Clear",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-29T09:00:04Z",
+   "lastUpdated": "2026-11-29T21:00:05Z",
    "localizedKey": "weather_condition_clear",
    "defaultTitle": "Clear"
   }
@@ -72,13 +72,6 @@
    }
   ],
   "MUN": [
-   {
-    "jugador": "MUN-255610",
-    "nombre": "Harry Maguire",
-    "motivo": "sancion",
-    "regreso": "Early December 2026",
-    "p_juega": 0.0
-   },
    {
     "jugador": "MUN-1352713",
     "nombre": "Carlos Baleba",

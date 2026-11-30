@@ -29,17 +29,17 @@
   },
   "clima": {
    "temperature": 6,
-   "windSpeed": 5,
-   "windDirectionCardinal": "N",
-   "iconCode": 33,
-   "relativeHumidity": 89,
-   "precipChance": 24,
+   "windSpeed": 3,
+   "windDirectionCardinal": "NNW",
+   "iconCode": 31,
+   "relativeHumidity": 90,
+   "precipChance": 8,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 28,
-   "description": "Mostly Clear",
+   "cloudCover": 4,
+   "description": "Clear",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-29T10:00:05Z",
+   "lastUpdated": "2026-11-29T22:00:03Z",
    "localizedKey": "weather_condition_clear",
    "defaultTitle": "Clear"
   }
@@ -64,11 +64,11 @@
     "p_juega": 0.5
    },
    {
-    "jugador": "BOU-1460534",
-    "nombre": "Junior Kroupi",
+    "jugador": "BOU-1027447",
+    "nombre": "Julián Araujo",
     "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
+    "regreso": "Late November 2026",
+    "p_juega": 0.0
    },
    {
     "jugador": "BOU-1158512",
@@ -83,33 +83,12 @@
     "motivo": "lesion",
     "regreso": "Early February 2027",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "BOU-1027447",
-    "nombre": "Julián Araujo",
-    "motivo": "lesion",
-    "regreso": "Late November 2026",
-    "p_juega": 0.0
    }
   ],
   "BHA": [
    {
-    "jugador": "BHA-613715",
-    "nombre": "Olivier Boscagli",
-    "motivo": "sancion",
-    "regreso": "Early December 2026",
-    "p_juega": 0.0
-   },
-   {
     "jugador": "BHA-201690",
     "nombre": "Lewis Dunk",
-    "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
-   },
-   {
-    "jugador": "BHA-1413996",
-    "nombre": "Luka Vušković",
     "motivo": "lesion",
     "regreso": "Doubtful",
     "p_juega": 0.5
@@ -119,13 +98,6 @@
     "nombre": "Malick Junior Yalcouyé",
     "motivo": "lesion",
     "regreso": "Early January 2027",
-    "p_juega": 0.0
-   },
-   {
-    "jugador": "BHA-1782648",
-    "nombre": "Zadok Yohanna",
-    "motivo": "lesion",
-    "regreso": "Unknown",
     "p_juega": 0.0
    },
    {
@@ -148,6 +120,13 @@
     "motivo": "lesion",
     "regreso": "Doubtful",
     "p_juega": 0.5
+   },
+   {
+    "jugador": "BHA-1782648",
+    "nombre": "Zadok Yohanna",
+    "motivo": "lesion",
+    "regreso": "Unknown",
+    "p_juega": 0.0
    }
   ]
  },

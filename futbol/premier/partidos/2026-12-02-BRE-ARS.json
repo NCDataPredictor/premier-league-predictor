@@ -29,19 +29,19 @@
   },
   "clima": {
    "temperature": 7,
-   "windSpeed": 4,
-   "windDirectionCardinal": "N",
-   "iconCode": 11,
-   "relativeHumidity": 87,
-   "precipChance": 40,
-   "precipitation": 0.2,
+   "windSpeed": 3,
+   "windDirectionCardinal": "NNW",
+   "iconCode": 31,
+   "relativeHumidity": 84,
+   "precipChance": 11,
+   "precipitation": 0,
    "snow": 0,
-   "cloudCover": 50,
-   "description": "Showers",
+   "cloudCover": 8,
+   "description": "Clear",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-29T09:00:03Z",
-   "localizedKey": "weather_condition_light_rain",
-   "defaultTitle": "Light Rain"
+   "lastUpdated": "2026-11-29T21:00:05Z",
+   "localizedKey": "weather_condition_clear",
+   "defaultTitle": "Clear"
   }
  },
  "alineaciones": {
@@ -50,18 +50,18 @@
  "bajas": {
   "BRE": [
    {
-    "jugador": "BRE-184321",
-    "nombre": "Callum Wilson",
-    "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
-   },
-   {
     "jugador": "BRE-1157236",
     "nombre": "Yehor Yarmoliuk",
     "motivo": "lesion",
     "regreso": "Doubtful",
     "p_juega": 0.5
+   },
+   {
+    "jugador": "BRE-1276312",
+    "nombre": "Antoni Milambo",
+    "motivo": "lesion",
+    "regreso": "Back in training",
+    "p_juega": 0.0
    },
    {
     "jugador": "BRE-1002039",
@@ -85,11 +85,11 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "BRE-1276312",
-    "nombre": "Antoni Milambo",
+    "jugador": "BRE-184321",
+    "nombre": "Callum Wilson",
     "motivo": "lesion",
-    "regreso": "Back in training",
-    "p_juega": 0.0
+    "regreso": "Doubtful",
+    "p_juega": 0.5
    },
    {
     "jugador": "BRE-1302005",
@@ -103,13 +103,6 @@
    {
     "jugador": "ARS-654096",
     "nombre": "Declan Rice",
-    "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
-   },
-   {
-    "jugador": "ARS-562727",
-    "nombre": "David Raya",
     "motivo": "lesion",
     "regreso": "Doubtful",
     "p_juega": 0.5
