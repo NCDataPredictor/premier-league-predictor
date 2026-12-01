@@ -28,7 +28,7 @@
    "penaltis": 12
   },
   "clima": {
-   "temperature": 5,
+   "temperature": 4,
    "windSpeed": 1,
    "windDirectionCardinal": "N",
    "iconCode": 31,
@@ -36,10 +36,10 @@
    "precipChance": 7,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 2,
+   "cloudCover": 0,
    "description": "Clear",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-30T20:00:03Z",
+   "lastUpdated": "2026-12-01T02:00:04Z",
    "localizedKey": "weather_condition_clear",
    "defaultTitle": "Clear"
   }

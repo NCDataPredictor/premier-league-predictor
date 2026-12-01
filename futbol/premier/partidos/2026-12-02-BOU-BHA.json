@@ -20,26 +20,26 @@
   "arbitro": "Tony Harrington",
   "arbitro_fotmob": {
    "nombre": "Tony Harrington",
-   "partidos": 29,
+   "partidos": 28,
    "amarillas_pp": 3.86,
    "liga_amarillas_pp": 3.88,
    "faltas_pp": 21,
    "rojas": 5,
-   "penaltis": 8
+   "penaltis": 7
   },
   "clima": {
    "temperature": 8,
    "windSpeed": 4,
    "windDirectionCardinal": "N",
    "iconCode": 11,
-   "relativeHumidity": 97,
-   "precipChance": 47,
+   "relativeHumidity": 99,
+   "precipChance": 56,
    "precipitation": 0.7,
    "snow": 0,
-   "cloudCover": 75,
+   "cloudCover": 80,
    "description": "Showers",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-30T21:00:03Z",
+   "lastUpdated": "2026-12-01T03:00:02Z",
    "localizedKey": "weather_condition_light_rain",
    "defaultTitle": "Light Rain"
   }
