@@ -22,24 +22,24 @@
    "nombre": "Darren England",
    "partidos": 46,
    "amarillas_pp": 4.17,
-   "liga_amarillas_pp": 3.87,
+   "liga_amarillas_pp": 3.88,
    "faltas_pp": 22.26,
    "rojas": 2,
    "penaltis": 6
   },
   "clima": {
    "temperature": 3,
-   "windSpeed": 3,
-   "windDirectionCardinal": "W",
+   "windSpeed": 2,
+   "windDirectionCardinal": "WNW",
    "iconCode": 31,
-   "relativeHumidity": 91,
-   "precipChance": 6,
+   "relativeHumidity": 92,
+   "precipChance": 8,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 1,
+   "cloudCover": 5,
    "description": "Clear",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-29T21:00:05Z",
+   "lastUpdated": "2026-11-30T21:00:03Z",
    "localizedKey": "weather_condition_clear",
    "defaultTitle": "Clear"
   }
@@ -49,6 +49,13 @@
  },
  "bajas": {
   "NEW": [
+   {
+    "jugador": "NEW-1444231",
+    "nombre": "Matias Fernandez-Pardo",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
    {
     "jugador": "NEW-1643770",
     "nombre": "Sean Steur",
@@ -60,8 +67,8 @@
     "jugador": "NEW-1438570",
     "nombre": "Ewen Jaouen",
     "motivo": "lesion",
-    "regreso": "Early December 2026",
-    "p_juega": 0.0
+    "regreso": "Doubtful",
+    "p_juega": 0.5
    },
    {
     "jugador": "NEW-535936",
@@ -72,6 +79,13 @@
    }
   ],
   "MUN": [
+   {
+    "jugador": "MUN-775539",
+    "nombre": "Noussair Mazraoui",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
    {
     "jugador": "MUN-1352713",
     "nombre": "Carlos Baleba",

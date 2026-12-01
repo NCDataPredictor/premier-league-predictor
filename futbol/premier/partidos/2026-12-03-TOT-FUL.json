@@ -22,26 +22,26 @@
    "nombre": "Paul Tierney",
    "partidos": 18,
    "amarillas_pp": 3.56,
-   "liga_amarillas_pp": 3.87,
+   "liga_amarillas_pp": 3.88,
    "faltas_pp": 21.44,
    "rojas": 2,
    "penaltis": 1
   },
   "clima": {
-   "temperature": 5,
-   "windSpeed": 2,
-   "windDirectionCardinal": "NE",
-   "iconCode": 29,
-   "relativeHumidity": 90,
-   "precipChance": 8,
+   "temperature": 9,
+   "windSpeed": 3,
+   "windDirectionCardinal": "ENE",
+   "iconCode": 26,
+   "relativeHumidity": 92,
+   "precipChance": 20,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 30,
-   "description": "Partly Cloudy",
+   "cloudCover": 84,
+   "description": "Cloudy",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-29T20:00:04Z",
-   "localizedKey": "weather_condition_partly_cloudy",
-   "defaultTitle": "Partly Cloudy"
+   "lastUpdated": "2026-11-30T20:00:03Z",
+   "localizedKey": "weather_condition_cloudy",
+   "defaultTitle": "Cloudy"
   }
  },
  "alineaciones": {
@@ -88,8 +88,8 @@
     "jugador": "TOT-976506",
     "nombre": "Mykhaylo Mudryk",
     "motivo": "lesion",
-    "regreso": "Early December 2026",
-    "p_juega": 0.0
+    "regreso": "Doubtful",
+    "p_juega": 0.5
    },
    {
     "jugador": "TOT-1341387",
@@ -101,10 +101,17 @@
   ],
   "FUL": [
    {
-    "jugador": "FUL-503659",
-    "nombre": "Joachim Andersen",
+    "jugador": "FUL-1113790",
+    "nombre": "Oscar Bobb",
     "motivo": "lesion",
-    "regreso": "Mid December 2026",
+    "regreso": "Early January 2027",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-889534",
+    "nombre": "Emile Smith Rowe",
+    "motivo": "lesion",
+    "regreso": "Late November 2026",
     "p_juega": 0.0
    },
    {
@@ -115,11 +122,11 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "FUL-889534",
-    "nombre": "Emile Smith Rowe",
+    "jugador": "FUL-503659",
+    "nombre": "Joachim Andersen",
     "motivo": "lesion",
-    "regreso": "Late November 2026",
-    "p_juega": 0.0
+    "regreso": "Doubtful",
+    "p_juega": 0.5
    }
   ]
  },
