@@ -12,16 +12,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install numpy
-      - run: python -m futbol.datos.espn premier --dias 6
+      - run: python -m futbol.datos.espn premier --comparar --dias 12 --hasta 2026-11-30
       - run: |
+          python -m futbol.datos.espn premier --dias 6
           python -m futbol.recuento premier
           git status --short
-          python - <<'P'
-          import json
-          h = json.load(open("futbol/premier/historico/espn_2026-27.json"))
-          p = h[-1]; print(json.dumps({k: p[k] for k in p if k not in ("jugadores",)}, ensure_ascii=False)[:2500])
-          for t, js in p["jugadores"].items():
-              for j in js[:14]: print(t, j)
-          r = json.load(open("docs/premier/data/recuento.json")); print(json.dumps(r.get("resumen"), ensure_ascii=False))
-          for x in r.get("picks", [])[:30]: print(x)
-          P

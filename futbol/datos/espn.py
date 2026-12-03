@@ -29,7 +29,9 @@ sys.path.insert(0, RAIZ)
 from futbol.datos.fotmob import codigo  # noqa: E402
 from futbol.modelo.contexto import nombre_derbi  # noqa: E402
 
-LIGAS = {"premier": ("eng.1", "premier"), "serie_a": ("ita.1", "serie-a"), "champions": ("uefa.champions", "champions")}
+# liga → (slug de ESPN, carpeta de la web, "competicion" en el histórico)
+LIGAS = {"premier": ("eng.1", "premier", "liga"), "serie_a": ("ita.1", "serie-a", "liga"),
+         "champions": ("uefa.champions", "champions", "Champions League")}
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/131.0.0.0 Safari/537.36")
@@ -110,7 +112,7 @@ class Plantillas:
 
 
 # ---------------------------------------------------------------------------------------------- normalizar
-def normalizar(s, ev, liga, plant, jornada=None):
+def normalizar(s, ev, liga, plant, jornada=None, competicion="liga"):
     comp = ev["competitions"][0]
     eqs = {c["homeAway"]: c for c in comp["competitors"]}
     L, V = codigo(eqs["home"]["team"]["displayName"]), codigo(eqs["away"]["team"]["displayName"])
@@ -209,7 +211,7 @@ def normalizar(s, ev, liga, plant, jornada=None):
         jugadores[inf["t"]].append(j)
 
     return {"id": f"{fecha}-{L}-{V}", "fuente": "espn", "fuente_id": str(ev["id"]), "liga": liga,
-            "temporada": _temporada(utc), "jornada": jornada, "fecha": fecha, "competicion": "liga",
+            "temporada": _temporada(utc), "jornada": jornada, "fecha": fecha, "competicion": competicion,
             "local": L, "visitante": V, "arbitro": None, "derbi": bool(nombre_derbi(L, V)),
             "equipos": equipos, "eventos": eventos, "jugadores": jugadores, "cambios": cambios}
 
@@ -234,12 +236,37 @@ def _jornadas(web):
     return out
 
 
+def _resultados(web, ps):
+    """Suma los partidos de ESPN a docs/<web>/data/resultados.json (con él la web liquida "Mis picks"); la jornada lo
+    rehace entero desde el histórico, pero el recuento no simula y sin esto los partidos nuevos no aparecerían."""
+    f = os.path.join(RAIZ, "docs", web, "data", "resultados.json")
+    r = _cargar(f, None)
+    if not isinstance(r, dict) or not ps:
+        return
+    try:
+        from futbol.build_site_futbol import STATS_RESULTADO
+    except Exception:  # noqa: BLE001
+        STATS_RESULTADO = ("goles", "corners", "amarillas", "rojas", "remates", "remates_puerta", "faltas", "offsides")
+    jug = r.setdefault("partidos", {})
+    antes = len(jug)
+    for p in ps:
+        if p["id"] not in jug:
+            jug[p["id"]] = {"local": p["local"], "visitante": p["visitante"],
+                            "equipos": {t: {k: v for k, v in e.items() if k in STATS_RESULTADO} for t, e in p["equipos"].items()}}
+    if len(jug) > antes:
+        r["actualizado"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+        with open(f, "w", encoding="utf-8") as fh:
+            json.dump(r, fh, ensure_ascii=False, separators=(",", ":"))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("liga", choices=sorted(LIGAS))
     ap.add_argument("--dias", type=int, default=4, help="días hacia atrás a revisar (incluye hoy)")
+    ap.add_argument("--hasta", help="último día a revisar (AAAA-MM-DD, UTC); por defecto hoy")
+    ap.add_argument("--comparar", action="store_true", help="no escribe: compara con los partidos que ya trae FotMob")
     a = ap.parse_args()
-    slug, web = LIGAS[a.liga]
+    slug, web, competicion = LIGAS[a.liga]
     dir_h = os.path.join(RAIZ, "futbol", a.liga, "historico")
     os.makedirs(dir_h, exist_ok=True)
 
@@ -253,10 +280,12 @@ def main():
         elif not os.path.basename(f).startswith("ejemplo_"):
             otros.extend(d)
     ya = {p["id"] for p in otros}
+    por_id = {p["id"]: p for p in otros}
     plant = Plantillas(otros)
     jornadas = _jornadas(web)
 
-    hoy = datetime.now(timezone.utc)
+    hoy = datetime.fromisoformat(a.hasta + "T12:00:00+00:00") if a.hasta else datetime.now(timezone.utc)
+    dif = []
     nuevos = 0
     for i in range(a.dias - 1, -1, -1):
         dia = (hoy - timedelta(days=i)).strftime("%Y%m%d")
@@ -274,12 +303,39 @@ def main():
             eqs = {c["homeAway"]: c for c in comp["competitors"]}
             fecha = ev["date"][:10]
             pid = f'{fecha}-{codigo(eqs["home"]["team"]["displayName"])}-{codigo(eqs["away"]["team"]["displayName"])}'
+            if a.comparar:
+                if pid not in por_id:
+                    print(f"{pid}: no está en FotMob")
+                    continue
+                h = normalizar(_get(f"{BASE}/{slug}/summary?event={ev['id']}"), ev, a.liga, plant)
+                time.sleep(PAUSA)
+                fm = por_id[pid]
+                for t in (h["local"], h["visitante"]):
+                    for k in ("goles", "corners", "amarillas", "rojas", "faltas", "remates", "remates_puerta", "offsides"):
+                        x, y = fm["equipos"][t].get(k), h["equipos"][t].get(k)
+                        dif.append((k, x, y))
+                        if x != y:
+                            print(f"{pid} {t} {k}: FotMob {x} · ESPN {y}")
+                jf = {_norm(j["nombre"]): j for js in fm["jugadores"].values() for j in js}
+                for js in h["jugadores"].values():
+                    for j in js:
+                        o = jf.get(_norm(j["nombre"]))
+                        if not o:
+                            if j["jugo"]:
+                                print(f"{pid} jugador sin pareja: {j['nombre']}")
+                            continue
+                        for k in ("remates", "remates_puerta", "faltas_cometidas", "atajadas"):
+                            if k in o and k in j:
+                                dif.append(("j_" + k, o[k], j[k]))
+                        if o["id"] != j["id"]:
+                            print(f"{pid} id distinto {j['nombre']}: {o['id']} {j['id']}")
+                continue
             if pid in ya or pid in propios:
                 continue
             try:
                 s = _get(f"{BASE}/{slug}/summary?event={ev['id']}")
                 time.sleep(PAUSA)
-                h = normalizar(s, ev, a.liga, plant, jornadas.get(pid))
+                h = normalizar(s, ev, a.liga, plant, jornadas.get(pid), competicion)
             except Exception as e:  # noqa: BLE001
                 print(f"::warning::ESPN {pid} ({ev['id']}): {e}")
                 continue
@@ -290,6 +346,18 @@ def main():
             print(f"{h['id']}: {eq[h['local']]['goles']}-{eq[h['visitante']]['goles']} · jornada {h['jornada']} · "
                   f"{sum(len(js) for js in h['jugadores'].values())} jugadores ({sin_fm} sin id de FotMob)")
 
+    if a.comparar:
+        from collections import defaultdict
+        c = defaultdict(lambda: [0, 0, 0.0])
+        for k, x, y in dif:
+            if x is None or y is None:
+                continue
+            c[k][0] += 1
+            c[k][1] += x == y
+            c[k][2] += abs(x - y)
+        for k, (n, ig, d) in sorted(c.items()):
+            print(f"{k}: {ig}/{n} iguales, diferencia media {d / n:.2f}")
+        return
     # lo que ya trae otra fuente (FotMob) sale del archivo de ESPN
     por_temp = {}
     for p in propios.values():
@@ -302,6 +370,7 @@ def main():
         ps.sort(key=lambda p: (p["fecha"], p["id"]))
         with open(os.path.join(dir_h, f"espn_{temp}.json"), "w", encoding="utf-8") as fh:
             json.dump(ps, fh, ensure_ascii=False, separators=(",", ":"))
+    _resultados(web, [p for ps in por_temp.values() for p in ps])
     print(f"ESPN {a.liga}: {nuevos} partidos nuevos; {sum(len(v) for v in por_temp.values())} en historico/espn_*.json")
 
 
