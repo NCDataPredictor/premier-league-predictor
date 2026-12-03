@@ -20,11 +20,13 @@ def get(url, name):
 S = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 C = "https://sports.core.api.espn.com/v2/sports/soccer/leagues"
 hoy = datetime.now(timezone.utc)
-rng = f"{(hoy - timedelta(days=1)):%Y%m%d}-{(hoy + timedelta(days=12)):%Y%m%d}"
 for slug in ("eng.1", "ita.1", "uefa.champions"):
-    sb = get(f"{S}/{slug}/scoreboard?dates={rng}", f"{slug}_scoreboard")
+    evs = []
+    for i in range(-1, 12):
+        dia = f"{hoy + timedelta(days=i):%Y%m%d}"
+        sb = get(f"{S}/{slug}/scoreboard?dates={dia}", f"{slug}_sb_{dia}")
+        evs += (sb or {}).get("events") or []
     get(f"{S}/{slug}/scoreboard", f"{slug}_scoreboard_def")
-    evs = (sb or {}).get("events") or []
     # resúmenes: en vivo/hoy y 2 futuros
     vivos = [e for e in evs if e["status"]["type"]["state"] != "pre"][:3]
     futuros = [e for e in evs if e["status"]["type"]["state"] == "pre"][:3]
