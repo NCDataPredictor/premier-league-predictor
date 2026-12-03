@@ -3,6 +3,9 @@
 Lo corre .github/workflows/avisos.yml en cada push a main que cambie docs/<liga>/data/index.json:
     python -m futbol.avisos_futbol --before <sha de main antes del push>
 Compara el index.json de antes y el de ahora y manda:
+  · (29-nov) Ya no manda "Jornada N lista" (AVISO_JORNADA = False): en su lugar, la víspera de cada día con partidos
+    (5-7 pm Bogotá) .github/workflows/aviso-dia.yml corre `python -m futbol.avisos_futbol --manana` y avisa los
+    partidos de mañana con sus horas y picks. Un aviso por día (idempotency_key por fecha).
   · "Jornada N lista": cuando aparece una jornada nueva o la jornada pasa a tener picks (se cargaron las cuotas).
   · "Alineaciones confirmadas": por cada partido cuyos dos equipos pasan a alineación oficial.
 A todos los suscritos del sitio salvo quien desactivó esta liga (tag premier = 0): NBA, Serie A, Premier y
@@ -14,14 +17,17 @@ import hashlib
 import json
 import os
 import subprocess
+import time
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONF = os.path.join(RAIZ, "docs", "push.json")
 # Cada liga con su tag, su emoji en el título y su ícono (docs/<web>/icons/icon-192.png): así se distingue el aviso
 # de un vistazo. Para una liga nueva: una entrada más aquí + su ícono.
 LIGAS = {"premier": {"tag": "premier", "nombre": "Premier League", "emoji": "🦁"}}
+
+AVISO_JORNADA = False   # 29-nov: Nicolas prefiere un aviso por día de partidos (ver aviso_manana)
 
 
 def _cargar(path, default):
@@ -57,9 +63,31 @@ def enviar(tag, titulo, texto, url, ident, icono=None):
                                  headers={"Content-Type": "application/json", "Authorization": f"Key {key}"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
-            print(f"Enviado: {titulo} → {r.read().decode()[:200]}")
+            resp = r.read().decode()
+        print(f"Enviado: {titulo} → {resp[:200]}")
+        _entregas(app, key, titulo, resp)
     except Exception as e:  # no debe tumbar la acción
-        print(f"No se pudo enviar «{titulo}»: {e} {e.read().decode(errors='replace')[:300] if hasattr(e, 'read') else ''}")
+        print(f"::warning::No se pudo enviar «{titulo}»: {e} {e.read().decode(errors='replace')[:300] if hasattr(e, 'read') else ''}")
+
+
+def _entregas(app, key, titulo, resp):
+    """Deja en el log a cuántos celulares llegó (OneSignal acepta el envío aunque nadie tenga el tag de la liga)."""
+    try:
+        d = json.loads(resp)
+        if not d.get("id") or d.get("errors"):
+            print(f"::warning::«{titulo}» no tiene destinatarios: {d.get('errors')}. ¿Alguien activó los avisos de esta liga en la web?")
+            return
+        time.sleep(8)
+        req = urllib.request.Request(f"https://api.onesignal.com/notifications/{d['id']}?app_id={app}",
+                                     headers={"Authorization": f"Key {key}"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            n = json.loads(r.read().decode())
+        ok, total = n.get("successful"), n.get("recipients") or ((n.get("successful") or 0) + (n.get("failed") or 0) + (n.get("errored") or 0))
+        print(f"  Entregas: {ok} de {total} (fallidas {n.get('failed')}, con error {n.get('errored')}, pendientes {n.get('remaining')})")
+        if not total:
+            print(f"::warning::«{titulo}» salió a 0 celulares: nadie tiene activados los avisos de esta liga.")
+    except Exception as e:
+        print(f"  (no se pudo leer el recuento de entregas: {e})")
 
 
 def avisos(web, antes, ahora):
@@ -68,7 +96,7 @@ def avisos(web, antes, ahora):
     out = []
     pa, pb = {p["id"]: p for p in antes.get("partidos", [])}, {p["id"]: p for p in ahora.get("partidos", [])}
     jornadas = sorted({p.get("jornada") for p in pb.values() if p.get("jornada") is not None})
-    for j in jornadas:
+    for j in (jornadas if AVISO_JORNADA else []):
         ids = [i for i, p in pb.items() if p.get("jornada") == j]
         n_ahora = sum(pb[i].get("n_picks", 0) for i in ids)
         n_antes = sum((pa.get(i) or {}).get("n_picks", 0) for i in ids)
@@ -86,14 +114,68 @@ def avisos(web, antes, ahora):
     return out
 
 
+DIAS_SEM = ("lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo")
+BOGOTA = timezone(timedelta(hours=-5))   # Colombia no cambia de hora
+VENTANA_MANANA = (17, 20)                # se manda entre 5:00 y 7:59 pm de Bogotá (los cron de GitHub se atrasan)
+
+
+def _hora12(hhmm):
+    h, m = (int(x) for x in hhmm.split(":"))
+    return f"{h % 12 or 12}:{m:02d} {'am' if h < 12 else 'pm'}"
+
+
+def aviso_manana(web, idx, ahora_utc):
+    """(titulo, texto, ident) con los partidos de mañana (fecha de Bogotá), o None si mañana no hay partidos."""
+    cfg = LIGAS[web]
+    hoy = ahora_utc.astimezone(BOGOTA).date()
+    manana = hoy + timedelta(days=1)
+    ps = sorted((p for p in idx.get("partidos", []) if p.get("fecha") == manana.isoformat()),
+                key=lambda p: p.get("hora_bogota") or "")
+    if not ps:
+        return None
+    n_picks = sum(p.get("n_picks") or 0 for p in ps)
+    # ¿cuándo salen los picks de los que aún no los tienen? (Serie A: picks_salen; Premier/Champions: picks_desde)
+    salen = sorted({p.get("picks_salen") or p.get("picks_desde") for p in ps if not p.get("n_picks")} - {None})
+    salen = [t for t in salen if datetime.fromisoformat(t.replace("Z", "+00:00")) > ahora_utc]
+    partidos = " · ".join(f"{p['local']}–{p['visitante']} {_hora12(p['hora_bogota'])}" if p.get("hora_bogota")
+                          else f"{p['local']}–{p['visitante']}" for p in ps)
+    if n_picks:
+        cola = f"{n_picks} picks con valor"
+    elif salen:
+        t = datetime.fromisoformat(salen[0].replace("Z", "+00:00")).astimezone(BOGOTA)
+        cola = "picks " + ("hoy" if t.date() == hoy else "mañana") + f" desde las {_hora12(t.strftime('%H:%M'))}"
+    else:
+        cola = "sin picks con valor por ahora"
+    n = len(ps)
+    titulo = f"{cfg['emoji']} {cfg['nombre']} · Mañana {DIAS_SEM[manana.weekday()]} {manana.day}: {n} partido{'s' if n != 1 else ''}"
+    texto = f"{partidos} (hora Bogotá) · {cola}"
+    return titulo, texto, f"{web}-dia-{manana.isoformat()}"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--before")
     ap.add_argument("--test")
+    ap.add_argument("--manana", action="store_true", help="aviso de la víspera con los partidos de mañana")
+    ap.add_argument("--forzar", action="store_true", help="con --manana: mandar aunque no sea de 5 a 8 pm en Bogotá")
     a = ap.parse_args()
     site = _cargar(CONF, {}).get("site", "https://ncdatapredictor.pages.dev/")
     if a.test is not None:
         enviar("premier", "🦁 Premier League · NCData Predictor", a.test or "Prueba: así te llegará un aviso de la Premier League.", site + "premier/", "prueba-" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S"), site + "premier/icons/icon-192.png")
+        return
+    if a.manana:
+        ahora = datetime.now(timezone.utc)
+        h = ahora.astimezone(BOGOTA).hour
+        if not a.forzar and not (VENTANA_MANANA[0] <= h < VENTANA_MANANA[1]):
+            print(f"Son las {h}:xx en Bogotá: el aviso de mañana solo sale de {VENTANA_MANANA[0]} a {VENTANA_MANANA[1]} h.")
+            return
+        for web, cfg in LIGAS.items():
+            av = aviso_manana(web, _cargar(os.path.join(RAIZ, "docs", web, "data", "index.json"), {}), ahora)
+            if not av:
+                print(f"{cfg['nombre']}: mañana no hay partidos.")
+                continue
+            titulo, texto, ident = av
+            enviar(cfg["tag"], titulo, texto, site + web + "/", ident, site + web + "/icons/icon-192.png")
         return
     for web, cfg in LIGAS.items():
         rel = f"docs/{web}/data/index.json"
