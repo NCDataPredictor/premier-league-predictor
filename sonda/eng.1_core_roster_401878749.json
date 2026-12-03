@@ -1,0 +1,10 @@
+{
+ "$ref": "http://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/events/401878749/competitions/401878749/competitors/367/roster?lang=en&region=us",
+ "entries": [],
+ "competition": {
+  "$ref": "http://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/events/401878749/competitions/401878749?lang=en&region=us"
+ },
+ "team": {
+  "$ref": "http://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2026/teams/367?lang=en&region=us"
+ }
+}

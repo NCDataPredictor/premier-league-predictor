@@ -1,0 +1,10 @@
+{
+ "$ref": "http://sports.core.api.espn.com/v2/sports/soccer/leagues/uefa.champions/events/401915290/competitions/401915290/competitors/510/roster?lang=en&region=us",
+ "entries": [],
+ "competition": {
+  "$ref": "http://sports.core.api.espn.com/v2/sports/soccer/leagues/uefa.champions/events/401915290/competitions/401915290?lang=en&region=us"
+ },
+ "team": {
+  "$ref": "http://sports.core.api.espn.com/v2/sports/soccer/leagues/uefa.champions/seasons/2026/teams/510?lang=en&region=us"
+ }
+}
