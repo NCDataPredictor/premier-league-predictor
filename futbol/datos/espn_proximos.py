@@ -10,8 +10,8 @@ jornada sigue simulando los partidos nuevos y el aviso "Alineaciones confirmadas
 
 Lo que ESPN no trae (comprobado el 3-dic-2026): bajas (su endpoint de lesiones sale vacío en fútbol), árbitro antes
 del partido y clima. No se inventan: si el archivo del partido ya existía (bajado de FotMob antes del bloqueo), se
-conservan su árbitro y su clima; si no, quedan vacíos. Bajas: la Premier las toma de FPL (fpl_bajas.py); las ligas
-sin otra fuente quedan sin bajas (no se reusan las de FotMob, que se irían quedando viejas).
+conservan su árbitro y su clima; si no, quedan vacíos. Bajas: la Premier las toma de FPL (fpl_bajas.py); en las ligas
+sin otra fuente, los partidos que ya se habían bajado de FotMob conservan sus bajas y los nuevos quedan sin bajas.
 
 ESPN no da el número de jornada: se cuenta por equipo. Cada partido nuevo es la jornada siguiente a la última conocida
 de sus dos equipos (histórico + partidos/ + páginas publicadas), la mayor de las dos. Un partido aplazado que se juega
@@ -237,8 +237,10 @@ def proximos(liga, dias=10, jornada=None):
             for k in ("cuotas", "props"):
                 if viejo.get(k):
                     out[k] = viejo[k]
-            if bajas is None and viejo.get("fuente") == "espn" and viejo.get("bajas"):
-                out["bajas"] = viejo["bajas"]      # FPL falló esta vez: las de la corrida anterior (de horas)
+            if bajas is None and viejo.get("bajas"):
+                # sin fuente de bajas (o FPL falló esta vez): las que ya tenía el partido, de FotMob antes del bloqueo
+                # o de la corrida anterior. Solo para partidos ya bajados: los nuevos quedan sin bajas.
+                out["bajas"] = viejo["bajas"]
             # lo que solo trae FotMob (árbitro con sus promedios, clima) se conserva si ya estaba
             ctx = viejo.get("contexto") or {}
             for k in ("arbitro", "arbitro_fotmob", "clima"):
