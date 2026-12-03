@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-02T12:23Z",
+ "actualizado": "2026-12-03T02:17Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -758,24 +758,24 @@
    "derbi": null,
    "arbitro": "Paul Tierney",
    "1x2": [
-    0.593,
-    0.241,
-    0.166
+    0.592,
+    0.242,
+    0.165
    ],
-   "goles": 3.11,
-   "over25": 0.598,
-   "ambos": 0.605,
-   "corners": 11.46,
-   "amarillas": 4.73,
+   "goles": 3.09,
+   "over25": 0.59,
+   "ambos": 0.6,
+   "corners": 11.44,
+   "amarillas": 4.74,
    "marcador": [
-    "2-1",
-    0.112
+    "1-1",
+    0.11
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-02T12:20Z",
+   "cuotas_capturadas": "2026-12-03T02:17Z",
    "alineacion": {
     "TOT": "prevista (últimos 10)",
     "FUL": "prevista (últimos 10)"
