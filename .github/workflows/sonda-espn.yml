@@ -18,8 +18,13 @@ jobs:
               g("https://www.fotmob.com/api/data/leagues?id=47"); print("fotmob OK")
           except Exception as e: print("fotmob", e)
           for lg in ["eng.1", "ita.1", "uefa.champions"]:
-              sb = g(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/scoreboard?dates=20261129-20261203")
-              evs = sb.get("events", [])
+              evs = []
+              for dd in ["20261129", "20261130", "20261201", "20261202", "20261203"]:
+                  try:
+                      evs += g(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/scoreboard?dates={dd}").get("events", [])
+                  except Exception as ex: print(lg, dd, ex)
+              try: print("sin fecha", len(g(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/scoreboard").get("events", [])))
+              except Exception as ex: print("sin fecha", ex)
               print("==", lg, len(evs))
               for e in evs:
                   c = e["competitions"][0]
