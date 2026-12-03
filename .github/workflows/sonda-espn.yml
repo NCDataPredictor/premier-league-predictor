@@ -1,0 +1,39 @@
+name: Sonda ESPN (temporal)
+on:
+  push:
+    branches: [claude/project-thread-ekmzyz]
+    paths: [.github/workflows/sonda-espn.yml]
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sonda
+        shell: python
+        run: |
+          import json, urllib.request
+          def g(u):
+              r = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+              with urllib.request.urlopen(r, timeout=30) as f: return json.load(f)
+          try:
+              g("https://www.fotmob.com/api/data/leagues?id=47"); print("fotmob OK")
+          except Exception as e: print("fotmob", e)
+          for lg in ["eng.1", "ita.1", "uefa.champions"]:
+              sb = g(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/scoreboard?dates=20261129-20261203")
+              evs = sb.get("events", [])
+              print("==", lg, len(evs))
+              for e in evs:
+                  c = e["competitions"][0]
+                  print(e["id"], e["date"], e["status"]["type"]["name"], [(t["homeAway"], t["team"]["displayName"], t["team"].get("abbreviation"), t.get("score")) for t in c["competitors"]], (c.get("season") or e.get("season")), e.get("week"))
+              fin = [e for e in evs if e["status"]["type"]["completed"]]
+              if not fin: continue
+              s = g(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/summary?event={fin[0]['id']}")
+              print("keys", list(s.keys()))
+              for t in s["boxscore"]["teams"]:
+                  print(t["team"]["displayName"], {x["name"]: x.get("displayValue") for x in t.get("statistics", [])})
+              for ro in s.get("rosters", []):
+                  print("roster", ro["team"]["displayName"], len(ro.get("roster", [])))
+                  for p in ro.get("roster", [])[:3]:
+                      print(json.dumps({k: p.get(k) for k in ["starter","subbedIn","subbedOut","jersey","position","formationPlace"]}), p["athlete"]["displayName"], {x["name"]: x.get("value") for x in p.get("stats", [])})
+              print("keyEvents", [(k.get("type",{}).get("text"), k.get("clock",{}).get("displayValue"), (k.get("team") or {}).get("displayName"), [a["athlete"]["displayName"] for a in k.get("participants",[])]) for k in s.get("keyEvents", [])][:40])
+              print("gameInfo", json.dumps(s.get("gameInfo"))[:500])
+              print("header season", json.dumps(s.get("header",{}).get("season")), s.get("header",{}).get("week"))
