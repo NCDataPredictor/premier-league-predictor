@@ -21,7 +21,8 @@
    "suplente_oro": false,
    "estado": "perdido",
    "real": 11,
-   "u": -1.0
+   "u": -1.0,
+   "jornada": 12
   },
   "2026-11-28-LEE-COV|equipo|LEE|remates_puerta|5.5|under": {
    "id": "2026-11-28-LEE-COV",
@@ -44,7 +45,8 @@
    "suplente_oro": false,
    "estado": "perdido",
    "real": 6,
-   "u": -1.0
+   "u": -1.0,
+   "jornada": 12
   },
   "2026-11-28-LEE-COV|equipo|COV|remates|10.5|over": {
    "id": "2026-11-28-LEE-COV",
@@ -67,7 +69,8 @@
    "suplente_oro": false,
    "estado": "perdido",
    "real": 8,
-   "u": -1.0
+   "u": -1.0,
+   "jornada": 12
   },
   "2026-11-28-LEE-COV|equipo|LEE|corners|6.5|under": {
    "id": "2026-11-28-LEE-COV",
@@ -90,7 +93,8 @@
    "suplente_oro": false,
    "estado": "perdido",
    "real": 9,
-   "u": -1.0
+   "u": -1.0,
+   "jornada": 12
   },
   "2026-11-28-LEE-COV|equipo|COV|remates_puerta|2.5|over": {
    "id": "2026-11-28-LEE-COV",
@@ -113,7 +117,8 @@
    "suplente_oro": false,
    "estado": "ganado",
    "real": 3,
-   "u": 0.64
+   "u": 0.64,
+   "jornada": 12
   },
   "2026-11-28-LEE-COV|equipo|partido|corners|10.5|under": {
    "id": "2026-11-28-LEE-COV",
@@ -136,7 +141,8 @@
    "suplente_oro": false,
    "estado": "perdido",
    "real": 12,
-   "u": -1.0
+   "u": -1.0,
+   "jornada": 12
   },
   "2026-11-29-ARS-MCI|equipo|ARS|remates|13.5|under": {
    "id": "2026-11-29-ARS-MCI",
@@ -159,7 +165,8 @@
    "suplente_oro": false,
    "estado": "ganado",
    "real": 13,
-   "u": 0.79
+   "u": 0.79,
+   "jornada": 12
   },
   "2026-11-29-EVE-LIV|equipo|EVE|tarjetas|2.5|under": {
    "id": "2026-11-29-EVE-LIV",
@@ -182,7 +189,8 @@
    "suplente_oro": false,
    "estado": "ganado",
    "real": 2,
-   "u": 0.67
+   "u": 0.67,
+   "jornada": 12
   }
  },
  "partidos": {
@@ -208,7 +216,9 @@
     0.3210798391728892
    ],
    "over25_modelo": 0.512,
-   "goles": 5
+   "goles": 5,
+   "id": "2026-11-27-NFO-CHE",
+   "jornada": 12
   },
   "2026-11-28-IPS-AVL": {
    "fecha": "2026-11-28",
@@ -232,7 +242,9 @@
     0.47788932216045804
    ],
    "over25_modelo": 0.631,
-   "goles": 4
+   "goles": 4,
+   "id": "2026-11-28-IPS-AVL",
+   "jornada": 12
   },
   "2026-11-28-LEE-COV": {
    "fecha": "2026-11-28",
@@ -256,7 +268,9 @@
     0.14856230031948883
    ],
    "over25_modelo": 0.556,
-   "goles": 3
+   "goles": 3,
+   "id": "2026-11-28-LEE-COV",
+   "jornada": 12
   },
   "2026-11-28-MUN-BRE": {
    "fecha": "2026-11-28",
@@ -280,7 +294,9 @@
     0.30808197098779644
    ],
    "over25_modelo": 0.621,
-   "goles": 4
+   "goles": 4,
+   "id": "2026-11-28-MUN-BRE",
+   "jornada": 12
   },
   "2026-11-29-ARS-MCI": {
    "fecha": "2026-11-29",
@@ -304,7 +320,9 @@
     0.25729577445619817
    ],
    "over25_modelo": 0.532,
-   "goles": 4
+   "goles": 4,
+   "id": "2026-11-29-ARS-MCI",
+   "jornada": 12
   },
   "2026-11-29-BHA-NEW": {
    "fecha": "2026-11-29",
@@ -328,7 +346,9 @@
     0.1665561910533692
    ],
    "over25_modelo": 0.63,
-   "goles": 1
+   "goles": 1,
+   "id": "2026-11-29-BHA-NEW",
+   "jornada": 12
   },
   "2026-11-29-CRY-HUL": {
    "fecha": "2026-11-29",
@@ -352,7 +372,9 @@
     0.24729081481531923
    ],
    "over25_modelo": 0.504,
-   "goles": 5
+   "goles": 5,
+   "id": "2026-11-29-CRY-HUL",
+   "jornada": 12
   },
   "2026-11-29-EVE-LIV": {
    "fecha": "2026-11-29",
@@ -376,7 +398,9 @@
     0.5504549360264605
    ],
    "over25_modelo": 0.61,
-   "goles": 2
+   "goles": 2,
+   "id": "2026-11-29-EVE-LIV",
+   "jornada": 12
   },
   "2026-11-29-FUL-BOU": {
    "fecha": "2026-11-29",
@@ -400,7 +424,9 @@
     0.38545997473297344
    ],
    "over25_modelo": 0.491,
-   "goles": 3
+   "goles": 3,
+   "id": "2026-11-29-FUL-BOU",
+   "jornada": 12
   },
   "2026-11-29-SUN-TOT": {
    "fecha": "2026-11-29",
@@ -424,7 +450,9 @@
     0.49734139989900294
    ],
    "over25_modelo": 0.449,
-   "goles": 2
+   "goles": 2,
+   "id": "2026-11-29-SUN-TOT",
+   "jornada": 12
   }
  }
 }
