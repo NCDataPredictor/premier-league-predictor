@@ -40,13 +40,13 @@ def _utc(s):
 
 
 def partidos():
-    """Partidos por jugar según futbol/<LIGA>/partidos: [(id, utc, fuente_id)]."""
+    """Partidos por jugar según futbol/<LIGA>/partidos: [(id, utc, (fuente, fuente_id))]."""
     out = []
     for f in glob.glob(os.path.join(RAIZ, "futbol", LIGA, "partidos", "*.json")):
         try:
             with open(f, encoding="utf-8") as fh:
                 d = json.load(fh)
-            out.append((d["id"], _utc(d["match"]["utc"]), str(d["fuente_id"])))
+            out.append((d["id"], _utc(d["match"]["utc"]), (d.get("fuente") or "fotmob", str(d["fuente_id"]))))
         except (OSError, ValueError, KeyError):
             continue
     return sorted(out, key=lambda x: x[1])
@@ -69,8 +69,13 @@ def ya_oficiales():
             if p.get("alineacion") and all(v == "oficial" for v in p["alineacion"].values())}
 
 
-def alineacion_oficial(fuente_id):
-    """True si FotMob ya trae los titulares oficiales de los dos equipos."""
+def alineacion_oficial(fuente):
+    """True si la fuente del partido ya trae los titulares oficiales de los dos equipos.
+    Desde el 2-dic-2026 FotMob responde 401 a los scripts y los partidos nuevos vienen de ESPN ("fuente": "espn")."""
+    origen, fuente_id = fuente
+    if origen == "espn":
+        from futbol.datos import espn_proximos
+        return espn_proximos.alineacion_oficial(LIGA, fuente_id)
     d = fotmob._get(f"{fotmob.BASE}/matchDetails?matchId={fuente_id}")
     lu = (d.get("content") or {}).get("lineup") or {}
     return lu.get("lineupType") == "standard" and all((lu.get(k) or {}).get("starters") for k in ("homeTeam", "awayTeam"))
@@ -117,8 +122,10 @@ def main():
                     continue
                 try:
                     ok = alineacion_oficial(fid)
-                except Exception as e:  # FotMob caído un rato: se reintenta en la próxima vuelta
-                    print(f"{pid}: FotMob no respondió ({e})")
+                except Exception as e:  # fuente caída un rato: se reintenta en la próxima vuelta
+                    print(f"{pid}: {fid[0]} no respondió ({e})")
+                    if getattr(e, "code", None) in (401, 403) or isinstance(e, ImportError):
+                        hechos.add(pid)   # bloqueado (FotMob 401) o sin módulo de ESPN: no insistir con este partido
                     continue
                 print(f"{ahora:%H:%M} UTC · {pid} ({utc:%H:%M} UTC): {'alineaciones oficiales' if ok else 'aún sin alineaciones'}")
                 if ok:
