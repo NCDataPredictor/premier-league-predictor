@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-03T16:22Z",
+ "actualizado": "2026-12-03T16:24Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -775,7 +775,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-03T16:22Z",
+   "cuotas_capturadas": "2026-12-03T16:23Z",
    "alineacion": {
     "TOT": "prevista (últimos 10)",
     "FUL": "prevista (últimos 10)"
