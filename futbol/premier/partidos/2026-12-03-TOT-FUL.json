@@ -1,7 +1,7 @@
 {
  "id": "2026-12-03-TOT-FUL",
- "fuente": "fotmob",
- "fuente_id": "5795544",
+ "fuente": "espn",
+ "fuente_id": "401878749",
  "match": {
   "liga": "premier",
   "temporada": "2026-27",
@@ -50,83 +50,83 @@
  "bajas": {
   "TOT": [
    {
-    "jugador": "TOT-1386775",
-    "nombre": "Lucas Bergvall",
+    "jugador": "TOT-683402",
+    "nombre": "Tosin Adarabioyo",
     "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
+    "regreso": "Calf injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "TOT-1174337",
     "nombre": "Sávio",
     "motivo": "lesion",
-    "regreso": "Late January 2027",
+    "regreso": "Hamstring injury - Unknown return date",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "TOT-683402",
-    "nombre": "Tosin Adarabioyo",
-    "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
    },
    {
     "jugador": "TOT-1173787",
     "nombre": "Xavi Simons",
     "motivo": "lesion",
-    "regreso": "Mid January 2027",
+    "regreso": "Knee injury - Unknown return date",
     "p_juega": 0.0
    },
    {
     "jugador": "TOT-1288111",
     "nombre": "Mathys Tel",
     "motivo": "lesion",
-    "regreso": "Mid December 2026",
+    "regreso": "Ankle injury - Expected back 6 Dec",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "TOT-976506",
-    "nombre": "Mykhaylo Mudryk",
-    "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
    },
    {
     "jugador": "TOT-1341387",
     "nombre": "Wilson Odobert",
     "motivo": "lesion",
-    "regreso": "Mid January 2027",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-1386775",
+    "nombre": "Lucas Bergvall",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "TOT-976506",
+    "nombre": "Mykhaylo Mudryk",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
     "p_juega": 0.0
    }
   ],
   "FUL": [
    {
-    "jugador": "FUL-1113790",
-    "nombre": "Oscar Bobb",
-    "motivo": "lesion",
-    "regreso": "Early January 2027",
-    "p_juega": 0.0
-   },
-   {
-    "jugador": "FUL-889534",
-    "nombre": "Emile Smith Rowe",
-    "motivo": "lesion",
-    "regreso": "Late November 2026",
-    "p_juega": 0.0
-   },
-   {
     "jugador": "FUL-210114",
     "nombre": "Benjamin Lecomte",
     "motivo": "lesion",
-    "regreso": "Early July 2027",
+    "regreso": "Achilles injury - Unknown return date",
     "p_juega": 0.0
    },
    {
     "jugador": "FUL-503659",
     "nombre": "Joachim Andersen",
     "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-889534",
+    "nombre": "Emile Smith Rowe",
+    "motivo": "lesion",
+    "regreso": "Hip injury - Expected back 12 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-1113790",
+    "nombre": "Oscar Bobb",
+    "motivo": "lesion",
+    "regreso": "Groin injury - Expected back 16 Jan",
+    "p_juega": 0.0
    }
   ]
  },
