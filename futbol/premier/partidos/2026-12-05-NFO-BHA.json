@@ -34,13 +34,6 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "NFO-766611",
-    "nombre": "Nikola Milenković",
-    "motivo": "lesion",
-    "regreso": "Illness - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "NFO-1622290",
     "nombre": "Nicolò Savona",
     "motivo": "lesion",
@@ -51,8 +44,8 @@
     "jugador": "NFO-1107648",
     "nombre": "James McAtee",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Hamstring injury - Expected back 2 Jan",
+    "p_juega": 0.0
    },
    {
     "jugador": "NFO-827315",
@@ -74,7 +67,7 @@
     "jugador": "BHA-862608",
     "nombre": "Kaoru Mitoma",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - Expected back 5 Dec",
+    "regreso": "Hamstring injury - Unknown return date",
     "p_juega": 0.0
    },
    {

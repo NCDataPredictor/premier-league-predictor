@@ -71,6 +71,13 @@
     "p_juega": 0.75
    },
    {
+    "jugador": "HUL-280507",
+    "nombre": "Matt Crooks",
+    "motivo": "lesion",
+    "regreso": "Head injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "HUL-fpl291",
     "nombre": "Eliot Matazo",
     "motivo": "lesion",
@@ -118,6 +125,13 @@
     "motivo": "lesion",
     "regreso": "Calf injury - 25% chance of playing",
     "p_juega": 0.25
+   },
+   {
+    "jugador": "HUL-1428427",
+    "nombre": "Nobel Mendy",
+    "motivo": "lesion",
+    "regreso": "Head injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "HUL-1214915",

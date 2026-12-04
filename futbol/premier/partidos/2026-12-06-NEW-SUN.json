@@ -37,8 +37,8 @@
     "jugador": "NEW-535936",
     "nombre": "Joelinton",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - Unknown return date",
-    "p_juega": 0.0
+    "regreso": "Unspecified injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "NEW-1643770",
@@ -51,8 +51,8 @@
     "jugador": "NEW-1444231",
     "nombre": "Matias Fernandez-Pardo",
     "motivo": "lesion",
-    "regreso": "Foot injury - Unknown return date",
-    "p_juega": 0.0
+    "regreso": "Foot injury - 75% chance of playing",
+    "p_juega": 0.75
    }
   ],
   "SUN": [

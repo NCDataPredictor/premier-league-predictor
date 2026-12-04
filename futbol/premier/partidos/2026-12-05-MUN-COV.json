@@ -37,8 +37,8 @@
     "jugador": "MUN-775539",
     "nombre": "Noussair Mazraoui",
     "motivo": "lesion",
-    "regreso": "Illness - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "MUN-696365",
