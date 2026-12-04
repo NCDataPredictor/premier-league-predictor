@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-05-LEE-IPS",
+ "fuente": "espn",
+ "fuente_id": "401879211",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-05",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2026-12-05T15:00:00Z",
+  "local": "LEE",
+  "visitante": "IPS",
+  "estadio": "Elland Road",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "LEE": [
+   {
+    "jugador": "LEE-744494",
+    "nombre": "Gabriel Gudmundsson",
+    "motivo": "lesion",
+    "regreso": "Back injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "LEE-717176",
+    "nombre": "Daniel James",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LEE-fpl349",
+    "nombre": "Mateo Joseph Fernández-Regatillo",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "IPS": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-06-NEW-SUN",
+ "fuente": "espn",
+ "fuente_id": "401878748",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-06",
+  "hora_local": "14:00",
+  "hora_bogota": "09:00",
+  "utc": "2026-12-06T14:00:00Z",
+  "local": "NEW",
+  "visitante": "SUN",
+  "estadio": "St. James' Park",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "NEW": [
+   {
+    "jugador": "NEW-1438570",
+    "nombre": "Ewen Jaouen",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NEW-535936",
+    "nombre": "Joelinton",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NEW-1643770",
+    "nombre": "Sean Steur",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "NEW-1444231",
+    "nombre": "Matias Fernandez-Pardo",
+    "motivo": "lesion",
+    "regreso": "Foot injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "SUN": [
+   {
+    "jugador": "SUN-974268",
+    "nombre": "Daniel Ballard",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-602304",
+    "nombre": "Nordi Mukiele",
+    "motivo": "lesion",
+    "regreso": "Leg injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "SUN-751998",
+    "nombre": "Omar Alderete",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "SUN-277771",
+    "nombre": "Thomas Meunier",
+    "motivo": "sancion",
+    "regreso": "Suspended until 20 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-1049999",
+    "nombre": "Enzo Le Fée",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Expected back 13 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-1285866",
+    "nombre": "Habib Diarra",
+    "motivo": "lesion",
+    "regreso": "Muscular injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "SUN-207236",
+    "nombre": "Granit Xhaka",
+    "motivo": "lesion",
+    "regreso": "Calf injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-1123947",
+    "nombre": "Romaine Mundle",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-940446",
+    "nombre": "Brian Brobbey",
+    "motivo": "lesion",
+    "regreso": "Muscular injury - 50% chance of playing",
+    "p_juega": 0.5
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

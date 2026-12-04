@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-05-BRE-MCI",
+ "fuente": "espn",
+ "fuente_id": "401879214",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-05",
+  "hora_local": "20:00",
+  "hora_bogota": "15:00",
+  "utc": "2026-12-05T20:00:00Z",
+  "local": "BRE",
+  "visitante": "MCI",
+  "estadio": "Gtech Community Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "BRE": [
+   {
+    "jugador": "BRE-961306",
+    "nombre": "Nathan Collins",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Expected back 5 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-562892",
+    "nombre": "Rico Henry",
+    "motivo": "lesion",
+    "regreso": "Hip injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1002039",
+    "nombre": "Aaron Hickey",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 5 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1276312",
+    "nombre": "Antoni Milambo",
+    "motivo": "lesion",
+    "regreso": "Lack of match fitness - Expected back 5 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1413853",
+    "nombre": "Kaye Furo",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-184321",
+    "nombre": "Callum Wilson",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Expected back 5 Dec",
+    "p_juega": 0.0
+   }
+  ],
+  "MCI": [
+   {
+    "jugador": "MCI-1089691",
+    "nombre": "Elliot Anderson",
+    "motivo": "lesion",
+    "regreso": "Hip injury - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

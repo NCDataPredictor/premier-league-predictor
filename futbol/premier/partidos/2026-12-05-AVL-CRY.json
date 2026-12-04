@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-05-AVL-CRY",
+ "fuente": "espn",
+ "fuente_id": "401879215",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-05",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2026-12-05T15:00:00Z",
+  "local": "AVL",
+  "visitante": "CRY",
+  "estadio": "Villa Park",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "AVL": [
+   {
+    "jugador": "AVL-1185748",
+    "nombre": "Amadou Onana",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "AVL-1051097",
+    "nombre": "Matteo Ruggeri",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 2 Jan",
+    "p_juega": 0.0
+   }
+  ],
+  "CRY": [
+   {
+    "jugador": "CRY-1120224",
+    "nombre": "Tyrick Mitchell",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "CRY-1187506",
+    "nombre": "Chadi Riad",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CRY-771294",
+    "nombre": "Ismaïla Sarr",
+    "motivo": "lesion",
+    "regreso": "Groin injury - Expected back 5 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CRY-664444",
+    "nombre": "Takehiro Tomiyasu",
+    "motivo": "lesion",
+    "regreso": "Calf injury - 50% chance of playing",
+    "p_juega": 0.5
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

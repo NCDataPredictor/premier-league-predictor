@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-06-EVE-FUL",
+ "fuente": "espn",
+ "fuente_id": "401879212",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-06",
+  "hora_local": "14:00",
+  "hora_bogota": "09:00",
+  "utc": "2026-12-06T14:00:00Z",
+  "local": "EVE",
+  "visitante": "FUL",
+  "estadio": "Hill Dickinson Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "EVE": [
+   {
+    "jugador": "EVE-266520",
+    "nombre": "Christian Nørgaard",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "EVE-243138",
+    "nombre": "James Tarkowski",
+    "motivo": "sancion",
+    "regreso": "Suspended until 13 Dec",
+    "p_juega": 0.0
+   }
+  ],
+  "FUL": [
+   {
+    "jugador": "FUL-210114",
+    "nombre": "Benjamin Lecomte",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-503659",
+    "nombre": "Joachim Andersen",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-889534",
+    "nombre": "Emile Smith Rowe",
+    "motivo": "lesion",
+    "regreso": "Hip injury - Expected back 12 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-1113790",
+    "nombre": "Oscar Bobb",
+    "motivo": "lesion",
+    "regreso": "Groin injury - Expected back 16 Jan",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

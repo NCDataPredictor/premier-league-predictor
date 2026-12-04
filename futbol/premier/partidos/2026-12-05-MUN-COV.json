@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-05-MUN-COV",
+ "fuente": "espn",
+ "fuente_id": "401879210",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-05",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2026-12-05T15:00:00Z",
+  "local": "MUN",
+  "visitante": "COV",
+  "estadio": "Old Trafford",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "MUN": [
+   {
+    "jugador": "MUN-1352713",
+    "nombre": "Carlos Baleba",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 1 Feb",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-775539",
+    "nombre": "Noussair Mazraoui",
+    "motivo": "lesion",
+    "regreso": "Illness - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "MUN-696365",
+    "nombre": "Marcus Rashford",
+    "motivo": "lesion",
+    "regreso": "Hip injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-1035614",
+    "nombre": "Manuel Ugarte",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-1073977",
+    "nombre": "Benjamin Šeško",
+    "motivo": "lesion",
+    "regreso": "Shin injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "COV": [
+   {
+    "jugador": "COV-fpl180",
+    "nombre": "Luke Woolfenden",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-1257648",
+    "nombre": "Aurèle Amenda",
+    "motivo": "lesion",
+    "regreso": "Calf injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-962000",
+    "nombre": "Josh Eccles",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-fpl193",
+    "nombre": "Haji Wright",
+    "motivo": "lesion",
+    "regreso": "Lack of match fitness - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-643717",
+    "nombre": "Taiwo Awoniyi",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-1615927",
+    "nombre": "Caleb Yirenkyi",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-05-BOU-HUL",
+ "fuente": "espn",
+ "fuente_id": "401879216",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-05",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2026-12-05T15:00:00Z",
+  "local": "BOU",
+  "visitante": "HUL",
+  "estadio": "Vitality Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "BOU": [
+   {
+    "jugador": "BOU-1027447",
+    "nombre": "Julián Araujo",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOU-1449690",
+    "nombre": "Alex Tóth",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOU-1158512",
+    "nombre": "Juanlu Sánchez",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "HUL": [
+   {
+    "jugador": "HUL-1203512",
+    "nombre": "Tim Iroegbunam",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-fpl278",
+    "nombre": "Charlie Hughes",
+    "motivo": "lesion",
+    "regreso": "Groin injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "HUL-933635",
+    "nombre": "Ryan Giles",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "HUL-fpl291",
+    "nombre": "Eliot Matazo",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-509151",
+    "nombre": "Oli McBurnie",
+    "motivo": "sancion",
+    "regreso": "Suspended until 14 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-fpl297",
+    "nombre": "Darko Gyabi",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "HUL-956161",
+    "nombre": "Joe Gelhardt",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Expected back 14 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-538112",
+    "nombre": "Matt Targett",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-915102",
+    "nombre": "Hidemasa Morita",
+    "motivo": "lesion",
+    "regreso": "Groin injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-1272349",
+    "nombre": "Elliot Stroud",
+    "motivo": "lesion",
+    "regreso": "Calf injury - 25% chance of playing",
+    "p_juega": 0.25
+   },
+   {
+    "jugador": "HUL-1214915",
+    "nombre": "Brooke Norton-Cuffy",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

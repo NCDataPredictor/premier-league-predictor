@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-06-TOT-ARS",
+ "fuente": "espn",
+ "fuente_id": "401879209",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-06",
+  "hora_local": "16:30",
+  "hora_bogota": "11:30",
+  "utc": "2026-12-06T16:30:00Z",
+  "local": "TOT",
+  "visitante": "ARS",
+  "estadio": "Tottenham Hotspur Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "TOT": [
+   {
+    "jugador": "TOT-1174337",
+    "nombre": "Sávio",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-1173787",
+    "nombre": "Xavi Simons",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-1288111",
+    "nombre": "Mathys Tel",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Expected back 6 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-1341387",
+    "nombre": "Wilson Odobert",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-976506",
+    "nombre": "Mykhaylo Mudryk",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "ARS": [
+   {
+    "jugador": "ARS-961995",
+    "nombre": "Bukayo Saka",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Expected back 20 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "ARS-1031325",
+    "nombre": "Martín Zubimendi",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

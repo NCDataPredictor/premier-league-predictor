@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-05-CHE-LIV",
+ "fuente": "espn",
+ "fuente_id": "401879213",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-05",
+  "hora_local": "12:30",
+  "hora_bogota": "07:30",
+  "utc": "2026-12-05T12:30:00Z",
+  "local": "CHE",
+  "visitante": "LIV",
+  "estadio": "Stamford Bridge",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "CHE": [
+   {
+    "jugador": "CHE-807729",
+    "nombre": "Reece James",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1413846",
+    "nombre": "Jorrel Hato",
+    "motivo": "lesion",
+    "regreso": "Back injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1113692",
+    "nombre": "Jamie Gittens",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1021382",
+    "nombre": "João Pedro",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-950485",
+    "nombre": "Maxence Lacroix",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1494947",
+    "nombre": "Aaron Anselmino",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "LIV": [
+   {
+    "jugador": "LIV-fpl354",
+    "nombre": "Vitezslav Jaros",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1113690",
+    "nombre": "Conor Bradley",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Expected back 12 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1609209",
+    "nombre": "Giovanni Leoni",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Expected back 12 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-806552",
+    "nombre": "Cody Gakpo",
+    "motivo": "lesion",
+    "regreso": "Calf injury - Expected back 5 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-956683",
+    "nombre": "Ryan Gravenberch",
+    "motivo": "lesion",
+    "regreso": "Foot injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1197030",
+    "nombre": "Hugo Ekitiké",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}
