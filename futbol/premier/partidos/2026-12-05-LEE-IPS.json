@@ -48,7 +48,22 @@
     "p_juega": 0.0
    }
   ],
-  "IPS": []
+  "IPS": [
+   {
+    "jugador": "IPS-609733",
+    "nombre": "Darnell Furlong",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "IPS-693599",
+    "nombre": "Exequiel Palacios",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
  },
  "cuotas": {
   "casas": []

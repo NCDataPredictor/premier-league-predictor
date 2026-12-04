@@ -69,15 +69,7 @@
     "p_juega": 0.0
    }
   ],
-  "MCI": [
-   {
-    "jugador": "MCI-1089691",
-    "nombre": "Elliot Anderson",
-    "motivo": "lesion",
-    "regreso": "Hip injury - 75% chance of playing",
-    "p_juega": 0.75
-   }
-  ]
+  "MCI": []
  },
  "cuotas": {
   "casas": []
