@@ -383,6 +383,30 @@
    "estado": "ganado",
    "real": 12,
    "u": 0.9
+  },
+  "2026-12-05-CHE-LIV|equipo|CHE|tarjetas|2.5|under": {
+   "id": "2026-12-05-CHE-LIV",
+   "jornada": 14,
+   "fecha": "2026-12-05",
+   "local": "CHE",
+   "visitante": "LIV",
+   "tipo": "equipo",
+   "jugador": "CHE",
+   "equipo": "CHE",
+   "stat": "tarjetas",
+   "linea": 2.5,
+   "lado": "under",
+   "cuota": 1.84,
+   "casa": "Kambi (Unibet)",
+   "p": 0.563,
+   "p_modelo": 0.698,
+   "p_casa": 0.499,
+   "ev": 0.036,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 4,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -905,6 +929,32 @@
    ],
    "over25_modelo": 0.577,
    "goles": 2
+  },
+  "2026-12-05-CHE-LIV": {
+   "id": "2026-12-05-CHE-LIV",
+   "jornada": 14,
+   "fecha": "2026-12-05",
+   "local": "CHE",
+   "visitante": "LIV",
+   "marcador": "3-0",
+   "resultado": 0,
+   "modelo": [
+    0.287,
+    0.28,
+    0.433
+   ],
+   "mercado": [
+    0.2674,
+    0.2483,
+    0.4843
+   ],
+   "pinnacle": [
+    0.27219753154367954,
+    0.25245263288248004,
+    0.4753498355738404
+   ],
+   "over25_modelo": 0.56,
+   "goles": 3
   }
  }
 }
