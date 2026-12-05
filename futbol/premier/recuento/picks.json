@@ -527,6 +527,30 @@
    "estado": "perdido",
    "real": 1,
    "u": -1.0
+  },
+  "2026-12-05-MUN-COV|equipo|COV|remates_puerta|3.5|over": {
+   "id": "2026-12-05-MUN-COV",
+   "jornada": 14,
+   "fecha": "2026-12-05",
+   "local": "MUN",
+   "visitante": "COV",
+   "tipo": "equipo",
+   "jugador": "COV",
+   "equipo": "COV",
+   "stat": "remates_puerta",
+   "linea": 3.5,
+   "lado": "over",
+   "cuota": 1.8,
+   "casa": "Kambi (Unibet)",
+   "p": 0.574,
+   "p_modelo": 0.759,
+   "p_casa": 0.5,
+   "ev": 0.034,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 6,
+   "u": 0.8
   }
  },
  "partidos": {
@@ -1153,6 +1177,32 @@
    ],
    "over25_modelo": 0.545,
    "goles": 3
+  },
+  "2026-12-05-MUN-COV": {
+   "id": "2026-12-05-MUN-COV",
+   "jornada": 14,
+   "fecha": "2026-12-05",
+   "local": "MUN",
+   "visitante": "COV",
+   "marcador": "3-1",
+   "resultado": 0,
+   "modelo": [
+    0.566,
+    0.249,
+    0.185
+   ],
+   "mercado": [
+    0.5882,
+    0.2265,
+    0.1853
+   ],
+   "pinnacle": [
+    0.5948187703015644,
+    0.22085526095479496,
+    0.18432596874364066
+   ],
+   "over25_modelo": 0.598,
+   "goles": 4
   }
  }
 }
