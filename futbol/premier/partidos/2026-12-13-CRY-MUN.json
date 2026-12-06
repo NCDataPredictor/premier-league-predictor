@@ -92,6 +92,13 @@
     "p_juega": 0.0
    },
    {
+    "jugador": "MUN-1292810",
+    "nombre": "Kobbie Mainoo",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "MUN-1035614",
     "nombre": "Manuel Ugarte",
     "motivo": "lesion",
