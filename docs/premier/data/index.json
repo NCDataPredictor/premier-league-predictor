@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-06T13:03Z",
+ "actualizado": "2026-12-06T17:56Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -1173,6 +1173,396 @@
    "bajas": {
     "TOT": 3,
     "ARS": 2
+   }
+  },
+  {
+   "id": "2026-12-12-FUL-BRE",
+   "fecha": "2026-12-12",
+   "hora_local": "15:00",
+   "hora_bogota": "10:00",
+   "jornada": 15,
+   "local": "FUL",
+   "visitante": "BRE",
+   "estadio": "Craven Cottage",
+   "derbi": "Derbi del oeste de Londres",
+   "arbitro": null,
+   "1x2": [
+    0.35,
+    0.31,
+    0.34
+   ],
+   "goles": 2.49,
+   "over25": 0.451,
+   "ambos": 0.543,
+   "corners": 10.56,
+   "amarillas": 3.59,
+   "marcador": [
+    "1-1",
+    0.145
+   ],
+   "n_picks": 0,
+   "picks_desde": "2026-12-11T11:00Z",
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-06T17:52Z",
+   "alineacion": {
+    "FUL": "prevista (últimos 10)",
+    "BRE": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "FUL": 8,
+    "BRE": 4
+   }
+  },
+  {
+   "id": "2026-12-12-IPS-NEW",
+   "fecha": "2026-12-12",
+   "hora_local": "15:00",
+   "hora_bogota": "10:00",
+   "jornada": 15,
+   "local": "IPS",
+   "visitante": "NEW",
+   "estadio": "Portman Road",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.301,
+    0.282,
+    0.417
+   ],
+   "goles": 2.93,
+   "over25": 0.555,
+   "ambos": 0.622,
+   "corners": 8.48,
+   "amarillas": 6.05,
+   "marcador": [
+    "1-1",
+    0.127
+   ],
+   "n_picks": 0,
+   "picks_desde": "2026-12-11T11:00Z",
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-06T17:52Z",
+   "alineacion": {
+    "IPS": "prevista (últimos 10)",
+    "NEW": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "IPS": 2,
+    "NEW": 3
+   }
+  },
+  {
+   "id": "2026-12-12-LIV-LEE",
+   "fecha": "2026-12-12",
+   "hora_local": "15:00",
+   "hora_bogota": "10:00",
+   "jornada": 15,
+   "local": "LIV",
+   "visitante": "LEE",
+   "estadio": "Anfield",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.485,
+    0.274,
+    0.241
+   ],
+   "goles": 2.91,
+   "over25": 0.55,
+   "ambos": 0.601,
+   "corners": 9.02,
+   "amarillas": 4.03,
+   "marcador": [
+    "1-1",
+    0.122
+   ],
+   "n_picks": 0,
+   "picks_desde": "2026-12-11T11:00Z",
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-06T17:52Z",
+   "alineacion": {
+    "LIV": "prevista (últimos 10)",
+    "LEE": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "LIV": 5,
+    "LEE": 2
+   }
+  },
+  {
+   "id": "2026-12-12-MCI-CHE",
+   "fecha": "2026-12-12",
+   "hora_local": "17:30",
+   "hora_bogota": "12:30",
+   "jornada": 15,
+   "local": "MCI",
+   "visitante": "CHE",
+   "estadio": "Etihad Stadium",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.564,
+    0.245,
+    0.191
+   ],
+   "goles": 3.16,
+   "over25": 0.606,
+   "ambos": 0.62,
+   "corners": 11.19,
+   "amarillas": 5.15,
+   "marcador": [
+    "2-1",
+    0.108
+   ],
+   "n_picks": 0,
+   "picks_desde": "2026-12-11T11:00Z",
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-06T17:52Z",
+   "alineacion": {
+    "MCI": "prevista (últimos 10)",
+    "CHE": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "MCI": 1,
+    "CHE": 5
+   }
+  },
+  {
+   "id": "2026-12-13-ARS-BOU",
+   "fecha": "2026-12-13",
+   "hora_local": "14:00",
+   "hora_bogota": "09:00",
+   "jornada": 15,
+   "local": "ARS",
+   "visitante": "BOU",
+   "estadio": "Emirates Stadium",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.624,
+    0.226,
+    0.15
+   ],
+   "goles": 3.19,
+   "over25": 0.612,
+   "ambos": 0.603,
+   "corners": 9.64,
+   "amarillas": 5.1,
+   "marcador": [
+    "2-1",
+    0.109
+   ],
+   "n_picks": 0,
+   "picks_desde": "2026-12-11T11:00Z",
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-06T17:52Z",
+   "alineacion": {
+    "ARS": "prevista (últimos 10)",
+    "BOU": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "ARS": 2,
+    "BOU": 2
+   }
+  },
+  {
+   "id": "2026-12-13-BHA-EVE",
+   "fecha": "2026-12-13",
+   "hora_local": "14:00",
+   "hora_bogota": "09:00",
+   "jornada": 15,
+   "local": "BHA",
+   "visitante": "EVE",
+   "estadio": "American Express Stadium",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.572,
+    0.258,
+    0.17
+   ],
+   "goles": 2.78,
+   "over25": 0.522,
+   "ambos": 0.551,
+   "corners": 9.16,
+   "amarillas": 4.25,
+   "marcador": [
+    "1-0",
+    0.122
+   ],
+   "n_picks": 0,
+   "picks_desde": "2026-12-11T11:00Z",
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-06T17:52Z",
+   "alineacion": {
+    "BHA": "prevista (últimos 10)",
+    "EVE": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "BHA": 5,
+    "EVE": 1
+   }
+  },
+  {
+   "id": "2026-12-13-SUN-NFO",
+   "fecha": "2026-12-13",
+   "hora_local": "14:00",
+   "hora_bogota": "09:00",
+   "jornada": 15,
+   "local": "SUN",
+   "visitante": "NFO",
+   "estadio": "Stadium of Light",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.349,
+    0.301,
+    0.349
+   ],
+   "goles": 2.75,
+   "over25": 0.513,
+   "ambos": 0.596,
+   "corners": 8.34,
+   "amarillas": 4.85,
+   "marcador": [
+    "1-1",
+    0.14
+   ],
+   "n_picks": 0,
+   "picks_desde": "2026-12-11T11:00Z",
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-06T17:52Z",
+   "alineacion": {
+    "SUN": "prevista (últimos 10)",
+    "NFO": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "SUN": 7,
+    "NFO": 2
+   }
+  },
+  {
+   "id": "2026-12-13-COV-AVL",
+   "fecha": "2026-12-13",
+   "hora_local": "16:30",
+   "hora_bogota": "11:30",
+   "jornada": 15,
+   "local": "COV",
+   "visitante": "AVL",
+   "estadio": "Coventry Building Society Arena",
+   "derbi": "Derbi de las Midlands",
+   "arbitro": null,
+   "1x2": [
+    0.26,
+    0.282,
+    0.457
+   ],
+   "goles": 2.81,
+   "over25": 0.527,
+   "ambos": 0.593,
+   "corners": 9.08,
+   "amarillas": 4.44,
+   "marcador": [
+    "1-1",
+    0.131
+   ],
+   "n_picks": 0,
+   "picks_desde": "2026-12-11T11:00Z",
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-06T17:52Z",
+   "alineacion": {
+    "COV": "prevista (últimos 10)",
+    "AVL": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "COV": 3,
+    "AVL": 2
+   }
+  },
+  {
+   "id": "2026-12-13-CRY-MUN",
+   "fecha": "2026-12-13",
+   "hora_local": "19:00",
+   "hora_bogota": "14:00",
+   "jornada": 15,
+   "local": "CRY",
+   "visitante": "MUN",
+   "estadio": "Selhurst Park",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.375,
+    0.284,
+    0.341
+   ],
+   "goles": 2.9,
+   "over25": 0.546,
+   "ambos": 0.615,
+   "corners": 10.28,
+   "amarillas": 4.51,
+   "marcador": [
+    "1-1",
+    0.128
+   ],
+   "n_picks": 0,
+   "picks_desde": "2026-12-11T11:00Z",
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-06T17:52Z",
+   "alineacion": {
+    "CRY": "prevista (últimos 10)",
+    "MUN": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "CRY": 4,
+    "MUN": 6
+   }
+  },
+  {
+   "id": "2026-12-14-HUL-TOT",
+   "fecha": "2026-12-14",
+   "hora_local": "20:00",
+   "hora_bogota": "15:00",
+   "jornada": 15,
+   "local": "HUL",
+   "visitante": "TOT",
+   "estadio": "The MKM Stadium",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.188,
+    0.253,
+    0.559
+   ],
+   "goles": 3.02,
+   "over25": 0.576,
+   "ambos": 0.601,
+   "corners": 10.71,
+   "amarillas": 4.32,
+   "marcador": [
+    "1-1",
+    0.116
+   ],
+   "n_picks": 0,
+   "picks_desde": "2026-12-11T11:00Z",
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-06T17:52Z",
+   "alineacion": {
+    "HUL": "prevista (últimos 10)",
+    "TOT": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "HUL": 5,
+    "TOT": 3
    }
   }
  ],

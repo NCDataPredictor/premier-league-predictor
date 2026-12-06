@@ -551,6 +551,54 @@
    "estado": "ganado",
    "real": 6,
    "u": 0.8
+  },
+  "2026-12-06-EVE-FUL|equipo|FUL|corners|4.5|over": {
+   "id": "2026-12-06-EVE-FUL",
+   "jornada": 14,
+   "fecha": "2026-12-06",
+   "local": "EVE",
+   "visitante": "FUL",
+   "tipo": "equipo",
+   "jugador": "FUL",
+   "equipo": "FUL",
+   "stat": "corners",
+   "linea": 4.5,
+   "lado": "over",
+   "cuota": 1.96,
+   "casa": "Kambi (Unibet)",
+   "p": 0.529,
+   "p_modelo": 0.662,
+   "p_casa": 0.469,
+   "ev": 0.037,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 5,
+   "u": 0.96
+  },
+  "2026-12-06-NEW-SUN|equipo|NEW|remates|15.5|under": {
+   "id": "2026-12-06-NEW-SUN",
+   "jornada": 14,
+   "fecha": "2026-12-06",
+   "local": "NEW",
+   "visitante": "SUN",
+   "tipo": "equipo",
+   "jugador": "NEW",
+   "equipo": "NEW",
+   "stat": "remates",
+   "linea": 15.5,
+   "lado": "under",
+   "cuota": 1.98,
+   "casa": "Kambi (Unibet)",
+   "p": 0.524,
+   "p_modelo": 0.693,
+   "p_casa": 0.453,
+   "ev": 0.037,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 20,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -1255,6 +1303,58 @@
    ],
    "over25_modelo": 0.523,
    "goles": 2
+  },
+  "2026-12-06-EVE-FUL": {
+   "id": "2026-12-06-EVE-FUL",
+   "jornada": 14,
+   "fecha": "2026-12-06",
+   "local": "EVE",
+   "visitante": "FUL",
+   "marcador": "2-2",
+   "resultado": 1,
+   "modelo": [
+    0.407,
+    0.298,
+    0.296
+   ],
+   "mercado": [
+    0.4205,
+    0.2901,
+    0.2895
+   ],
+   "pinnacle": [
+    0.42555203765345667,
+    0.2944151559596422,
+    0.28003280638690103
+   ],
+   "over25_modelo": 0.473,
+   "goles": 4
+  },
+  "2026-12-06-NEW-SUN": {
+   "id": "2026-12-06-NEW-SUN",
+   "jornada": 14,
+   "fecha": "2026-12-06",
+   "local": "NEW",
+   "visitante": "SUN",
+   "marcador": "0-1",
+   "resultado": 2,
+   "modelo": [
+    0.511,
+    0.293,
+    0.196
+   ],
+   "mercado": [
+    0.5475,
+    0.2579,
+    0.1946
+   ],
+   "pinnacle": [
+    0.5543247062854206,
+    0.2573125294428345,
+    0.18836276427174486
+   ],
+   "over25_modelo": 0.421,
+   "goles": 1
   }
  }
 }

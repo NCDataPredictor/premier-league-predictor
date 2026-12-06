@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-12-IPS-NEW",
+ "fuente": "espn",
+ "fuente_id": "401878744",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-12",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2026-12-12T15:00:00Z",
+  "local": "IPS",
+  "visitante": "NEW",
+  "estadio": "Portman Road",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "IPS": [
+   {
+    "jugador": "IPS-609733",
+    "nombre": "Darnell Furlong",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "IPS-693599",
+    "nombre": "Exequiel Palacios",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "NEW": [
+   {
+    "jugador": "NEW-1438570",
+    "nombre": "Ewen Jaouen",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NEW-1107910",
+    "nombre": "Valentino Livramento",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "NEW-1643770",
+    "nombre": "Sean Steur",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "NEW-958010",
+    "nombre": "Amar Dedić",
+    "motivo": "sancion",
+    "regreso": "Suspended until 19 Dec",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

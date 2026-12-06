@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-12-FUL-BRE",
+ "fuente": "espn",
+ "fuente_id": "401879206",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-12",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2026-12-12T15:00:00Z",
+  "local": "FUL",
+  "visitante": "BRE",
+  "estadio": "Craven Cottage",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "FUL": [
+   {
+    "jugador": "FUL-210114",
+    "nombre": "Benjamin Lecomte",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-503659",
+    "nombre": "Joachim Andersen",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-877401",
+    "nombre": "Calvin Bassey",
+    "motivo": "sancion",
+    "regreso": "Suspended until 19 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-889534",
+    "nombre": "Emile Smith Rowe",
+    "motivo": "lesion",
+    "regreso": "Hip injury - Expected back 12 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-1113790",
+    "nombre": "Oscar Bobb",
+    "motivo": "lesion",
+    "regreso": "Groin injury - Expected back 16 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-1422593",
+    "nombre": "Joshua King",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "FUL-773991",
+    "nombre": "Ryan Sessegnon",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "FUL-1339269",
+    "nombre": "Hugo Larsson",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ],
+  "BRE": [
+   {
+    "jugador": "BRE-961306",
+    "nombre": "Nathan Collins",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Expected back 12 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-562892",
+    "nombre": "Rico Henry",
+    "motivo": "lesion",
+    "regreso": "Hip injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1002039",
+    "nombre": "Aaron Hickey",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 12 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1276312",
+    "nombre": "Antoni Milambo",
+    "motivo": "lesion",
+    "regreso": "Lack of match fitness - Expected back 12 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1413853",
+    "nombre": "Kaye Furo",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-184321",
+    "nombre": "Callum Wilson",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Expected back 12 Dec",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

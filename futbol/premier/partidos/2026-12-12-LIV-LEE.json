@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-12-LIV-LEE",
+ "fuente": "espn",
+ "fuente_id": "401878743",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-12",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2026-12-12T15:00:00Z",
+  "local": "LIV",
+  "visitante": "LEE",
+  "estadio": "Anfield",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "LIV": [
+   {
+    "jugador": "LIV-fpl354",
+    "nombre": "Vitezslav Jaros",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-966018",
+    "nombre": "Jeremie Frimpong",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "LIV-1113690",
+    "nombre": "Conor Bradley",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Expected back 12 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1609209",
+    "nombre": "Giovanni Leoni",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Expected back 12 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-806552",
+    "nombre": "Cody Gakpo",
+    "motivo": "lesion",
+    "regreso": "Calf injury - Expected back 12 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-956683",
+    "nombre": "Ryan Gravenberch",
+    "motivo": "lesion",
+    "regreso": "Foot injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-831489",
+    "nombre": "Alexis Mac Allister",
+    "motivo": "sancion",
+    "regreso": "Suspended until 19 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1197030",
+    "nombre": "Hugo Ekitiké",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1297165",
+    "nombre": "Bradley Barcola",
+    "motivo": "sancion",
+    "regreso": "Suspended until 19 Dec",
+    "p_juega": 0.0
+   }
+  ],
+  "LEE": [
+   {
+    "jugador": "LEE-915797",
+    "nombre": "Noah Okafor",
+    "motivo": "lesion",
+    "regreso": "Knock - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "LEE-717176",
+    "nombre": "Daniel James",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LEE-fpl349",
+    "nombre": "Mateo Joseph Fernández-Regatillo",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

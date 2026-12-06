@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-13-BHA-EVE",
+ "fuente": "espn",
+ "fuente_id": "401878745",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-13",
+  "hora_local": "14:00",
+  "hora_bogota": "09:00",
+  "utc": "2026-12-13T14:00:00Z",
+  "local": "BHA",
+  "visitante": "EVE",
+  "estadio": "American Express Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "BHA": [
+   {
+    "jugador": "BHA-201690",
+    "nombre": "Lewis Dunk",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BHA-862608",
+    "nombre": "Kaoru Mitoma",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BHA-866686",
+    "nombre": "Matthew O'Riley",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BHA-1782648",
+    "nombre": "Zadok Yohanna",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BHA-1423616",
+    "nombre": "Stefanos Tzimas",
+    "motivo": "lesion",
+    "regreso": "Lack of match fitness - 25% chance of playing",
+    "p_juega": 0.25
+   },
+   {
+    "jugador": "BHA-fpl139",
+    "nombre": "Evan Ferguson",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BHA-1602352",
+    "nombre": "Malick Junior Yalcouyé",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BHA-1586552",
+    "nombre": "Chema Andrés",
+    "motivo": "sancion",
+    "regreso": "Suspended until 20 Dec",
+    "p_juega": 0.0
+   }
+  ],
+  "EVE": [
+   {
+    "jugador": "EVE-266520",
+    "nombre": "Christian Nørgaard",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-12-MCI-CHE",
+ "fuente": "espn",
+ "fuente_id": "401878742",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-12",
+  "hora_local": "17:30",
+  "hora_bogota": "12:30",
+  "utc": "2026-12-12T17:30:00Z",
+  "local": "MCI",
+  "visitante": "CHE",
+  "estadio": "Etihad Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "MCI": [
+   {
+    "jugador": "MCI-239219",
+    "nombre": "Mateo Kovačić",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ],
+  "CHE": [
+   {
+    "jugador": "CHE-807729",
+    "nombre": "Reece James",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1413846",
+    "nombre": "Jorrel Hato",
+    "motivo": "lesion",
+    "regreso": "Back injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1021382",
+    "nombre": "João Pedro",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-950485",
+    "nombre": "Maxence Lacroix",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1494947",
+    "nombre": "Aaron Anselmino",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

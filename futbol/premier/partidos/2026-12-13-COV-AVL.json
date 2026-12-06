@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-13-COV-AVL",
+ "fuente": "espn",
+ "fuente_id": "401879208",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-13",
+  "hora_local": "16:30",
+  "hora_bogota": "11:30",
+  "utc": "2026-12-13T16:30:00Z",
+  "local": "COV",
+  "visitante": "AVL",
+  "estadio": "Coventry Building Society Arena",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "COV": [
+   {
+    "jugador": "COV-fpl180",
+    "nombre": "Luke Woolfenden",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-1257648",
+    "nombre": "Aurèle Amenda",
+    "motivo": "lesion",
+    "regreso": "Calf injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-962000",
+    "nombre": "Josh Eccles",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-fpl193",
+    "nombre": "Haji Wright",
+    "motivo": "lesion",
+    "regreso": "Lack of match fitness - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-643717",
+    "nombre": "Taiwo Awoniyi",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-1615927",
+    "nombre": "Caleb Yirenkyi",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ],
+  "AVL": [
+   {
+    "jugador": "AVL-419664",
+    "nombre": "Tyrone Mings",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "AVL-1185748",
+    "nombre": "Amadou Onana",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "AVL-1051097",
+    "nombre": "Matteo Ruggeri",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 13 Dec",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

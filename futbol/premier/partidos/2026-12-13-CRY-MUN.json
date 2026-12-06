@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-13-CRY-MUN",
+ "fuente": "espn",
+ "fuente_id": "401879207",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-13",
+  "hora_local": "19:00",
+  "hora_bogota": "14:00",
+  "utc": "2026-12-13T19:00:00Z",
+  "local": "CRY",
+  "visitante": "MUN",
+  "estadio": "Selhurst Park",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "CRY": [
+   {
+    "jugador": "CRY-1120224",
+    "nombre": "Tyrick Mitchell",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "CRY-1187506",
+    "nombre": "Chadi Riad",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CRY-771294",
+    "nombre": "Ismaïla Sarr",
+    "motivo": "lesion",
+    "regreso": "Groin injury - Expected back 13 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CRY-664444",
+    "nombre": "Takehiro Tomiyasu",
+    "motivo": "lesion",
+    "regreso": "Calf injury - 50% chance of playing",
+    "p_juega": 0.5
+   }
+  ],
+  "MUN": [
+   {
+    "jugador": "MUN-1352713",
+    "nombre": "Carlos Baleba",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 1 Feb",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-255610",
+    "nombre": "Harry Maguire",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "MUN-1358581",
+    "nombre": "Leny Yoro",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "MUN-362694",
+    "nombre": "Luke Shaw",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "MUN-696365",
+    "nombre": "Marcus Rashford",
+    "motivo": "lesion",
+    "regreso": "Hip injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-1035614",
+    "nombre": "Manuel Ugarte",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-1073977",
+    "nombre": "Benjamin Šeško",
+    "motivo": "lesion",
+    "regreso": "Shin injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}
