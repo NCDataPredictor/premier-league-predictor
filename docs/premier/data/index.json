@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-06T00:05Z",
+ "actualizado": "2026-12-06T07:33Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -1070,24 +1070,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.388,
-    0.297,
-    0.315
+    0.395,
+    0.301,
+    0.304
    ],
-   "goles": 2.6,
-   "over25": 0.48,
-   "ambos": 0.56,
-   "corners": 11.24,
-   "amarillas": 4.17,
+   "goles": 2.52,
+   "over25": 0.46,
+   "ambos": 0.547,
+   "corners": 11.22,
+   "amarillas": 4.19,
    "marcador": [
     "1-1",
-    0.139
+    0.14
    ],
    "n_picks": 1,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T00:04Z",
+   "cuotas_capturadas": "2026-12-06T07:33Z",
    "alineacion": {
     "EVE": "prevista (últimos 10)",
     "FUL": "prevista (últimos 10)"
@@ -1109,24 +1109,24 @@
    "derbi": "Derbi Tyne-Wear",
    "arbitro": null,
    "1x2": [
-    0.543,
-    0.286,
-    0.171
+    0.542,
+    0.29,
+    0.168
    ],
-   "goles": 2.28,
-   "over25": 0.398,
-   "ambos": 0.45,
+   "goles": 2.27,
+   "over25": 0.393,
+   "ambos": 0.443,
    "corners": 9.0,
-   "amarillas": 6.36,
+   "amarillas": 6.37,
    "marcador": [
     "1-0",
-    0.164
+    0.161
    ],
    "n_picks": 1,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T00:04Z",
+   "cuotas_capturadas": "2026-12-06T07:33Z",
    "alineacion": {
     "NEW": "prevista (últimos 10)",
     "SUN": "prevista (últimos 10)"
@@ -1148,24 +1148,24 @@
    "derbi": "Derbi del norte de Londres",
    "arbitro": null,
    "1x2": [
-    0.272,
-    0.26,
-    0.468
+    0.262,
+    0.262,
+    0.476
    ],
-   "goles": 3.37,
+   "goles": 3.39,
    "over25": 0.648,
-   "ambos": 0.686,
+   "ambos": 0.687,
    "corners": 8.5,
-   "amarillas": 4.72,
+   "amarillas": 4.73,
    "marcador": [
     "1-1",
-    0.108
+    0.106
    ],
    "n_picks": 1,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T00:04Z",
+   "cuotas_capturadas": "2026-12-06T07:33Z",
    "alineacion": {
     "TOT": "prevista (últimos 10)",
     "ARS": "prevista (últimos 10)"
