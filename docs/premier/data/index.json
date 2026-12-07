@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-06T21:43Z",
+ "actualizado": "2026-12-07T00:17Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -1187,24 +1187,24 @@
    "derbi": "Derbi del oeste de Londres",
    "arbitro": null,
    "1x2": [
-    0.346,
-    0.308,
-    0.346
+    0.322,
+    0.302,
+    0.376
    ],
-   "goles": 2.51,
-   "over25": 0.454,
-   "ambos": 0.548,
+   "goles": 2.5,
+   "over25": 0.455,
+   "ambos": 0.542,
    "corners": 10.59,
-   "amarillas": 3.57,
+   "amarillas": 3.58,
    "marcador": [
     "1-1",
-    0.146
+    0.143
    ],
    "n_picks": 0,
    "picks_desde": "2026-12-11T11:00Z",
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T21:40Z",
+   "cuotas_capturadas": "2026-12-07T00:14Z",
    "alineacion": {
     "FUL": "prevista (últimos 10)",
     "BRE": "prevista (últimos 10)"
@@ -1226,24 +1226,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.301,
-    0.279,
-    0.421
+    0.283,
+    0.286,
+    0.431
    ],
-   "goles": 2.96,
-   "over25": 0.562,
-   "ambos": 0.621,
-   "corners": 8.5,
-   "amarillas": 6.06,
+   "goles": 2.9,
+   "over25": 0.545,
+   "ambos": 0.614,
+   "corners": 8.45,
+   "amarillas": 6.08,
    "marcador": [
     "1-1",
-    0.125
+    0.132
    ],
    "n_picks": 0,
    "picks_desde": "2026-12-11T11:00Z",
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T21:40Z",
+   "cuotas_capturadas": "2026-12-07T00:14Z",
    "alineacion": {
     "IPS": "prevista (últimos 10)",
     "NEW": "prevista (últimos 10)"
@@ -1265,24 +1265,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.486,
-    0.276,
-    0.239
+    0.497,
+    0.269,
+    0.234
    ],
-   "goles": 2.89,
-   "over25": 0.541,
+   "goles": 2.9,
+   "over25": 0.546,
    "ambos": 0.597,
    "corners": 9.04,
    "amarillas": 4.03,
    "marcador": [
     "1-1",
-    0.127
+    0.124
    ],
    "n_picks": 0,
    "picks_desde": "2026-12-11T11:00Z",
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T21:40Z",
+   "cuotas_capturadas": "2026-12-07T00:14Z",
    "alineacion": {
     "LIV": "prevista (últimos 10)",
     "LEE": "prevista (últimos 10)"
@@ -1304,24 +1304,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.564,
-    0.244,
-    0.192
+    0.562,
+    0.249,
+    0.189
    ],
-   "goles": 3.19,
-   "over25": 0.611,
-   "ambos": 0.626,
-   "corners": 11.23,
+   "goles": 3.18,
+   "over25": 0.61,
+   "ambos": 0.629,
+   "corners": 11.19,
    "amarillas": 5.14,
    "marcador": [
     "2-1",
-    0.109
+    0.108
    ],
    "n_picks": 0,
    "picks_desde": "2026-12-11T11:00Z",
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T21:40Z",
+   "cuotas_capturadas": "2026-12-07T00:14Z",
    "alineacion": {
     "MCI": "prevista (últimos 10)",
     "CHE": "prevista (últimos 10)"
@@ -1343,15 +1343,15 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.628,
-    0.224,
-    0.148
+    0.625,
+    0.228,
+    0.146
    ],
-   "goles": 3.24,
-   "over25": 0.624,
-   "ambos": 0.609,
+   "goles": 3.21,
+   "over25": 0.615,
+   "ambos": 0.601,
    "corners": 9.62,
-   "amarillas": 5.02,
+   "amarillas": 5.04,
    "marcador": [
     "2-1",
     0.108
@@ -1360,7 +1360,7 @@
    "picks_desde": "2026-12-11T11:00Z",
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T21:40Z",
+   "cuotas_capturadas": "2026-12-07T00:14Z",
    "alineacion": {
     "ARS": "prevista (últimos 10)",
     "BOU": "prevista (últimos 10)"
@@ -1382,24 +1382,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.578,
-    0.254,
-    0.168
+    0.585,
+    0.251,
+    0.164
    ],
-   "goles": 2.82,
-   "over25": 0.527,
-   "ambos": 0.551,
-   "corners": 9.17,
-   "amarillas": 4.24,
+   "goles": 2.83,
+   "over25": 0.534,
+   "ambos": 0.553,
+   "corners": 9.15,
+   "amarillas": 4.26,
    "marcador": [
     "1-0",
-    0.119
+    0.121
    ],
    "n_picks": 0,
    "picks_desde": "2026-12-11T11:00Z",
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T21:40Z",
+   "cuotas_capturadas": "2026-12-07T00:14Z",
    "alineacion": {
     "BHA": "prevista (últimos 10)",
     "EVE": "prevista (últimos 10)"
@@ -1421,24 +1421,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.348,
-    0.297,
+    0.35,
+    0.295,
     0.355
    ],
    "goles": 2.76,
-   "over25": 0.515,
-   "ambos": 0.594,
+   "over25": 0.514,
+   "ambos": 0.595,
    "corners": 8.38,
    "amarillas": 4.85,
    "marcador": [
     "1-1",
-    0.138
+    0.139
    ],
    "n_picks": 0,
    "picks_desde": "2026-12-11T11:00Z",
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T21:40Z",
+   "cuotas_capturadas": "2026-12-07T00:14Z",
    "alineacion": {
     "SUN": "prevista (últimos 10)",
     "NFO": "prevista (últimos 10)"
@@ -1460,24 +1460,24 @@
    "derbi": "Derbi de las Midlands",
    "arbitro": null,
    "1x2": [
-    0.264,
-    0.28,
-    0.456
+    0.26,
+    0.283,
+    0.457
    ],
-   "goles": 2.82,
-   "over25": 0.529,
+   "goles": 2.81,
+   "over25": 0.527,
    "ambos": 0.59,
-   "corners": 9.1,
+   "corners": 9.08,
    "amarillas": 4.44,
    "marcador": [
     "1-1",
-    0.128
+    0.129
    ],
    "n_picks": 0,
    "picks_desde": "2026-12-11T11:00Z",
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T21:40Z",
+   "cuotas_capturadas": "2026-12-07T00:14Z",
    "alineacion": {
     "COV": "prevista (últimos 10)",
     "AVL": "prevista (últimos 10)"
@@ -1499,24 +1499,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.377,
-    0.283,
-    0.34
+    0.368,
+    0.285,
+    0.346
    ],
-   "goles": 2.9,
-   "over25": 0.546,
-   "ambos": 0.612,
+   "goles": 2.89,
+   "over25": 0.545,
+   "ambos": 0.615,
    "corners": 10.22,
-   "amarillas": 4.43,
+   "amarillas": 4.42,
    "marcador": [
     "1-1",
-    0.128
+    0.13
    ],
    "n_picks": 0,
    "picks_desde": "2026-12-11T11:00Z",
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T21:40Z",
+   "cuotas_capturadas": "2026-12-07T00:14Z",
    "alineacion": {
     "CRY": "prevista (últimos 10)",
     "MUN": "prevista (últimos 10)"
@@ -1538,24 +1538,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.188,
-    0.255,
-    0.557
+    0.198,
+    0.252,
+    0.549
    ],
-   "goles": 3.06,
-   "over25": 0.58,
-   "ambos": 0.61,
-   "corners": 10.38,
-   "amarillas": 4.33,
+   "goles": 3.01,
+   "over25": 0.576,
+   "ambos": 0.6,
+   "corners": 10.39,
+   "amarillas": 4.31,
    "marcador": [
     "1-1",
-    0.117
+    0.116
    ],
    "n_picks": 0,
    "picks_desde": "2026-12-11T11:00Z",
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T21:40Z",
+   "cuotas_capturadas": "2026-12-07T00:14Z",
    "alineacion": {
     "HUL": "prevista (últimos 10)",
     "TOT": "prevista (últimos 10)"
