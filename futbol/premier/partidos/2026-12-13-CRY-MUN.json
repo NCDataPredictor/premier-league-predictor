@@ -71,25 +71,32 @@
     "p_juega": 0.5
    },
    {
+    "jugador": "MUN-847983",
+    "nombre": "Lisandro Martínez",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "MUN-1358581",
     "nombre": "Leny Yoro",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
    },
    {
     "jugador": "MUN-362694",
     "nombre": "Luke Shaw",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "MUN-696365",
     "nombre": "Marcus Rashford",
     "motivo": "lesion",
-    "regreso": "Hip injury - Unknown return date",
-    "p_juega": 0.0
+    "regreso": "Hip injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "MUN-1292810",
