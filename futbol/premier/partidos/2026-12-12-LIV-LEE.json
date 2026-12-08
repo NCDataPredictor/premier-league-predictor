@@ -58,8 +58,8 @@
     "jugador": "LIV-806552",
     "nombre": "Cody Gakpo",
     "motivo": "lesion",
-    "regreso": "Calf injury - Expected back 12 Dec",
-    "p_juega": 0.0
+    "regreso": "Calf injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "LIV-956683",

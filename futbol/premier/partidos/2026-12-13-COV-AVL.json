@@ -71,13 +71,6 @@
   ],
   "AVL": [
    {
-    "jugador": "AVL-419664",
-    "nombre": "Tyrone Mings",
-    "motivo": "lesion",
-    "regreso": "Hamstring injury - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "AVL-1185748",
     "nombre": "Amadou Onana",
     "motivo": "lesion",
