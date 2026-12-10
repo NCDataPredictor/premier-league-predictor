@@ -51,8 +51,8 @@
     "jugador": "HUL-956161",
     "nombre": "Joe Gelhardt",
     "motivo": "lesion",
-    "regreso": "Thigh injury - Expected back 14 Dec",
-    "p_juega": 0.0
+    "regreso": "Thigh injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "HUL-538112",
@@ -72,8 +72,8 @@
     "jugador": "HUL-1272349",
     "nombre": "Elliot Stroud",
     "motivo": "lesion",
-    "regreso": "Calf injury - 25% chance of playing",
-    "p_juega": 0.25
+    "regreso": "Calf injury - Unknown return date",
+    "p_juega": 0.0
    }
   ],
   "TOT": [
@@ -89,13 +89,6 @@
     "nombre": "Xavi Simons",
     "motivo": "lesion",
     "regreso": "Knee injury - Unknown return date",
-    "p_juega": 0.0
-   },
-   {
-    "jugador": "TOT-1288111",
-    "nombre": "Mathys Tel",
-    "motivo": "lesion",
-    "regreso": "Ankle injury - Unknown return date",
     "p_juega": 0.0
    },
    {

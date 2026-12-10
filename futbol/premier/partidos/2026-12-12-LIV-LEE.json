@@ -34,6 +34,13 @@
     "p_juega": 0.0
    },
    {
+    "jugador": "LIV-209405",
+    "nombre": "Virgil van Dijk",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "LIV-1113690",
     "nombre": "Conor Bradley",
     "motivo": "lesion",
