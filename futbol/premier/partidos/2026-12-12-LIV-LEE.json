@@ -34,13 +34,6 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "LIV-966018",
-    "nombre": "Jeremie Frimpong",
-    "motivo": "lesion",
-    "regreso": "Illness - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "LIV-1113690",
     "nombre": "Conor Bradley",
     "motivo": "lesion",
@@ -53,13 +46,6 @@
     "motivo": "lesion",
     "regreso": "Knee injury - Expected back 12 Dec",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "LIV-806552",
-    "nombre": "Cody Gakpo",
-    "motivo": "lesion",
-    "regreso": "Calf injury - 50% chance of playing",
-    "p_juega": 0.5
    },
    {
     "jugador": "LIV-956683",
