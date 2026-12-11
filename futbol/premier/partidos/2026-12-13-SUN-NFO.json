@@ -41,6 +41,13 @@
     "p_juega": 0.75
    },
    {
+    "jugador": "SUN-600524",
+    "nombre": "Reinildo",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "SUN-277771",
     "nombre": "Thomas Meunier",
     "motivo": "sancion",
@@ -72,7 +79,7 @@
     "jugador": "SUN-1359649",
     "nombre": "Noah Sadiki",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
+    "regreso": "Calf injury - 75% chance of playing",
     "p_juega": 0.75
    },
    {
