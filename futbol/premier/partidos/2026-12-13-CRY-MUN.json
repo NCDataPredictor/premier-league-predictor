@@ -30,7 +30,7 @@
     "jugador": "CRY-1120224",
     "nombre": "Tyrick Mitchell",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
+    "regreso": "Knee injury - 75% chance of playing",
     "p_juega": 0.75
    },
    {
@@ -48,11 +48,11 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "CRY-664444",
-    "nombre": "Takehiro Tomiyasu",
+    "jugador": "CRY-672469",
+    "nombre": "Ben Chilwell",
     "motivo": "lesion",
-    "regreso": "Calf injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
    }
   ],
   "MUN": [

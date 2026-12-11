@@ -69,6 +69,13 @@
     "p_juega": 0.0
    },
    {
+    "jugador": "SUN-1359649",
+    "nombre": "Noah Sadiki",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "SUN-1123947",
     "nombre": "Romaine Mundle",
     "motivo": "lesion",
