@@ -1,0 +1,27 @@
+name: Prueba ESPN pases (temporal)
+on:
+  push:
+    branches: ["claude/espn-pases-*"]
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - name: ESPN con pases totales
+        run: |
+          python -m futbol.datos.espn premier --dias 12
+          python - <<'P'
+          import json, glob
+          for f in glob.glob("futbol/premier/historico/espn_*.json"):
+              for p in json.load(open(f)):
+                  js = [j for t in p["jugadores"].values() for j in t if j.get("jugo")]
+                  con = [j for j in js if "pases" in j]
+                  ej = max(con, key=lambda j: j["pases"]) if con else None
+                  print(p["id"], p.get("pases_totales"), f"{len(con)}/{len(js)}", ej and (ej["nombre"], ej["pases"], ej.get("pases_ok")))
+          P
+      - name: Recuento con pases (sin escribir nada)
+        run: python -c "from futbol import recuento; print('ok')"
