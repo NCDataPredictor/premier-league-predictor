@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-12T14:49Z",
+ "actualizado": "2026-12-12T15:02Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -1187,18 +1187,18 @@
    "derbi": "Derbi del oeste de Londres",
    "arbitro": null,
    "1x2": [
-    0.268,
-    0.302,
-    0.429
+    0.273,
+    0.304,
+    0.423
    ],
    "goles": 2.44,
-   "over25": 0.439,
-   "ambos": 0.52,
-   "corners": 11.22,
+   "over25": 0.438,
+   "ambos": 0.524,
+   "corners": 11.18,
    "amarillas": 3.63,
    "marcador": [
     "1-1",
-    0.14
+    0.141
    ],
    "n_picks": 0,
    "picks_desde": null,
@@ -1226,18 +1226,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.279,
-    0.278,
-    0.443
+    0.28,
+    0.274,
+    0.446
    ],
-   "goles": 3.01,
-   "over25": 0.572,
-   "ambos": 0.637,
-   "corners": 8.29,
+   "goles": 3.03,
+   "over25": 0.577,
+   "ambos": 0.63,
+   "corners": 8.28,
    "amarillas": 5.53,
    "marcador": [
     "1-1",
-    0.13
+    0.12
    ],
    "n_picks": 2,
    "picks_desde": null,
@@ -1265,15 +1265,15 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.526,
-    0.258,
+    0.53,
+    0.256,
     0.215
    ],
-   "goles": 3.12,
-   "over25": 0.592,
-   "ambos": 0.628,
-   "corners": 9.06,
-   "amarillas": 4.22,
+   "goles": 3.14,
+   "over25": 0.599,
+   "ambos": 0.634,
+   "corners": 9.07,
+   "amarillas": 4.2,
    "marcador": [
     "1-1",
     0.116
@@ -1304,18 +1304,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.521,
-    0.267,
-    0.212
+    0.524,
+    0.263,
+    0.213
    ],
-   "goles": 2.92,
-   "over25": 0.551,
+   "goles": 2.94,
+   "over25": 0.561,
    "ambos": 0.598,
-   "corners": 11.25,
-   "amarillas": 5.17,
+   "corners": 11.23,
+   "amarillas": 5.16,
    "marcador": [
     "1-1",
-    0.126
+    0.119
    ],
    "n_picks": 1,
    "picks_desde": null,
@@ -1343,18 +1343,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.623,
-    0.229,
-    0.149
+    0.621,
+    0.231,
+    0.148
    ],
-   "goles": 3.18,
-   "over25": 0.61,
-   "ambos": 0.603,
-   "corners": 9.68,
+   "goles": 3.2,
+   "over25": 0.613,
+   "ambos": 0.605,
+   "corners": 9.67,
    "amarillas": 5.02,
    "marcador": [
     "2-1",
-    0.112
+    0.108
    ],
    "n_picks": 4,
    "picks_desde": null,
@@ -1382,18 +1382,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.566,
-    0.257,
-    0.177
+    0.572,
+    0.256,
+    0.172
    ],
-   "goles": 2.83,
+   "goles": 2.82,
    "over25": 0.531,
-   "ambos": 0.56,
-   "corners": 9.23,
+   "ambos": 0.555,
+   "corners": 9.22,
    "amarillas": 4.23,
    "marcador": [
     "1-0",
-    0.118
+    0.121
    ],
    "n_picks": 0,
    "picks_desde": null,
@@ -1421,20 +1421,20 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.261,
-    0.308,
-    0.431
+    0.259,
+    0.309,
+    0.432
    ],
-   "goles": 2.39,
-   "over25": 0.422,
-   "ambos": 0.509,
-   "corners": 8.39,
-   "amarillas": 4.89,
+   "goles": 2.4,
+   "over25": 0.429,
+   "ambos": 0.515,
+   "corners": 8.45,
+   "amarillas": 4.88,
    "marcador": [
     "1-1",
-    0.146
+    0.142
    ],
-   "n_picks": 0,
+   "n_picks": 2,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
@@ -1460,18 +1460,18 @@
    "derbi": "Derbi de las Midlands",
    "arbitro": null,
    "1x2": [
-    0.262,
-    0.293,
-    0.445
+    0.265,
+    0.288,
+    0.447
    ],
-   "goles": 2.76,
-   "over25": 0.516,
-   "ambos": 0.589,
+   "goles": 2.74,
+   "over25": 0.506,
+   "ambos": 0.583,
    "corners": 9.11,
-   "amarillas": 4.44,
+   "amarillas": 4.4,
    "marcador": [
     "1-1",
-    0.136
+    0.138
    ],
    "n_picks": 0,
    "picks_desde": null,
@@ -1499,18 +1499,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.367,
-    0.277,
-    0.356
+    0.363,
+    0.278,
+    0.36
    ],
-   "goles": 3.14,
-   "over25": 0.603,
-   "ambos": 0.658,
+   "goles": 3.13,
+   "over25": 0.595,
+   "ambos": 0.657,
    "corners": 10.62,
-   "amarillas": 4.64,
+   "amarillas": 4.63,
    "marcador": [
     "1-1",
-    0.119
+    0.124
    ],
    "n_picks": 2,
    "picks_desde": null,
@@ -1538,20 +1538,20 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.198,
-    0.267,
-    0.535
+    0.204,
+    0.271,
+    0.525
    ],
    "goles": 2.73,
-   "over25": 0.509,
-   "ambos": 0.552,
-   "corners": 10.48,
+   "over25": 0.513,
+   "ambos": 0.558,
+   "corners": 10.53,
    "amarillas": 4.22,
    "marcador": [
     "1-1",
-    0.126
+    0.127
    ],
-   "n_picks": 0,
+   "n_picks": 4,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
