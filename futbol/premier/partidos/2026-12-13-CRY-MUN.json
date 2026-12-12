@@ -67,8 +67,8 @@
     "jugador": "MUN-847983",
     "nombre": "Lisandro Martínez",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Unspecified injury - 25% chance of playing",
+    "p_juega": 0.25
    },
    {
     "jugador": "MUN-1358581",

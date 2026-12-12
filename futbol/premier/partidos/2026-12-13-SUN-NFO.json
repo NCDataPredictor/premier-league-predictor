@@ -58,15 +58,15 @@
     "jugador": "SUN-1049999",
     "nombre": "Enzo Le Fée",
     "motivo": "lesion",
-    "regreso": "Knee injury - Expected back 13 Dec",
+    "regreso": "Knee injury - Unknown return date",
     "p_juega": 0.0
    },
    {
     "jugador": "SUN-1285866",
     "nombre": "Habib Diarra",
     "motivo": "lesion",
-    "regreso": "Muscular injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Muscular injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "SUN-207236",
@@ -93,8 +93,8 @@
     "jugador": "SUN-940446",
     "nombre": "Brian Brobbey",
     "motivo": "lesion",
-    "regreso": "Muscular injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Muscular injury - 75% chance of playing",
+    "p_juega": 0.75
    }
   ],
   "NFO": [
@@ -118,6 +118,13 @@
     "motivo": "lesion",
     "regreso": "Muscular injury - Expected back 30 Dec",
     "p_juega": 0.0
+   },
+   {
+    "jugador": "NFO-1082102",
+    "nombre": "Igor Jesus",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
    }
   ]
  },

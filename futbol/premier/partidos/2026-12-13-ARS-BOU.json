@@ -30,15 +30,15 @@
     "jugador": "ARS-961995",
     "nombre": "Bukayo Saka",
     "motivo": "lesion",
-    "regreso": "Thigh injury - Expected back 20 Dec",
+    "regreso": "Thigh injury - Expected back 27 Dec",
     "p_juega": 0.0
    },
    {
     "jugador": "ARS-1031325",
     "nombre": "Martín Zubimendi",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - Expected back 13 Dec",
-    "p_juega": 0.0
+    "regreso": "Hamstring injury - 75% chance of playing",
+    "p_juega": 0.75
    }
   ],
   "BOU": [

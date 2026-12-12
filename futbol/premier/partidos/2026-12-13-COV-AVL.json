@@ -37,8 +37,8 @@
     "jugador": "COV-1257648",
     "nombre": "Aurèle Amenda",
     "motivo": "lesion",
-    "regreso": "Calf injury - Unknown return date",
-    "p_juega": 0.0
+    "regreso": "Calf injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "COV-962000",
@@ -75,13 +75,6 @@
     "nombre": "Amadou Onana",
     "motivo": "lesion",
     "regreso": "Knee injury - Unknown return date",
-    "p_juega": 0.0
-   },
-   {
-    "jugador": "AVL-1051097",
-    "nombre": "Matteo Ruggeri",
-    "motivo": "lesion",
-    "regreso": "Hamstring injury - Expected back 13 Dec",
     "p_juega": 0.0
    }
   ]

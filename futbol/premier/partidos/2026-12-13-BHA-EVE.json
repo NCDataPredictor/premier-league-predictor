@@ -30,7 +30,7 @@
     "jugador": "BHA-201690",
     "nombre": "Lewis Dunk",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - Unknown return date",
+    "regreso": "Hip injury - Unknown return date",
     "p_juega": 0.0
    },
    {
@@ -44,8 +44,8 @@
     "jugador": "BHA-866686",
     "nombre": "Matthew O'Riley",
     "motivo": "lesion",
-    "regreso": "Ankle injury - Unknown return date",
-    "p_juega": 0.0
+    "regreso": "Ankle injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "BHA-1782648",
@@ -58,8 +58,8 @@
     "jugador": "BHA-1423616",
     "nombre": "Stefanos Tzimas",
     "motivo": "lesion",
-    "regreso": "Lack of match fitness - 25% chance of playing",
-    "p_juega": 0.25
+    "regreso": "Lack of match fitness - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "BHA-fpl139",
@@ -72,7 +72,7 @@
     "jugador": "BHA-1602352",
     "nombre": "Malick Junior Yalcouyé",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - Unknown return date",
+    "regreso": "Knee injury - Unknown return date",
     "p_juega": 0.0
    },
    {

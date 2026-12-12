@@ -34,13 +34,6 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "FUL-503659",
-    "nombre": "Joachim Andersen",
-    "motivo": "lesion",
-    "regreso": "Unspecified injury - Unknown return date",
-    "p_juega": 0.0
-   },
-   {
     "jugador": "FUL-877401",
     "nombre": "Calvin Bassey",
     "motivo": "sancion",
@@ -51,7 +44,7 @@
     "jugador": "FUL-889534",
     "nombre": "Emile Smith Rowe",
     "motivo": "lesion",
-    "regreso": "Hip injury - Expected back 12 Dec",
+    "regreso": "Hip injury - Unknown return date",
     "p_juega": 0.0
    },
    {
@@ -65,22 +58,22 @@
     "jugador": "FUL-1422593",
     "nombre": "Joshua King",
     "motivo": "lesion",
-    "regreso": "Ankle injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Ankle injury - Expected back 16 Jan",
+    "p_juega": 0.0
    },
    {
     "jugador": "FUL-773991",
     "nombre": "Ryan Sessegnon",
     "motivo": "lesion",
-    "regreso": "Thigh injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
    },
    {
     "jugador": "FUL-1339269",
     "nombre": "Hugo Larsson",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Muscular injury - Expected back 26 Dec",
+    "p_juega": 0.0
    }
   ],
   "BRE": [
@@ -88,7 +81,7 @@
     "jugador": "BRE-961306",
     "nombre": "Nathan Collins",
     "motivo": "lesion",
-    "regreso": "Knee injury - Expected back 12 Dec",
+    "regreso": "Knee injury - Expected back 19 Dec",
     "p_juega": 0.0
    },
    {
@@ -102,28 +95,35 @@
     "jugador": "BRE-1002039",
     "nombre": "Aaron Hickey",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - Expected back 12 Dec",
+    "regreso": "Hamstring injury - Expected back 19 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1572340",
+    "nombre": "Jannik Schuster",
+    "motivo": "lesion",
+    "regreso": "Knock - Unknown return date",
     "p_juega": 0.0
    },
    {
     "jugador": "BRE-1276312",
     "nombre": "Antoni Milambo",
     "motivo": "lesion",
-    "regreso": "Lack of match fitness - Expected back 12 Dec",
+    "regreso": "Lack of match fitness - Expected back 19 Dec",
     "p_juega": 0.0
    },
    {
     "jugador": "BRE-1413853",
     "nombre": "Kaye Furo",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - Unknown return date",
-    "p_juega": 0.0
+    "regreso": "Foot injury - 25% chance of playing",
+    "p_juega": 0.25
    },
    {
     "jugador": "BRE-184321",
     "nombre": "Callum Wilson",
     "motivo": "lesion",
-    "regreso": "Ankle injury - Expected back 12 Dec",
+    "regreso": "Ankle injury - Expected back 19 Dec",
     "p_juega": 0.0
    }
   ]
