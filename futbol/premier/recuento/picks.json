@@ -623,6 +623,54 @@
    "estado": "ganado",
    "real": 3,
    "u": 1.05
+  },
+  "2026-12-12-IPS-NEW|equipo|partido|tarjetas|4.5|over": {
+   "id": "2026-12-12-IPS-NEW",
+   "jornada": 15,
+   "fecha": "2026-12-12",
+   "local": "IPS",
+   "visitante": "NEW",
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "linea": 4.5,
+   "lado": "over",
+   "cuota": 1.95,
+   "casa": "Kambi (Unibet)",
+   "p": 0.541,
+   "p_modelo": 0.684,
+   "p_casa": 0.47,
+   "ev": 0.055,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 6,
+   "u": 0.95
+  },
+  "2026-12-12-IPS-NEW|equipo|partido|corners|9.5|under": {
+   "id": "2026-12-12-IPS-NEW",
+   "jornada": 15,
+   "fecha": "2026-12-12",
+   "local": "IPS",
+   "visitante": "NEW",
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "corners",
+   "linea": 9.5,
+   "lado": "under",
+   "cuota": 1.92,
+   "casa": "Kambi (Unibet)",
+   "p": 0.546,
+   "p_modelo": 0.674,
+   "p_casa": 0.48,
+   "ev": 0.048,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 9,
+   "u": 0.92
   }
  },
  "partidos": {
@@ -1405,6 +1453,110 @@
    ],
    "over25_modelo": 0.647,
    "goles": 2
+  },
+  "2026-12-12-FUL-BRE": {
+   "id": "2026-12-12-FUL-BRE",
+   "jornada": 15,
+   "fecha": "2026-12-12",
+   "local": "FUL",
+   "visitante": "BRE",
+   "marcador": "0-2",
+   "resultado": 2,
+   "modelo": [
+    0.273,
+    0.304,
+    0.423
+   ],
+   "mercado": [
+    0.3095,
+    0.2769,
+    0.4136
+   ],
+   "pinnacle": [
+    0.3137016223885891,
+    0.27637735003640573,
+    0.4099210275750051
+   ],
+   "over25_modelo": 0.438,
+   "goles": 2
+  },
+  "2026-12-12-IPS-NEW": {
+   "id": "2026-12-12-IPS-NEW",
+   "jornada": 15,
+   "fecha": "2026-12-12",
+   "local": "IPS",
+   "visitante": "NEW",
+   "marcador": "0-3",
+   "resultado": 2,
+   "modelo": [
+    0.28,
+    0.274,
+    0.446
+   ],
+   "mercado": [
+    0.2616,
+    0.2637,
+    0.4747
+   ],
+   "pinnacle": [
+    0.25534534411293963,
+    0.26650798210694787,
+    0.4781466737801124
+   ],
+   "over25_modelo": 0.577,
+   "goles": 3
+  },
+  "2026-12-12-LIV-LEE": {
+   "id": "2026-12-12-LIV-LEE",
+   "jornada": 15,
+   "fecha": "2026-12-12",
+   "local": "LIV",
+   "visitante": "LEE",
+   "marcador": "0-0",
+   "resultado": 1,
+   "modelo": [
+    0.53,
+    0.256,
+    0.215
+   ],
+   "mercado": [
+    0.4902,
+    0.2573,
+    0.2525
+   ],
+   "pinnacle": [
+    0.4967490247074122,
+    0.25487646293888166,
+    0.2483745123537061
+   ],
+   "over25_modelo": 0.599,
+   "goles": 0
+  },
+  "2026-12-12-MCI-CHE": {
+   "id": "2026-12-12-MCI-CHE",
+   "jornada": 15,
+   "fecha": "2026-12-12",
+   "local": "MCI",
+   "visitante": "CHE",
+   "marcador": "3-3",
+   "resultado": 1,
+   "modelo": [
+    0.54,
+    0.259,
+    0.201
+   ],
+   "mercado": [
+    0.5767,
+    0.2205,
+    0.2028
+   ],
+   "pinnacle": [
+    0.5827175670439211,
+    0.21868277235131417,
+    0.1985996606047649
+   ],
+   "over25_modelo": 0.562,
+   "goles": 6
   }
  }
 }
