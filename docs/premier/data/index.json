@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-12T14:07Z",
+ "actualizado": "2026-12-12T14:25Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -1317,7 +1317,7 @@
     "1-1",
     0.126
    ],
-   "n_picks": 0,
+   "n_picks": 1,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
