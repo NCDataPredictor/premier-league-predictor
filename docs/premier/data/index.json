@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-13T03:17Z",
+ "actualizado": "2026-12-13T05:35Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -1360,7 +1360,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2026-12-13T03:15Z",
+   "cuotas_capturadas": "2026-12-13T05:33Z",
    "alineacion": {
     "ARS": "prevista (últimos 10)",
     "BOU": "prevista (últimos 10)"
@@ -1399,7 +1399,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-13T03:15Z",
+   "cuotas_capturadas": "2026-12-13T05:33Z",
    "alineacion": {
     "BHA": "prevista (últimos 10)",
     "EVE": "prevista (últimos 10)"
@@ -1438,7 +1438,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-13T03:15Z",
+   "cuotas_capturadas": "2026-12-13T05:33Z",
    "alineacion": {
     "SUN": "prevista (últimos 10)",
     "NFO": "prevista (últimos 10)"
@@ -1477,7 +1477,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-13T03:15Z",
+   "cuotas_capturadas": "2026-12-13T05:33Z",
    "alineacion": {
     "COV": "prevista (últimos 10)",
     "AVL": "prevista (últimos 10)"
@@ -1516,7 +1516,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-13T03:15Z",
+   "cuotas_capturadas": "2026-12-13T05:33Z",
    "alineacion": {
     "CRY": "prevista (últimos 10)",
     "MUN": "prevista (últimos 10)"
@@ -1555,7 +1555,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-13T03:15Z",
+   "cuotas_capturadas": "2026-12-13T05:33Z",
    "alineacion": {
     "HUL": "prevista (últimos 10)",
     "TOT": "prevista (últimos 10)"
