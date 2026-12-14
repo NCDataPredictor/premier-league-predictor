@@ -815,6 +815,78 @@
    "estado": "ganado",
    "real": 39,
    "u": 0.88
+  },
+  "2026-12-13-CRY-MUN|equipo|MUN|remates|16.5|over": {
+   "id": "2026-12-13-CRY-MUN",
+   "jornada": 15,
+   "fecha": "2026-12-13",
+   "local": "CRY",
+   "visitante": "MUN",
+   "tipo": "equipo",
+   "jugador": "MUN",
+   "equipo": "MUN",
+   "stat": "remates",
+   "linea": 16.5,
+   "lado": "over",
+   "cuota": 2.12,
+   "casa": "Kambi (Unibet)",
+   "p": 0.506,
+   "p_modelo": 0.79,
+   "p_casa": 0.424,
+   "ev": 0.073,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 25,
+   "u": 1.12
+  },
+  "2026-12-13-CRY-MUN|equipo|CRY|remates|12.5|under": {
+   "id": "2026-12-13-CRY-MUN",
+   "jornada": 15,
+   "fecha": "2026-12-13",
+   "local": "CRY",
+   "visitante": "MUN",
+   "tipo": "equipo",
+   "jugador": "CRY",
+   "equipo": "CRY",
+   "stat": "remates",
+   "linea": 12.5,
+   "lado": "under",
+   "cuota": 1.95,
+   "casa": "Kambi (Unibet)",
+   "p": 0.534,
+   "p_modelo": 0.69,
+   "p_casa": 0.458,
+   "ev": 0.041,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 9,
+   "u": 0.95
+  },
+  "2026-12-13-CRY-MUN|jugador|Dean Henderson|atajadas|3.5|over": {
+   "id": "2026-12-13-CRY-MUN",
+   "jornada": 15,
+   "fecha": "2026-12-13",
+   "local": "CRY",
+   "visitante": "MUN",
+   "tipo": "jugador",
+   "jugador": "Dean Henderson",
+   "equipo": "CRY",
+   "stat": "atajadas",
+   "linea": 3.5,
+   "lado": "over",
+   "cuota": 1.78,
+   "casa": null,
+   "p": 0.58,
+   "p_modelo": 0.819,
+   "p_casa": 0.52,
+   "ev": 0.032,
+   "error_cuota": null,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 7,
+   "u": 0.78
   }
  },
  "partidos": {
@@ -1805,6 +1877,32 @@
    ],
    "over25_modelo": 0.516,
    "goles": 6
+  },
+  "2026-12-13-CRY-MUN": {
+   "id": "2026-12-13-CRY-MUN",
+   "jornada": 15,
+   "fecha": "2026-12-13",
+   "local": "CRY",
+   "visitante": "MUN",
+   "marcador": "2-1",
+   "resultado": 0,
+   "modelo": [
+    0.301,
+    0.286,
+    0.413
+   ],
+   "mercado": [
+    0.3124,
+    0.2585,
+    0.4291
+   ],
+   "pinnacle": [
+    0.31561461794019935,
+    0.2566445182724252,
+    0.4277408637873754
+   ],
+   "over25_modelo": 0.541,
+   "goles": 3
   }
  }
 }
