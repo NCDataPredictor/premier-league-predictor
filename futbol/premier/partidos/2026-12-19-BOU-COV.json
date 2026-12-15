@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-19-BOU-COV",
+ "fuente": "espn",
+ "fuente_id": "401878740",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 16,
+  "fecha": "2026-12-19",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2026-12-19T15:00:00Z",
+  "local": "BOU",
+  "visitante": "COV",
+  "estadio": "Vitality Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "BOU": [
+   {
+    "jugador": "BOU-1027447",
+    "nombre": "Julián Araujo",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOU-1449690",
+    "nombre": "Alex Tóth",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOU-1158512",
+    "nombre": "Juanlu Sánchez",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "COV": [
+   {
+    "jugador": "COV-fpl180",
+    "nombre": "Luke Woolfenden",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-962000",
+    "nombre": "Josh Eccles",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-fpl193",
+    "nombre": "Haji Wright",
+    "motivo": "lesion",
+    "regreso": "Lack of match fitness - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-643717",
+    "nombre": "Taiwo Awoniyi",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

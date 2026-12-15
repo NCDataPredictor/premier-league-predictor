@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-20-NFO-EVE",
+ "fuente": "espn",
+ "fuente_id": "401879198",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 16,
+  "fecha": "2026-12-20",
+  "hora_local": "14:00",
+  "hora_bogota": "09:00",
+  "utc": "2026-12-20T14:00:00Z",
+  "local": "NFO",
+  "visitante": "EVE",
+  "estadio": "The City Ground",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "NFO": [
+   {
+    "jugador": "NFO-1458711",
+    "nombre": "Murillo",
+    "motivo": "sancion",
+    "regreso": "Suspended until 27 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NFO-1622290",
+    "nombre": "Nicolò Savona",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NFO-1107648",
+    "nombre": "James McAtee",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NFO-827315",
+    "nombre": "Nicolás Domínguez",
+    "motivo": "lesion",
+    "regreso": "Muscular injury - Expected back 30 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NFO-1082102",
+    "nombre": "Igor Jesus",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ],
+  "EVE": [
+   {
+    "jugador": "EVE-266520",
+    "nombre": "Christian Nørgaard",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-19-BRE-NEW",
+ "fuente": "espn",
+ "fuente_id": "401879203",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 16,
+  "fecha": "2026-12-19",
+  "hora_local": "12:30",
+  "hora_bogota": "07:30",
+  "utc": "2026-12-19T12:30:00Z",
+  "local": "BRE",
+  "visitante": "NEW",
+  "estadio": "Gtech Community Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "BRE": [
+   {
+    "jugador": "BRE-961306",
+    "nombre": "Nathan Collins",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Expected back 19 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-552718",
+    "nombre": "Kristoffer Ajer",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "BRE-562892",
+    "nombre": "Rico Henry",
+    "motivo": "lesion",
+    "regreso": "Hip injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1002039",
+    "nombre": "Aaron Hickey",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 19 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1572340",
+    "nombre": "Jannik Schuster",
+    "motivo": "lesion",
+    "regreso": "Knock - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1157236",
+    "nombre": "Yehor Yarmoliuk",
+    "motivo": "lesion",
+    "regreso": "Concussion - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "BRE-1413853",
+    "nombre": "Kaye Furo",
+    "motivo": "lesion",
+    "regreso": "Foot injury - 25% chance of playing",
+    "p_juega": 0.25
+   },
+   {
+    "jugador": "BRE-184321",
+    "nombre": "Callum Wilson",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Expected back 19 Dec",
+    "p_juega": 0.0
+   }
+  ],
+  "NEW": [
+   {
+    "jugador": "NEW-1438570",
+    "nombre": "Ewen Jaouen",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NEW-1107910",
+    "nombre": "Valentino Livramento",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NEW-1050166",
+    "nombre": "Anthony Elanga",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "NEW-860975",
+    "nombre": "Joseph Willock",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

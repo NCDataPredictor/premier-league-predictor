@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-21-CHE-AVL",
+ "fuente": "espn",
+ "fuente_id": "401879202",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 16,
+  "fecha": "2026-12-21",
+  "hora_local": "20:00",
+  "hora_bogota": "15:00",
+  "utc": "2026-12-21T20:00:00Z",
+  "local": "CHE",
+  "visitante": "AVL",
+  "estadio": "Stamford Bridge",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "CHE": [
+   {
+    "jugador": "CHE-807729",
+    "nombre": "Reece James",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1413846",
+    "nombre": "Jorrel Hato",
+    "motivo": "lesion",
+    "regreso": "Back injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1137668",
+    "nombre": "Moisés Caicedo",
+    "motivo": "lesion",
+    "regreso": "Back injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "CHE-1021382",
+    "nombre": "João Pedro",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1183148",
+    "nombre": "Emanuel Emegha",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "CHE-1494947",
+    "nombre": "Aaron Anselmino",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "AVL": [
+   {
+    "jugador": "AVL-258269",
+    "nombre": "Victor Nilsson Lindelöf",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "AVL-1185748",
+    "nombre": "Amadou Onana",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "AVL-343748",
+    "nombre": "Leon Goretzka",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

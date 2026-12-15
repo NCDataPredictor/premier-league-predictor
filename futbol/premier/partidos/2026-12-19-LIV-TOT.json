@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-19-LIV-TOT",
+ "fuente": "espn",
+ "fuente_id": "401879200",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 16,
+  "fecha": "2026-12-19",
+  "hora_local": "17:30",
+  "hora_bogota": "12:30",
+  "utc": "2026-12-19T17:30:00Z",
+  "local": "LIV",
+  "visitante": "TOT",
+  "estadio": "Anfield",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "LIV": [
+   {
+    "jugador": "LIV-fpl354",
+    "nombre": "Vitezslav Jaros",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-209405",
+    "nombre": "Virgil van Dijk",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "LIV-1113690",
+    "nombre": "Conor Bradley",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1609209",
+    "nombre": "Giovanni Leoni",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-956683",
+    "nombre": "Ryan Gravenberch",
+    "motivo": "lesion",
+    "regreso": "Foot injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1197030",
+    "nombre": "Hugo Ekitiké",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "TOT": [
+   {
+    "jugador": "TOT-974618",
+    "nombre": "Jan Paul van Hecke",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "TOT-683402",
+    "nombre": "Tosin Adarabioyo",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "TOT-1174337",
+    "nombre": "Sávio",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-867414",
+    "nombre": "Sandro Tonali",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "TOT-1173787",
+    "nombre": "Xavi Simons",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-1341387",
+    "nombre": "Wilson Odobert",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-976506",
+    "nombre": "Mykhaylo Mudryk",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

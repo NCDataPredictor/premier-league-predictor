@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-20-ARS-MUN",
+ "fuente": "espn",
+ "fuente_id": "401879204",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 16,
+  "fecha": "2026-12-20",
+  "hora_local": "16:30",
+  "hora_bogota": "11:30",
+  "utc": "2026-12-20T16:30:00Z",
+  "local": "ARS",
+  "visitante": "MUN",
+  "estadio": "Emirates Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "ARS": [
+   {
+    "jugador": "ARS-961995",
+    "nombre": "Bukayo Saka",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Expected back 27 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "ARS-1031325",
+    "nombre": "Martín Zubimendi",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ],
+  "MUN": [
+   {
+    "jugador": "MUN-1352713",
+    "nombre": "Carlos Baleba",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 1 Feb",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-769895",
+    "nombre": "Matthijs de Ligt",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "MUN-847983",
+    "nombre": "Lisandro Martínez",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 25% chance of playing",
+    "p_juega": 0.25
+   },
+   {
+    "jugador": "MUN-1358581",
+    "nombre": "Leny Yoro",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-863098",
+    "nombre": "Matheus Cunha",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "MUN-1035614",
+    "nombre": "Manuel Ugarte",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-1073977",
+    "nombre": "Benjamin Šeško",
+    "motivo": "lesion",
+    "regreso": "Shin injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}
