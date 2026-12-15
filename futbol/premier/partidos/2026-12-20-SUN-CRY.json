@@ -30,7 +30,7 @@
     "jugador": "SUN-974268",
     "nombre": "Daniel Ballard",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - Unknown return date",
+    "regreso": "Hamstring injury - Expected back 2 Jan",
     "p_juega": 0.0
    },
    {
@@ -65,7 +65,7 @@
     "jugador": "SUN-1123947",
     "nombre": "Romaine Mundle",
     "motivo": "lesion",
-    "regreso": "Knee injury - Unknown return date",
+    "regreso": "Knee injury - Expected back 2 Jan",
     "p_juega": 0.0
    },
    {
@@ -81,6 +81,13 @@
     "motivo": "lesion",
     "regreso": "Hamstring injury - 75% chance of playing",
     "p_juega": 0.75
+   },
+   {
+    "jugador": "SUN-434498",
+    "nombre": "Alan Browne",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
    }
   ],
   "CRY": [

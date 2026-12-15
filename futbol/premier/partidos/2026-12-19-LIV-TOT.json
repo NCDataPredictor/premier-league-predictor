@@ -51,7 +51,7 @@
     "jugador": "LIV-1609209",
     "nombre": "Giovanni Leoni",
     "motivo": "lesion",
-    "regreso": "Knee injury - Unknown return date",
+    "regreso": "Knee injury - Expected back 30 Dec",
     "p_juega": 0.0
    },
    {
@@ -59,6 +59,13 @@
     "nombre": "Ryan Gravenberch",
     "motivo": "lesion",
     "regreso": "Foot injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-202643",
+    "nombre": "Wataru Endo",
+    "motivo": "lesion",
+    "regreso": "Muscular injury - Expected back 30 Jan",
     "p_juega": 0.0
    },
    {
@@ -81,7 +88,7 @@
     "jugador": "TOT-683402",
     "nombre": "Tosin Adarabioyo",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
+    "regreso": "Calf injury - 75% chance of playing",
     "p_juega": 0.75
    },
    {
