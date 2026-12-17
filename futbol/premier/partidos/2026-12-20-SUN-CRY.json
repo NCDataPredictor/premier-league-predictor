@@ -69,18 +69,25 @@
     "p_juega": 0.0
    },
    {
+    "jugador": "SUN-1327319",
+    "nombre": "Chris Rigg",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "SUN-1368654",
     "nombre": "Chemsdine Talbi",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Hamstring injury - Expected back 16 Jan",
+    "p_juega": 0.0
    },
    {
     "jugador": "SUN-887703",
     "nombre": "Wilson Isidor",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Hamstring injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "SUN-434498",
