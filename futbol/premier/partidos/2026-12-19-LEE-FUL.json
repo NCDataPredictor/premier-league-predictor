@@ -27,6 +27,20 @@
  "bajas": {
   "LEE": [
    {
+    "jugador": "LEE-744494",
+    "nombre": "Gabriel Gudmundsson",
+    "motivo": "lesion",
+    "regreso": "Knock - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "LEE-710158",
+    "nombre": "James Justin",
+    "motivo": "lesion",
+    "regreso": "Knock - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "LEE-915797",
     "nombre": "Noah Okafor",
     "motivo": "lesion",
@@ -39,6 +53,13 @@
     "motivo": "lesion",
     "regreso": "Foot injury - Unknown return date",
     "p_juega": 0.0
+   },
+   {
+    "jugador": "LEE-612150",
+    "nombre": "Dominic Calvert-Lewin",
+    "motivo": "lesion",
+    "regreso": "Knock - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "LEE-fpl349",
@@ -60,8 +81,8 @@
     "jugador": "FUL-889534",
     "nombre": "Emile Smith Rowe",
     "motivo": "lesion",
-    "regreso": "Hip injury - Unknown return date",
-    "p_juega": 0.0
+    "regreso": "Hip injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "FUL-1113790",
@@ -88,8 +109,8 @@
     "jugador": "FUL-1339269",
     "nombre": "Hugo Larsson",
     "motivo": "lesion",
-    "regreso": "Muscular injury - Expected back 26 Dec",
-    "p_juega": 0.0
+    "regreso": "Muscular injury - 75% chance of playing",
+    "p_juega": 0.75
    }
   ]
  },

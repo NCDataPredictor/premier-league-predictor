@@ -86,8 +86,8 @@
     "jugador": "SUN-887703",
     "nombre": "Wilson Isidor",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Hamstring injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "SUN-434498",

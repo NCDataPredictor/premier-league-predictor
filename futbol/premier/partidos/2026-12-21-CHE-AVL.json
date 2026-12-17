@@ -41,25 +41,18 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "CHE-1137668",
-    "nombre": "Moisés Caicedo",
-    "motivo": "lesion",
-    "regreso": "Back injury - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "CHE-1021382",
     "nombre": "João Pedro",
     "motivo": "lesion",
-    "regreso": "Thigh injury - Unknown return date",
-    "p_juega": 0.0
+    "regreso": "Thigh injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "CHE-1183148",
     "nombre": "Emanuel Emegha",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
    },
    {
     "jugador": "CHE-1494947",
