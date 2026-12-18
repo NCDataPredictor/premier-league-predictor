@@ -30,8 +30,8 @@
     "jugador": "MCI-239219",
     "nombre": "Mateo Kovačić",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
    }
   ],
   "HUL": [
