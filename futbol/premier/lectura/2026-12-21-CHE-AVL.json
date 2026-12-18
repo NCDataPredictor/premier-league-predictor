@@ -1,0 +1,63 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Choque de ataques: Chelsea en casa contra un Villa que no pierde hace once.",
+ "como_juegan": {
+  "CHE": "Mucha posesión, laterales por dentro y talento entre líneas con Palmer. Genera mucho pero deja espacios a la espalda.",
+  "AVL": "Emery: línea alta, presión organizada y transiciones rápidas. Once partidos invicto, ataca bien pero también concede."
+ },
+ "desarrollo": "Dos equipos que atacan con mucha gente: partido abierto, con goles en los dos arcos y muchas faltas tácticas para cortar contras.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "los dos atacan y los dos conceden"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 5.5,
+   "por": "muchas faltas tácticas para frenar contras"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "dos ataques de los mejores de la liga"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Cole Palmer",
+   "equipo": "CHE",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "el que más dispara de Chelsea"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Cole Palmer",
+  "equipo": "CHE",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "el creador y rematador de Chelsea en casa"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Mole (previas)",
+   "u": "https://www.sportsmole.co.uk/football/premier-league/"
+  },
+  {
+   "t": "Squawka",
+   "u": "https://www.squawka.com/en/"
+  }
+ ]
+}

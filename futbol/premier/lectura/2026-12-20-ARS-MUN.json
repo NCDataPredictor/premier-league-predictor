@@ -1,0 +1,76 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Arsenal sin Saka contra un United que llega sin sus centrales.",
+ "como_juegan": {
+  "ARS": "Arteta: control con la pelota, presión tras pérdida y mucho balón parado. Sin Saka el juego pasa más por Ødegaard y Madueke.",
+  "MUN": "Pochettino arma un bloque medio y sale rápido con Mbeumo. Le faltan siete jugadores, entre ellos casi todos sus centrales."
+ },
+ "desarrollo": "Arsenal dominará la pelota y el territorio; United defenderá cerca de su área con una zaga improvisada y apostará a contras. Favorece a Arsenal con varios goles y pocos del visitante.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "1",
+   "por": "United llega sin su defensa titular"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "ARS",
+   "equipo": "ARS",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "zaga improvisada ante el mejor balón parado"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "MUN",
+   "equipo": "MUN",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "pocas contras limpias ante la presión de Arsenal"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Bryan Mbeumo",
+   "equipo": "MUN",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "toda contra de United es para él"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Noni Madueke",
+   "equipo": "ARS",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "hereda el rol de Saka"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Martin Ødegaard",
+  "equipo": "ARS",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "en buena racha y con más peso sin Saka"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Mole (previas)",
+   "u": "https://www.sportsmole.co.uk/football/premier-league/"
+  },
+  {
+   "t": "Goal (previas y bajas)",
+   "u": "https://www.goal.com/en/premier-league/"
+  },
+  {
+   "t": "Football Whispers",
+   "u": "https://www.footballwhispers.com/"
+  }
+ ]
+}

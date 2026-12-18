@@ -1,0 +1,63 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Brighton favorito claro ante un Ipswich que no gana hace nueve en liga.",
+ "como_juegan": {
+  "BHA": "Hürzeler: posesión, juego de posición y la liga en balón parado (el que más goles hace así). Mucho volumen de remates en casa.",
+  "IPS": "Recién ascendido, nueve partidos de liga sin ganar. Se repliega y sufre con los centros y la pelota quieta."
+ },
+ "desarrollo": "Brighton dominará con la pelota y cargará el área con córners y faltas laterales; Ipswich se defenderá atrás. Lo esperable es un local claro con varios goles a favor.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "1",
+   "por": "Ipswich lleva nueve sin ganar"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "BHA",
+   "equipo": "BHA",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "volumen y balón parado ante un rival frágil"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Diego Gómez",
+   "equipo": "BHA",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "llega mucho desde segunda línea"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Charalampos Kostoulas",
+   "equipo": "BHA",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "referencia del área"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Charalampos Kostoulas",
+  "equipo": "BHA",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "el más probable de marcar de la jornada después de Haaland"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Mole (previas)",
+   "u": "https://www.sportsmole.co.uk/football/premier-league/"
+  },
+  {
+   "t": "Football Whispers",
+   "u": "https://www.footballwhispers.com/"
+  }
+ ]
+}
