@@ -1,0 +1,63 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Liverpool con bajas atrás contra un Spurs que tiene la pelota pero falla mucho.",
+ "como_juegan": {
+  "LIV": "Presión intensa y juego vertical por dentro con Wirtz y Szoboszlai. Sin Van Dijk ni Gravenberch pierde control y concede más.",
+  "TOT": "De Zerbi: salida desde atrás, posesión altísima y muchos pases, pero poca eficacia de cara al gol. Tiene varias bajas en la defensa."
+ },
+ "desarrollo": "Partido de ida y vuelta: Spurs tendrá la pelota y Liverpool presionará para robar arriba. Las dos defensas llegan tocadas, así que lo esperable es que haya goles en los dos arcos.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "las dos defensas llegan con bajas"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "presión contra salida: habrá espacios"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Omar Marmoush",
+   "equipo": "TOT",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "el que más remata de Spurs"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Dominik Szoboszlai",
+   "equipo": "LIV",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "llega desde segunda línea"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Florian Wirtz",
+  "equipo": "LIV",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "el más probable de marcar del partido para el modelo"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Mole (previas)",
+   "u": "https://www.sportsmole.co.uk/football/premier-league/"
+  },
+  {
+   "t": "Goal (previas y bajas)",
+   "u": "https://www.goal.com/en/premier-league/"
+  }
+ ]
+}

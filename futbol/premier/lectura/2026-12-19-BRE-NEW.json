@@ -1,0 +1,72 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Brentford en casa empuja y vive del balón parado; Newcastle responde rápido y temprano.",
+ "como_juegan": {
+  "BRE": "Fuerte en su estadio, directo y muy peligroso en pelota quieta (más de un tercio de sus goles). Llega con varias bajas en defensa, así que también concede.",
+  "NEW": "Equipo de ritmo alto que suele marcar pronto y castiga en transición por las bandas con Barnes. Fuera de casa le cuesta cerrar los partidos."
+ },
+ "desarrollo": "Brentford pondrá el partido en el área: centros, córners y segundas jugadas. Newcastle buscará la espalda en contras. Dos equipos que llegan y conceden: lo más probable es que marquen los dos.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "los dos llegan y los dos conceden"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "ritmo alto y defensas con bajas"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 7.5,
+   "por": "Brentford carga el área con centros y balón parado"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Jaidon Anthony",
+   "equipo": "BRE",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "el que más pisa el área de Brentford"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Harvey Barnes",
+   "equipo": "NEW",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "la salida en contra de Newcastle termina en él"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Jaidon Anthony",
+  "equipo": "BRE",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "el más probable de marcar del partido según el modelo, en casa y con balón parado"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Mole (previas)",
+   "u": "https://www.sportsmole.co.uk/football/premier-league/"
+  },
+  {
+   "t": "Goal (previas y bajas)",
+   "u": "https://www.goal.com/en/premier-league/"
+  }
+ ]
+}

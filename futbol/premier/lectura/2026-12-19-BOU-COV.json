@@ -1,0 +1,72 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Bournemouth necesita cortar la mala racha ante un Coventry que fuera de casa se rompe.",
+ "como_juegan": {
+  "BOU": "Presión alta y ataques rápidos con mucha gente por dentro; viene de cuatro derrotas seguidas pero genera mucho en casa.",
+  "COV": "Recién ascendido, compite en casa pero fuera perdió sus últimos cuatro, con un 0-6 en Villa Park. Bloque bajo que sufre cuando le cargan las bandas."
+ },
+ "desarrollo": "Bournemouth tendrá la pelota y el área rival; Coventry se replegará y saldrá poco. El escenario es de muchos remates locales y pocos goles visitantes.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "1",
+   "por": "Coventry perdió sus últimos cuatro fuera"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "COV",
+   "equipo": "COV",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "genera muy poco lejos de casa"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "BOU",
+   "equipo": "BOU",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "ante un rival que concede mucho de visita"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Evanilson",
+   "equipo": "BOU",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "referencia del área ante bloque bajo"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Rayan",
+   "equipo": "BOU",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "el que más remata de Bournemouth"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Rayan",
+  "equipo": "BOU",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "remata mucho y Coventry concede fuera"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Mole (previas)",
+   "u": "https://www.sportsmole.co.uk/football/premier-league/"
+  },
+  {
+   "t": "Football Whispers",
+   "u": "https://www.footballwhispers.com/"
+  }
+ ]
+}

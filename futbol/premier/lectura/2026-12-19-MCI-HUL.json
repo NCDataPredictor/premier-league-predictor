@@ -1,0 +1,79 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "City contra el bloque bajo de Hull: asedio largo y Haaland en el centro de todo.",
+ "como_juegan": {
+  "MCI": "Maresca quiere la pelota siempre, abre el campo con extremos que encaran (Doku) y termina todo en Haaland. Viene de varios empates: domina pero no siempre remata el partido.",
+  "HUL": "El equipo en mejor forma de la liga reciente: cede la pelota (32% de posesión), se cierra en bloque bajo, defiende duro y sale rápido. Le ganó 2-0 a Spurs así."
+ },
+ "desarrollo": "City tendrá más del 70% de la pelota y rematará mucho; Hull se defenderá cerca de su área con faltas y tarjetas y buscará una contra. Si City marca pronto, el partido se abre; si no, será un asedio largo.",
+ "lineas": [
+  {
+   "tipo": "equipo",
+   "jugador": "MCI",
+   "equipo": "MCI",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "volumen enorme de remates ante bloque bajo"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "HUL",
+   "equipo": "HUL",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "defiende duro: casi 4 tarjetas por partido"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "si City marca pronto, Hull tiene que salir"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Erling Haaland",
+   "equipo": "MCI",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "todo el ataque de City termina en él"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Jérémy Doku",
+   "equipo": "MCI",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "el uno contra uno ante defensa cerrada"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Erling Haaland",
+  "equipo": "MCI",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "marcó en sus últimos 4 partidos (4 en 5) y Hull defiende en su área"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Mole (previas)",
+   "u": "https://www.sportsmole.co.uk/football/premier-league/"
+  },
+  {
+   "t": "Football Whispers",
+   "u": "https://www.footballwhispers.com/"
+  },
+  {
+   "t": "Goal (previas y bajas)",
+   "u": "https://www.goal.com/en/premier-league/"
+  }
+ ]
+}

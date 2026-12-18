@@ -1,0 +1,67 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Partido cerrado en Elland Road: Leeds aprieta y Fulham, sin ganar hace siete, se protege.",
+ "como_juegan": {
+  "LEE": "Farke juega con línea de tres y carrileros, mucho centro al área para Calvert-Lewin, que hace casi todos sus goles en casa.",
+  "FUL": "4-2-3-1 de posesión lenta; lleva siete partidos sin ganar y le cuesta llegar al área. Ordenado sin pelota, pocas ocasiones claras."
+ },
+ "desarrollo": "Pocos espacios: Leeds empujará con centros y balón parado, Fulham tendrá la pelota sin profundidad. Partido de pocos goles y de faltas en la mitad del campo.",
+ "lineas": [
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 2.5,
+   "por": "Fulham llega poco y Leeds juega cerrado"
+  },
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "no",
+   "por": "Fulham casi no marca fuera"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "FUL",
+   "equipo": "FUL",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "corta las transiciones con faltas"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Dominic Calvert-Lewin",
+   "equipo": "LEE",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "todo centro de Leeds va a él"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Dominic Calvert-Lewin",
+  "equipo": "LEE",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "4 goles en sus últimos 5 y casi todos en Elland Road"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Mole (previas)",
+   "u": "https://www.sportsmole.co.uk/football/premier-league/"
+  },
+  {
+   "t": "Football Whispers",
+   "u": "https://www.footballwhispers.com/"
+  },
+  {
+   "t": "Squawka",
+   "u": "https://www.squawka.com/en/"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Partido trabado y de pelota quieta entre un Sunderland con bajas y un Palace que concede mucho.",
+ "como_juegan": {
+  "SUN": "Intenso, de presión y segunda jugada; llega con muchas bajas en el medio (Xhaka, Le Fée) y pierde control con la pelota.",
+  "CRY": "Tres centrales, carrileros profundos y mucho juego directo. Es de los que más goles recibe y comete muchas faltas."
+ },
+ "desarrollo": "Partido físico, de duelos y balón parado, con pocas jugadas limpias. Palace verá tarjetas cortando transiciones. Resultado abierto: el modelo casi reparte las tres opciones.",
+ "lineas": [
+  {
+   "tipo": "equipo",
+   "jugador": "CRY",
+   "equipo": "CRY",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "defiende con faltas tácticas"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 3.5,
+   "por": "partido trabado y de duelos"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Malick Fofana",
+   "equipo": "SUN",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "el desequilibrio de Sunderland"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Malick Fofana",
+  "equipo": "SUN",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "el más probable de marcar del partido y Palace concede mucho"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Mole (previas)",
+   "u": "https://www.sportsmole.co.uk/football/premier-league/"
+  },
+  {
+   "t": "Goal (previas y bajas)",
+   "u": "https://www.goal.com/en/premier-league/"
+  }
+ ]
+}

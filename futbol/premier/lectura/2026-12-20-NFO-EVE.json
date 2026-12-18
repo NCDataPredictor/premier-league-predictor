@@ -1,0 +1,63 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Forest contra Everton: un cruce que siempre sale cerrado.",
+ "como_juegan": {
+  "NFO": "Juega directo y por bandas, con Gibbs-White como enlace y Delap fijando centrales. Remata mucho pero le cuesta convertir.",
+  "EVE": "Glasner ordenó al Everton: tres centrales, bloque compacto y transiciones. Concede poco y prefiere partidos cortos."
+ },
+ "desarrollo": "Dos equipos físicos y ordenados: muchos duelos, pocas ocasiones claras. En los últimos seis cruces al menos uno se quedó sin marcar. Pinta a pocos goles.",
+ "lineas": [
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 3.5,
+   "por": "cruce históricamente cerrado"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "NFO",
+   "equipo": "NFO",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 3.5,
+   "por": "ataca por bandas y centra mucho"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Morgan Gibbs-White",
+   "equipo": "NFO",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "el que más remata de Forest"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Liam Delap",
+   "equipo": "NFO",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 0.5,
+   "por": "remató en sus últimos 13 partidos"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "resultado",
+  "stat": "1x2",
+  "lado": "X",
+  "por": "dos equipos que se anulan; el modelo da casi un tercio al empate"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Mole (previas)",
+   "u": "https://www.sportsmole.co.uk/football/premier-league/"
+  },
+  {
+   "t": "Squawka",
+   "u": "https://www.squawka.com/en/"
+  }
+ ]
+}
