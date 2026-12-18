@@ -30,15 +30,8 @@
     "jugador": "BRE-961306",
     "nombre": "Nathan Collins",
     "motivo": "lesion",
-    "regreso": "Knee injury - Expected back 19 Dec",
+    "regreso": "Knee injury - Expected back 26 Dec",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "BRE-552718",
-    "nombre": "Kristoffer Ajer",
-    "motivo": "lesion",
-    "regreso": "Illness - 75% chance of playing",
-    "p_juega": 0.75
    },
    {
     "jugador": "BRE-562892",
@@ -62,18 +55,11 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "BRE-1157236",
-    "nombre": "Yehor Yarmoliuk",
-    "motivo": "lesion",
-    "regreso": "Concussion - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "BRE-1413853",
     "nombre": "Kaye Furo",
     "motivo": "lesion",
-    "regreso": "Foot injury - 25% chance of playing",
-    "p_juega": 0.25
+    "regreso": "Foot injury - Expected back 26 Dec",
+    "p_juega": 0.0
    },
    {
     "jugador": "BRE-184321",

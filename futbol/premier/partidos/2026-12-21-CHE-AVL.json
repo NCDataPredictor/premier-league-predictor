@@ -67,8 +67,8 @@
     "jugador": "AVL-258269",
     "nombre": "Victor Nilsson Lindelöf",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Hamstring injury - Expected back 2 Jan",
+    "p_juega": 0.0
    },
    {
     "jugador": "AVL-1185748",
@@ -81,8 +81,8 @@
     "jugador": "AVL-343748",
     "nombre": "Leon Goretzka",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Unspecified injury - Expected back 16 Jan",
+    "p_juega": 0.0
    }
   ]
  },

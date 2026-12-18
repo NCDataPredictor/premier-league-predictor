@@ -55,11 +55,11 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "NFO-1082102",
-    "nombre": "Igor Jesus",
+    "jugador": "NFO-169719",
+    "nombre": "Chris Wood",
     "motivo": "lesion",
-    "regreso": "Illness - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Hamstring injury - Expected back 5 Jan",
+    "p_juega": 0.0
    }
   ],
   "EVE": [
@@ -69,6 +69,13 @@
     "motivo": "lesion",
     "regreso": "Achilles injury - Unknown return date",
     "p_juega": 0.0
+   },
+   {
+    "jugador": "EVE-982394",
+    "nombre": "Hayden Hackney",
+    "motivo": "lesion",
+    "regreso": "Knock - 75% chance of playing",
+    "p_juega": 0.75
    }
   ]
  },

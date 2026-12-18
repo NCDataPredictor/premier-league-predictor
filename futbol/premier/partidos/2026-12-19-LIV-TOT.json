@@ -37,8 +37,8 @@
     "jugador": "LIV-209405",
     "nombre": "Virgil van Dijk",
     "motivo": "lesion",
-    "regreso": "Knee injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Knee injury - 25% chance of playing",
+    "p_juega": 0.25
    },
    {
     "jugador": "LIV-1113690",
@@ -78,18 +78,11 @@
   ],
   "TOT": [
    {
-    "jugador": "TOT-974618",
-    "nombre": "Jan Paul van Hecke",
-    "motivo": "lesion",
-    "regreso": "Illness - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "TOT-683402",
     "nombre": "Tosin Adarabioyo",
     "motivo": "lesion",
-    "regreso": "Calf injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Calf injury - Unknown return date",
+    "p_juega": 0.0
    },
    {
     "jugador": "TOT-1174337",
@@ -97,13 +90,6 @@
     "motivo": "lesion",
     "regreso": "Hamstring injury - Unknown return date",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "TOT-867414",
-    "nombre": "Sandro Tonali",
-    "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
-    "p_juega": 0.75
    },
    {
     "jugador": "TOT-1173787",
@@ -124,6 +110,13 @@
     "nombre": "Mykhaylo Mudryk",
     "motivo": "lesion",
     "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-1636112",
+    "nombre": "Lucá Williams-Barnett",
+    "motivo": "lesion",
+    "regreso": "Fatigue - Expected back 26 Dec",
     "p_juega": 0.0
    }
   ]

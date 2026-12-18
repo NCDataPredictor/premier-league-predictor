@@ -62,6 +62,13 @@
     "p_juega": 0.0
    },
    {
+    "jugador": "BHA-796974",
+    "nombre": "Pascal Struijk",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "BHA-1602352",
     "nombre": "Malick Junior Yalcouyé",
     "motivo": "lesion",
