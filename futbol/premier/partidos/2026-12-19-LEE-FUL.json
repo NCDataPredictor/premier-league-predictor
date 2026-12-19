@@ -22,24 +22,182 @@
   "clima": null
  },
  "alineaciones": {
-  "estado": null
+  "estado": "oficial",
+  "LEE": {
+   "titulares": [
+    "LEE-1187213",
+    "LEE-1250485",
+    "LEE-710158",
+    "LEE-517346",
+    "LEE-935728",
+    "LEE-789646",
+    "LEE-820024",
+    "LEE-744494",
+    "LEE-494417",
+    "LEE-780432",
+    "LEE-612150"
+   ],
+   "banco": [
+    "LEE-1393672",
+    "LEE-881735",
+    "LEE-432435",
+    "LEE-861805",
+    "LEE-861197",
+    "LEE-717176",
+    "LEE-717174",
+    "LEE-1080983",
+    "LEE-1092403"
+   ],
+   "formacion": "3-4-2-1",
+   "xy": {
+    "LEE-1187213": [
+     0.1,
+     0.5
+    ],
+    "LEE-1250485": [
+     0.3,
+     0.5
+    ],
+    "LEE-710158": [
+     0.3,
+     0.5
+    ],
+    "LEE-517346": [
+     0.3,
+     0.5
+    ],
+    "LEE-935728": [
+     0.52,
+     0.5
+    ],
+    "LEE-789646": [
+     0.52,
+     0.5
+    ],
+    "LEE-820024": [
+     0.52,
+     0.5
+    ],
+    "LEE-744494": [
+     0.52,
+     0.5
+    ],
+    "LEE-494417": [
+     0.52,
+     0.5
+    ],
+    "LEE-780432": [
+     0.52,
+     0.5
+    ],
+    "LEE-612150": [
+     0.87,
+     0.5
+    ]
+   },
+   "pos": {
+    "LEE-1187213": "POR",
+    "LEE-1250485": "DFC",
+    "LEE-710158": "DFC",
+    "LEE-517346": "DFC",
+    "LEE-935728": "CAR",
+    "LEE-789646": "MC",
+    "LEE-820024": "MC",
+    "LEE-744494": "CAR",
+    "LEE-494417": "MCO",
+    "LEE-780432": "MCO",
+    "LEE-612150": "DC"
+   }
+  },
+  "FUL": {
+   "titulares": [
+    "FUL-215168",
+    "FUL-1073980",
+    "FUL-662428",
+    "FUL-469804",
+    "FUL-877401",
+    "FUL-465750",
+    "FUL-604785",
+    "FUL-1281452",
+    "FUL-182962",
+    "FUL-540963",
+    "FUL-1128945"
+   ],
+   "banco": [
+    "FUL-503659",
+    "FUL-e127035",
+    "FUL-1631628",
+    "FUL-1692749",
+    "FUL-502420",
+    "FUL-1413847",
+    "FUL-1318400",
+    "FUL-1508427",
+    "FUL-1403691"
+   ],
+   "formacion": "4-2-3-1",
+   "xy": {
+    "FUL-215168": [
+     0.1,
+     0.5
+    ],
+    "FUL-1073980": [
+     0.3,
+     0.5
+    ],
+    "FUL-662428": [
+     0.3,
+     0.5
+    ],
+    "FUL-469804": [
+     0.3,
+     0.5
+    ],
+    "FUL-877401": [
+     0.3,
+     0.5
+    ],
+    "FUL-465750": [
+     0.52,
+     0.5
+    ],
+    "FUL-604785": [
+     0.52,
+     0.5
+    ],
+    "FUL-1281452": [
+     0.52,
+     0.5
+    ],
+    "FUL-182962": [
+     0.52,
+     0.5
+    ],
+    "FUL-540963": [
+     0.52,
+     0.5
+    ],
+    "FUL-1128945": [
+     0.87,
+     0.5
+    ]
+   },
+   "pos": {
+    "FUL-215168": "POR",
+    "FUL-1073980": "LI",
+    "FUL-662428": "DFC",
+    "FUL-469804": "DFC",
+    "FUL-877401": "LD",
+    "FUL-465750": "MCD",
+    "FUL-604785": "MCD",
+    "FUL-1281452": "EI",
+    "FUL-182962": "MCO",
+    "FUL-540963": "ED",
+    "FUL-1128945": "DC"
+   }
+  }
  },
  "bajas": {
   "LEE": [
-   {
-    "jugador": "LEE-744494",
-    "nombre": "Gabriel Gudmundsson",
-    "motivo": "lesion",
-    "regreso": "Knock - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
-    "jugador": "LEE-710158",
-    "nombre": "James Justin",
-    "motivo": "lesion",
-    "regreso": "Knock - 75% chance of playing",
-    "p_juega": 0.75
-   },
    {
     "jugador": "LEE-915797",
     "nombre": "Noah Okafor",
@@ -53,13 +211,6 @@
     "motivo": "lesion",
     "regreso": "Foot injury - Unknown return date",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "LEE-612150",
-    "nombre": "Dominic Calvert-Lewin",
-    "motivo": "lesion",
-    "regreso": "Knock - 75% chance of playing",
-    "p_juega": 0.75
    },
    {
     "jugador": "LEE-fpl349",
