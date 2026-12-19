@@ -1031,6 +1031,126 @@
    "estado": "perdido",
    "real": 16,
    "u": -1.0
+  },
+  "2026-12-19-LEE-FUL|equipo|FUL|remates_puerta|2.5|over": {
+   "id": "2026-12-19-LEE-FUL",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "LEE",
+   "visitante": "FUL",
+   "tipo": "equipo",
+   "jugador": "FUL",
+   "equipo": "FUL",
+   "stat": "remates_puerta",
+   "linea": 2.5,
+   "lado": "over",
+   "cuota": 1.58,
+   "casa": "Kambi (Unibet)",
+   "p": 0.666,
+   "p_modelo": 0.808,
+   "p_casa": 0.568,
+   "ev": 0.052,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 2,
+   "u": -1.0
+  },
+  "2026-12-19-LEE-FUL|equipo|LEE|corners|5.5|under": {
+   "id": "2026-12-19-LEE-FUL",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "LEE",
+   "visitante": "FUL",
+   "tipo": "equipo",
+   "jugador": "LEE",
+   "equipo": "LEE",
+   "stat": "corners",
+   "linea": 5.5,
+   "lado": "under",
+   "cuota": 1.71,
+   "casa": "Kambi (Unibet)",
+   "p": 0.608,
+   "p_modelo": 0.757,
+   "p_casa": 0.539,
+   "ev": 0.04,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 5,
+   "u": 0.71
+  },
+  "2026-12-19-MCI-HUL|equipo|HUL|corners|3.5|over": {
+   "id": "2026-12-19-MCI-HUL",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "MCI",
+   "visitante": "HUL",
+   "tipo": "equipo",
+   "jugador": "HUL",
+   "equipo": "HUL",
+   "stat": "corners",
+   "linea": 3.5,
+   "lado": "over",
+   "cuota": 2.7,
+   "casa": "Kambi (Unibet)",
+   "p": 0.424,
+   "p_modelo": 0.517,
+   "p_casa": 0.341,
+   "ev": 0.146,
+   "error_cuota": true,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 4,
+   "u": 1.7
+  },
+  "2026-12-19-MCI-HUL|equipo|MCI|goles|2.5|under": {
+   "id": "2026-12-19-MCI-HUL",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "MCI",
+   "visitante": "HUL",
+   "tipo": "equipo",
+   "jugador": "MCI",
+   "equipo": "MCI",
+   "stat": "goles",
+   "linea": 2.5,
+   "lado": "under",
+   "cuota": 1.92,
+   "casa": "Kambi (Unibet)",
+   "p": 0.546,
+   "p_modelo": 0.535,
+   "p_casa": 0.484,
+   "ev": 0.049,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 2,
+   "u": 0.92
+  },
+  "2026-12-19-MCI-HUL|equipo|HUL|remates_puerta|2.5|over": {
+   "id": "2026-12-19-MCI-HUL",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "MCI",
+   "visitante": "HUL",
+   "tipo": "equipo",
+   "jugador": "HUL",
+   "equipo": "HUL",
+   "stat": "remates_puerta",
+   "linea": 2.5,
+   "lado": "over",
+   "cuota": 1.94,
+   "casa": "Kambi (Unibet)",
+   "p": 0.539,
+   "p_modelo": 0.655,
+   "p_casa": 0.464,
+   "ev": 0.046,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 4,
+   "u": 0.94
   }
  },
  "partidos": {
@@ -2099,6 +2219,84 @@
    ],
    "over25_modelo": 0.637,
    "goles": 5
+  },
+  "2026-12-19-BOU-COV": {
+   "id": "2026-12-19-BOU-COV",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "BOU",
+   "visitante": "COV",
+   "marcador": "1-1",
+   "resultado": 1,
+   "modelo": [
+    0.655,
+    0.215,
+    0.13
+   ],
+   "mercado": [
+    0.6781,
+    0.1929,
+    0.129
+   ],
+   "pinnacle": [
+    0.684745070686106,
+    0.1944676000748541,
+    0.1207873292390398
+   ],
+   "over25_modelo": 0.597,
+   "goles": 2
+  },
+  "2026-12-19-LEE-FUL": {
+   "id": "2026-12-19-LEE-FUL",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "LEE",
+   "visitante": "FUL",
+   "marcador": "3-0",
+   "resultado": 0,
+   "modelo": [
+    0.465,
+    0.328,
+    0.207
+   ],
+   "mercado": [
+    0.5082,
+    0.2825,
+    0.2093
+   ],
+   "pinnacle": [
+    0.5104742412979039,
+    0.2893192287474767,
+    0.20020652995461938
+   ],
+   "over25_modelo": 0.313,
+   "goles": 3
+  },
+  "2026-12-19-MCI-HUL": {
+   "id": "2026-12-19-MCI-HUL",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "MCI",
+   "visitante": "HUL",
+   "marcador": "2-1",
+   "resultado": 0,
+   "modelo": [
+    0.712,
+    0.183,
+    0.105
+   ],
+   "mercado": [
+    0.7907,
+    0.1302,
+    0.0791
+   ],
+   "pinnacle": [
+    0.794226909774115,
+    0.12502668773218326,
+    0.08074640249370169
+   ],
+   "over25_modelo": 0.69,
+   "goles": 3
   }
  }
 }
