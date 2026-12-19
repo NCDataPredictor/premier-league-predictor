@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-19T16:04Z",
+ "actualizado": "2026-12-19T16:37Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -1746,11 +1746,11 @@
     "1-1",
     0.123
    ],
-   "n_picks": 1,
+   "n_picks": 2,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-19T16:02Z",
+   "cuotas_capturadas": "2026-12-19T16:35Z",
    "alineacion": {
     "LIV": "prevista (últimos 10)",
     "TOT": "prevista (últimos 10)"
@@ -1789,7 +1789,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-19T16:02Z",
+   "cuotas_capturadas": "2026-12-19T16:35Z",
    "alineacion": {
     "BHA": "prevista (últimos 10)",
     "IPS": "prevista (últimos 10)"
@@ -1828,7 +1828,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-19T16:02Z",
+   "cuotas_capturadas": "2026-12-19T16:36Z",
    "alineacion": {
     "NFO": "prevista (últimos 10)",
     "EVE": "prevista (últimos 10)"
@@ -1867,7 +1867,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-19T16:02Z",
+   "cuotas_capturadas": "2026-12-19T16:36Z",
    "alineacion": {
     "SUN": "prevista (últimos 10)",
     "CRY": "prevista (últimos 10)"
@@ -1906,7 +1906,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2026-12-19T16:02Z",
+   "cuotas_capturadas": "2026-12-19T16:35Z",
    "alineacion": {
     "ARS": "prevista (últimos 10)",
     "MUN": "prevista (últimos 10)"
@@ -1945,7 +1945,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-19T16:02Z",
+   "cuotas_capturadas": "2026-12-19T16:36Z",
    "alineacion": {
     "CHE": "prevista (últimos 10)",
     "AVL": "prevista (últimos 10)"
