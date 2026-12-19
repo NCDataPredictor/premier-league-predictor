@@ -22,7 +22,179 @@
   "clima": null
  },
  "alineaciones": {
-  "estado": null
+  "estado": "oficial",
+  "BRE": {
+   "titulares": [
+    "BRE-776689",
+    "BRE-919435",
+    "BRE-1010426",
+    "BRE-552718",
+    "BRE-1429912",
+    "BRE-1185211",
+    "BRE-1250253",
+    "BRE-688273",
+    "BRE-1171140",
+    "BRE-888912",
+    "BRE-1302005"
+   ],
+   "banco": [
+    "BRE-1083796",
+    "BRE-1516030",
+    "BRE-1451265",
+    "BRE-963965",
+    "BRE-650616",
+    "BRE-e362203",
+    "BRE-1157236",
+    "BRE-759566",
+    "BRE-850962"
+   ],
+   "formacion": "4-2-3-1",
+   "xy": {
+    "BRE-776689": [
+     0.1,
+     0.5
+    ],
+    "BRE-919435": [
+     0.3,
+     0.5
+    ],
+    "BRE-1010426": [
+     0.3,
+     0.5
+    ],
+    "BRE-552718": [
+     0.3,
+     0.5
+    ],
+    "BRE-1429912": [
+     0.3,
+     0.5
+    ],
+    "BRE-1185211": [
+     0.52,
+     0.5
+    ],
+    "BRE-1250253": [
+     0.52,
+     0.5
+    ],
+    "BRE-688273": [
+     0.52,
+     0.5
+    ],
+    "BRE-1171140": [
+     0.52,
+     0.5
+    ],
+    "BRE-888912": [
+     0.52,
+     0.5
+    ],
+    "BRE-1302005": [
+     0.87,
+     0.5
+    ]
+   },
+   "pos": {
+    "BRE-776689": "POR",
+    "BRE-919435": "LI",
+    "BRE-1010426": "DFC",
+    "BRE-552718": "DFC",
+    "BRE-1429912": "LD",
+    "BRE-1185211": "MCD",
+    "BRE-1250253": "MCD",
+    "BRE-688273": "EI",
+    "BRE-1171140": "MCO",
+    "BRE-888912": "ED",
+    "BRE-1302005": "DC"
+   }
+  },
+  "NEW": {
+   "titulares": [
+    "NEW-1186978",
+    "NEW-188058",
+    "NEW-1197655",
+    "NEW-1137407",
+    "NEW-1296763",
+    "NEW-535936",
+    "NEW-1280132",
+    "NEW-1021929",
+    "NEW-760359",
+    "NEW-521148",
+    "NEW-1444231"
+   ],
+   "banco": [
+    "NEW-1695681",
+    "NEW-1624586",
+    "NEW-1050166",
+    "NEW-189982",
+    "NEW-666857",
+    "NEW-956682",
+    "NEW-860975",
+    "NEW-280484",
+    "NEW-1258092"
+   ],
+   "formacion": "4-2-3-1",
+   "xy": {
+    "NEW-1186978": [
+     0.1,
+     0.5
+    ],
+    "NEW-188058": [
+     0.3,
+     0.5
+    ],
+    "NEW-1197655": [
+     0.3,
+     0.5
+    ],
+    "NEW-1137407": [
+     0.3,
+     0.5
+    ],
+    "NEW-1296763": [
+     0.3,
+     0.5
+    ],
+    "NEW-535936": [
+     0.52,
+     0.5
+    ],
+    "NEW-1280132": [
+     0.52,
+     0.5
+    ],
+    "NEW-1021929": [
+     0.52,
+     0.5
+    ],
+    "NEW-760359": [
+     0.52,
+     0.5
+    ],
+    "NEW-521148": [
+     0.52,
+     0.5
+    ],
+    "NEW-1444231": [
+     0.87,
+     0.5
+    ]
+   },
+   "pos": {
+    "NEW-1186978": "POR",
+    "NEW-188058": "LI",
+    "NEW-1197655": "DFC",
+    "NEW-1137407": "DFC",
+    "NEW-1296763": "LD",
+    "NEW-535936": "MCD",
+    "NEW-1280132": "MCD",
+    "NEW-1021929": "EI",
+    "NEW-760359": "MCO",
+    "NEW-521148": "ED",
+    "NEW-1444231": "DC"
+   }
+  }
  },
  "bajas": {
   "BRE": [
@@ -44,14 +216,14 @@
     "jugador": "BRE-1002039",
     "nombre": "Aaron Hickey",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - Expected back 19 Dec",
+    "regreso": "Hamstring injury - Unknown return date",
     "p_juega": 0.0
    },
    {
     "jugador": "BRE-1572340",
     "nombre": "Jannik Schuster",
     "motivo": "lesion",
-    "regreso": "Knock - Unknown return date",
+    "regreso": "Ankle injury - Unknown return date",
     "p_juega": 0.0
    },
    {
@@ -65,7 +237,7 @@
     "jugador": "BRE-184321",
     "nombre": "Callum Wilson",
     "motivo": "lesion",
-    "regreso": "Ankle injury - Expected back 19 Dec",
+    "regreso": "Hamstring injury - Unknown return date",
     "p_juega": 0.0
    }
   ],
