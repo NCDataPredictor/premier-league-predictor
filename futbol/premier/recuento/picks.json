@@ -1151,6 +1151,54 @@
    "estado": "ganado",
    "real": 4,
    "u": 0.94
+  },
+  "2026-12-19-LIV-TOT|equipo|partido|goles|3.5|under": {
+   "id": "2026-12-19-LIV-TOT",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "LIV",
+   "visitante": "TOT",
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "linea": 3.5,
+   "lado": "under",
+   "cuota": 1.7,
+   "casa": "Kambi (Unibet)",
+   "p": 0.619,
+   "p_modelo": 0.668,
+   "p_casa": 0.557,
+   "ev": 0.053,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 3,
+   "u": 0.7
+  },
+  "2026-12-19-LIV-TOT|equipo|LIV|remates_puerta|5.5|under": {
+   "id": "2026-12-19-LIV-TOT",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "LIV",
+   "visitante": "TOT",
+   "tipo": "equipo",
+   "jugador": "LIV",
+   "equipo": "LIV",
+   "stat": "remates_puerta",
+   "linea": 5.5,
+   "lado": "under",
+   "cuota": 1.85,
+   "casa": "Kambi (Unibet)",
+   "p": 0.561,
+   "p_modelo": 0.696,
+   "p_casa": 0.486,
+   "ev": 0.038,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 7,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -2296,6 +2344,32 @@
     0.08074640249370169
    ],
    "over25_modelo": 0.69,
+   "goles": 3
+  },
+  "2026-12-19-LIV-TOT": {
+   "id": "2026-12-19-LIV-TOT",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "LIV",
+   "visitante": "TOT",
+   "marcador": "2-1",
+   "resultado": 0,
+   "modelo": [
+    0.529,
+    0.266,
+    0.205
+   ],
+   "mercado": [
+    0.5043,
+    0.2453,
+    0.2504
+   ],
+   "pinnacle": [
+    0.5079754918435407,
+    0.24880432253561177,
+    0.24322018562084743
+   ],
+   "over25_modelo": 0.548,
    "goles": 3
   }
  }
