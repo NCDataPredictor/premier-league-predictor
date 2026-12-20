@@ -1199,6 +1199,102 @@
    "estado": "perdido",
    "real": 7,
    "u": -1.0
+  },
+  "2026-12-20-BHA-IPS|equipo|BHA|remates_puerta|6.5|under": {
+   "id": "2026-12-20-BHA-IPS",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "BHA",
+   "visitante": "IPS",
+   "tipo": "equipo",
+   "jugador": "BHA",
+   "equipo": "BHA",
+   "stat": "remates_puerta",
+   "linea": 6.5,
+   "lado": "under",
+   "cuota": 2.02,
+   "casa": "Kambi (Unibet)",
+   "p": 0.527,
+   "p_modelo": 0.701,
+   "p_casa": 0.445,
+   "ev": 0.065,
+   "error_cuota": true,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 9,
+   "u": -1.0
+  },
+  "2026-12-20-BHA-IPS|equipo|IPS|remates|8.5|over": {
+   "id": "2026-12-20-BHA-IPS",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "BHA",
+   "visitante": "IPS",
+   "tipo": "equipo",
+   "jugador": "IPS",
+   "equipo": "IPS",
+   "stat": "remates",
+   "linea": 8.5,
+   "lado": "over",
+   "cuota": 2.08,
+   "casa": "Kambi (Unibet)",
+   "p": 0.495,
+   "p_modelo": 0.571,
+   "p_casa": 0.432,
+   "ev": 0.03,
+   "error_cuota": true,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 6,
+   "u": -1.0
+  },
+  "2026-12-20-BHA-IPS|equipo|BHA|corners|6.5|under": {
+   "id": "2026-12-20-BHA-IPS",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "BHA",
+   "visitante": "IPS",
+   "tipo": "equipo",
+   "jugador": "BHA",
+   "equipo": "BHA",
+   "stat": "corners",
+   "linea": 6.5,
+   "lado": "under",
+   "cuota": 1.94,
+   "casa": "Kambi (Unibet)",
+   "p": 0.562,
+   "p_modelo": 0.789,
+   "p_casa": 0.474,
+   "ev": 0.091,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 12,
+   "u": -1.0
+  },
+  "2026-12-20-BHA-IPS|equipo|partido|corners|9.5|under": {
+   "id": "2026-12-20-BHA-IPS",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "BHA",
+   "visitante": "IPS",
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "corners",
+   "linea": 9.5,
+   "lado": "under",
+   "cuota": 2.02,
+   "casa": "Kambi (Unibet)",
+   "p": 0.52,
+   "p_modelo": 0.666,
+   "p_casa": 0.454,
+   "ev": 0.05,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 13,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -2371,6 +2467,84 @@
    ],
    "over25_modelo": 0.548,
    "goles": 3
+  },
+  "2026-12-20-BHA-IPS": {
+   "id": "2026-12-20-BHA-IPS",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "BHA",
+   "visitante": "IPS",
+   "marcador": "4-0",
+   "resultado": 0,
+   "modelo": [
+    0.727,
+    0.189,
+    0.083
+   ],
+   "mercado": [
+    0.7413,
+    0.1628,
+    0.0958
+   ],
+   "pinnacle": [
+    0.752588072993192,
+    0.15915387117397012,
+    0.08825805583283797
+   ],
+   "over25_modelo": 0.594,
+   "goles": 4
+  },
+  "2026-12-20-NFO-EVE": {
+   "id": "2026-12-20-NFO-EVE",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "NFO",
+   "visitante": "EVE",
+   "marcador": "2-1",
+   "resultado": 0,
+   "modelo": [
+    0.418,
+    0.306,
+    0.276
+   ],
+   "mercado": [
+    0.4026,
+    0.2967,
+    0.3007
+   ],
+   "pinnacle": [
+    0.39631901840490796,
+    0.30184049079754605,
+    0.30184049079754605
+   ],
+   "over25_modelo": 0.472,
+   "goles": 3
+  },
+  "2026-12-20-SUN-CRY": {
+   "id": "2026-12-20-SUN-CRY",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "SUN",
+   "visitante": "CRY",
+   "marcador": "2-2",
+   "resultado": 1,
+   "modelo": [
+    0.392,
+    0.329,
+    0.279
+   ],
+   "mercado": [
+    0.3572,
+    0.3095,
+    0.3333
+   ],
+   "pinnacle": [
+    0.3537325448184042,
+    0.3119175155587206,
+    0.3343499396228752
+   ],
+   "over25_modelo": 0.383,
+   "goles": 4
   }
  }
 }
