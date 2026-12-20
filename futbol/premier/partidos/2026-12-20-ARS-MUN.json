@@ -22,7 +22,179 @@
   "clima": null
  },
  "alineaciones": {
-  "estado": null
+  "estado": "oficial",
+  "ARS": {
+   "titulares": [
+    "ARS-562727",
+    "ARS-776151",
+    "ARS-795179",
+    "ARS-1137667",
+    "ARS-710159",
+    "ARS-534670",
+    "ARS-1084981",
+    "ARS-654096",
+    "ARS-850354",
+    "ARS-1157237",
+    "ARS-749736"
+   ],
+   "banco": [
+    "ARS-818975",
+    "ARS-574645",
+    "ARS-317564",
+    "ARS-1031325",
+    "ARS-942381",
+    "ARS-955406",
+    "ARS-664500",
+    "ARS-1105912",
+    "ARS-1635773"
+   ],
+   "formacion": "4-2-3-1",
+   "xy": {
+    "ARS-562727": [
+     0.1,
+     0.5
+    ],
+    "ARS-776151": [
+     0.3,
+     0.5
+    ],
+    "ARS-795179": [
+     0.3,
+     0.5
+    ],
+    "ARS-1137667": [
+     0.3,
+     0.5
+    ],
+    "ARS-710159": [
+     0.3,
+     0.5
+    ],
+    "ARS-534670": [
+     0.52,
+     0.5
+    ],
+    "ARS-1084981": [
+     0.52,
+     0.5
+    ],
+    "ARS-654096": [
+     0.52,
+     0.5
+    ],
+    "ARS-850354": [
+     0.52,
+     0.5
+    ],
+    "ARS-1157237": [
+     0.52,
+     0.5
+    ],
+    "ARS-749736": [
+     0.87,
+     0.5
+    ]
+   },
+   "pos": {
+    "ARS-562727": "POR",
+    "ARS-776151": "LI",
+    "ARS-795179": "DFC",
+    "ARS-1137667": "DFC",
+    "ARS-710159": "LD",
+    "ARS-534670": "MCD",
+    "ARS-1084981": "MCD",
+    "ARS-654096": "EI",
+    "ARS-850354": "MCO",
+    "ARS-1157237": "ED",
+    "ARS-749736": "DC"
+   }
+  },
+  "MUN": {
+   "titulares": [
+    "MUN-1178602",
+    "MUN-362694",
+    "MUN-775539",
+    "MUN-255610",
+    "MUN-751550",
+    "MUN-1292810",
+    "MUN-750032",
+    "MUN-923312",
+    "MUN-422685",
+    "MUN-1372921",
+    "MUN-696365"
+   ],
+   "banco": [
+    "MUN-863098",
+    "MUN-1526560",
+    "MUN-1559639",
+    "MUN-465960",
+    "MUN-1070052",
+    "MUN-e397133",
+    "MUN-1436260",
+    "MUN-950830",
+    "MUN-163604"
+   ],
+   "formacion": "4-2-3-1",
+   "xy": {
+    "MUN-1178602": [
+     0.1,
+     0.5
+    ],
+    "MUN-362694": [
+     0.3,
+     0.5
+    ],
+    "MUN-775539": [
+     0.3,
+     0.5
+    ],
+    "MUN-255610": [
+     0.3,
+     0.5
+    ],
+    "MUN-751550": [
+     0.3,
+     0.5
+    ],
+    "MUN-1292810": [
+     0.52,
+     0.5
+    ],
+    "MUN-750032": [
+     0.52,
+     0.5
+    ],
+    "MUN-923312": [
+     0.52,
+     0.5
+    ],
+    "MUN-422685": [
+     0.52,
+     0.5
+    ],
+    "MUN-1372921": [
+     0.52,
+     0.5
+    ],
+    "MUN-696365": [
+     0.87,
+     0.5
+    ]
+   },
+   "pos": {
+    "MUN-1178602": "POR",
+    "MUN-362694": "LI",
+    "MUN-775539": "DFC",
+    "MUN-255610": "DFC",
+    "MUN-751550": "LD",
+    "MUN-1292810": "MCD",
+    "MUN-750032": "MCD",
+    "MUN-923312": "EI",
+    "MUN-422685": "MCO",
+    "MUN-1372921": "ED",
+    "MUN-696365": "DC"
+   }
+  }
  },
  "bajas": {
   "ARS": [
@@ -32,13 +204,6 @@
     "motivo": "lesion",
     "regreso": "Thigh injury - Expected back 27 Dec",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "ARS-1031325",
-    "nombre": "Martín Zubimendi",
-    "motivo": "lesion",
-    "regreso": "Hamstring injury - 75% chance of playing",
-    "p_juega": 0.75
    }
   ],
   "MUN": [
@@ -69,13 +234,6 @@
     "motivo": "lesion",
     "regreso": "Hamstring injury - Unknown return date",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "MUN-863098",
-    "nombre": "Matheus Cunha",
-    "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
-    "p_juega": 0.75
    },
    {
     "jugador": "MUN-1035614",
