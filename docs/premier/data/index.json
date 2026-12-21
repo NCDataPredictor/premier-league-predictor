@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-21T10:35Z",
+ "actualizado": "2026-12-21T19:24Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -1928,27 +1928,27 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.537,
-    0.255,
-    0.207
+    0.528,
+    0.252,
+    0.22
    ],
-   "goles": 3.22,
-   "over25": 0.614,
-   "ambos": 0.641,
-   "corners": 11.07,
-   "amarillas": 6.72,
+   "goles": 3.18,
+   "over25": 0.609,
+   "ambos": 0.643,
+   "corners": 11.08,
+   "amarillas": 6.96,
    "marcador": [
     "1-1",
     0.113
    ],
-   "n_picks": 0,
+   "n_picks": 1,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-21T10:34Z",
+   "cuotas_capturadas": "2026-12-21T19:24Z",
    "alineacion": {
-    "CHE": "prevista (últimos 10)",
-    "AVL": "prevista (últimos 10)"
+    "CHE": "oficial",
+    "AVL": "oficial"
    },
    "bajas": {
     "CHE": 5,
