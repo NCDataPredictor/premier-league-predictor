@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-26-EVE-SUN",
+ "fuente": "espn",
+ "fuente_id": "401879197",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2026-12-26",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2026-12-26T15:00:00Z",
+  "local": "EVE",
+  "visitante": "SUN",
+  "estadio": "Hill Dickinson Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "EVE": [
+   {
+    "jugador": "EVE-266520",
+    "nombre": "Christian Nørgaard",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "EVE-950474",
+    "nombre": "James Garner",
+    "motivo": "sancion",
+    "regreso": "Suspended until 29 Dec",
+    "p_juega": 0.0
+   }
+  ],
+  "SUN": [
+   {
+    "jugador": "SUN-974268",
+    "nombre": "Daniel Ballard",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-751998",
+    "nombre": "Omar Alderete",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "SUN-1049999",
+    "nombre": "Enzo Le Fée",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "SUN-207236",
+    "nombre": "Granit Xhaka",
+    "motivo": "lesion",
+    "regreso": "Calf injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-1123947",
+    "nombre": "Romaine Mundle",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Expected back 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-1327319",
+    "nombre": "Chris Rigg",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "SUN-1368654",
+    "nombre": "Chemsdine Talbi",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 16 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-940446",
+    "nombre": "Brian Brobbey",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "SUN-887703",
+    "nombre": "Wilson Isidor",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "SUN-434498",
+    "nombre": "Alan Browne",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

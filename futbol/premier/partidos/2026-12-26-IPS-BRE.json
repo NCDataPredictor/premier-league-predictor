@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-26-IPS-BRE",
+ "fuente": "espn",
+ "fuente_id": "401879196",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2026-12-26",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2026-12-26T15:00:00Z",
+  "local": "IPS",
+  "visitante": "BRE",
+  "estadio": "Portman Road",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "IPS": [
+   {
+    "jugador": "IPS-980381",
+    "nombre": "Leif Davis",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "IPS-609733",
+    "nombre": "Darnell Furlong",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "IPS-1089645",
+    "nombre": "Jaden Philogene-Bidace",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "IPS-693599",
+    "nombre": "Exequiel Palacios",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "BRE": [
+   {
+    "jugador": "BRE-776689",
+    "nombre": "Caoimhín Kelleher",
+    "motivo": "sancion",
+    "regreso": "Suspended until 30 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-961306",
+    "nombre": "Nathan Collins",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Expected back 26 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-562892",
+    "nombre": "Rico Henry",
+    "motivo": "lesion",
+    "regreso": "Hip injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1002039",
+    "nombre": "Aaron Hickey",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1572340",
+    "nombre": "Jannik Schuster",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1413853",
+    "nombre": "Kaye Furo",
+    "motivo": "lesion",
+    "regreso": "Foot injury - Expected back 26 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-184321",
+    "nombre": "Callum Wilson",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

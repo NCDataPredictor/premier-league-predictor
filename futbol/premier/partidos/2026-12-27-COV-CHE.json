@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-27-COV-CHE",
+ "fuente": "espn",
+ "fuente_id": "401878736",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2026-12-27",
+  "hora_local": "14:00",
+  "hora_bogota": "09:00",
+  "utc": "2026-12-27T14:00:00Z",
+  "local": "COV",
+  "visitante": "CHE",
+  "estadio": "Coventry Building Society Arena",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "COV": [
+   {
+    "jugador": "COV-fpl180",
+    "nombre": "Luke Woolfenden",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-962000",
+    "nombre": "Josh Eccles",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-fpl193",
+    "nombre": "Haji Wright",
+    "motivo": "lesion",
+    "regreso": "Lack of match fitness - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-643717",
+    "nombre": "Taiwo Awoniyi",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "CHE": [
+   {
+    "jugador": "CHE-807729",
+    "nombre": "Reece James",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1413846",
+    "nombre": "Jorrel Hato",
+    "motivo": "lesion",
+    "regreso": "Back injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1113692",
+    "nombre": "Jamie Gittens",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "CHE-1183148",
+    "nombre": "Emanuel Emegha",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1494947",
+    "nombre": "Aaron Anselmino",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

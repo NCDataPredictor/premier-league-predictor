@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-27-MUN-NFO",
+ "fuente": "espn",
+ "fuente_id": "401879195",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2026-12-27",
+  "hora_local": "16:30",
+  "hora_bogota": "11:30",
+  "utc": "2026-12-27T16:30:00Z",
+  "local": "MUN",
+  "visitante": "NFO",
+  "estadio": "Old Trafford",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "MUN": [
+   {
+    "jugador": "MUN-1352713",
+    "nombre": "Carlos Baleba",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 1 Feb",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-769895",
+    "nombre": "Matthijs de Ligt",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "MUN-847983",
+    "nombre": "Lisandro Martínez",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "MUN-1358581",
+    "nombre": "Leny Yoro",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-1035614",
+    "nombre": "Manuel Ugarte",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-1073977",
+    "nombre": "Benjamin Šeško",
+    "motivo": "lesion",
+    "regreso": "Shin injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "NFO": [
+   {
+    "jugador": "NFO-1622290",
+    "nombre": "Nicolò Savona",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NFO-1107648",
+    "nombre": "James McAtee",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NFO-827315",
+    "nombre": "Nicolás Domínguez",
+    "motivo": "lesion",
+    "regreso": "Muscular injury - Expected back 30 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NFO-169719",
+    "nombre": "Chris Wood",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 5 Jan",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

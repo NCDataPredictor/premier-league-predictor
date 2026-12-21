@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-26-TOT-BOU",
+ "fuente": "espn",
+ "fuente_id": "401878731",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2026-12-26",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2026-12-26T15:00:00Z",
+  "local": "TOT",
+  "visitante": "BOU",
+  "estadio": "Tottenham Hotspur Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "TOT": [
+   {
+    "jugador": "TOT-683402",
+    "nombre": "Tosin Adarabioyo",
+    "motivo": "lesion",
+    "regreso": "Calf injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-1174337",
+    "nombre": "Sávio",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-1173787",
+    "nombre": "Xavi Simons",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-1341387",
+    "nombre": "Wilson Odobert",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-976506",
+    "nombre": "Mykhaylo Mudryk",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOT-1636112",
+    "nombre": "Lucá Williams-Barnett",
+    "motivo": "lesion",
+    "regreso": "Fatigue - Expected back 26 Dec",
+    "p_juega": 0.0
+   }
+  ],
+  "BOU": [
+   {
+    "jugador": "BOU-1027447",
+    "nombre": "Julián Araujo",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOU-1233655",
+    "nombre": "Alex Scott",
+    "motivo": "lesion",
+    "regreso": "Head injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "BOU-1449690",
+    "nombre": "Alex Tóth",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOU-1158512",
+    "nombre": "Juanlu Sánchez",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

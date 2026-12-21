@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-26-NEW-MCI",
+ "fuente": "espn",
+ "fuente_id": "401878732",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2026-12-26",
+  "hora_local": "20:00",
+  "hora_bogota": "15:00",
+  "utc": "2026-12-26T20:00:00Z",
+  "local": "NEW",
+  "visitante": "MCI",
+  "estadio": "St. James' Park",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "NEW": [
+   {
+    "jugador": "NEW-1438570",
+    "nombre": "Ewen Jaouen",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NEW-956682",
+    "nombre": "Sven Botman",
+    "motivo": "lesion",
+    "regreso": "Back injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "NEW-188058",
+    "nombre": "Daniel Burn",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "NEW-1107910",
+    "nombre": "Valentino Livramento",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NEW-666857",
+    "nombre": "Yoane Wissa",
+    "motivo": "sancion",
+    "regreso": "Suspended until 30 Dec",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NEW-958010",
+    "nombre": "Amar Dedić",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ],
+  "MCI": [
+   {
+    "jugador": "MCI-239219",
+    "nombre": "Mateo Kovačić",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}
