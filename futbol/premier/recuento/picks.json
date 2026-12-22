@@ -1391,6 +1391,30 @@
    "estado": "ganado",
    "real": 6,
    "u": 0.93
+  },
+  "2026-12-21-CHE-AVL|equipo|partido|tarjetas|5.5|over": {
+   "id": "2026-12-21-CHE-AVL",
+   "jornada": 16,
+   "fecha": "2026-12-21",
+   "local": "CHE",
+   "visitante": "AVL",
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "linea": 5.5,
+   "lado": "over",
+   "cuota": 1.95,
+   "casa": "Kambi (Unibet)",
+   "p": 0.536,
+   "p_modelo": 0.74,
+   "p_casa": 0.47,
+   "ev": 0.046,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 6,
+   "u": 0.95
   }
  },
  "partidos": {
@@ -2667,6 +2691,32 @@
    ],
    "over25_modelo": 0.644,
    "goles": 5
+  },
+  "2026-12-21-CHE-AVL": {
+   "id": "2026-12-21-CHE-AVL",
+   "jornada": 16,
+   "fecha": "2026-12-21",
+   "local": "CHE",
+   "visitante": "AVL",
+   "marcador": "0-2",
+   "resultado": 2,
+   "modelo": [
+    0.528,
+    0.252,
+    0.22
+   ],
+   "mercado": [
+    0.4674,
+    0.2565,
+    0.2761
+   ],
+   "pinnacle": [
+    0.471524661353343,
+    0.2595893747344202,
+    0.2688859639122369
+   ],
+   "over25_modelo": 0.609,
+   "goles": 2
   }
  }
 }
