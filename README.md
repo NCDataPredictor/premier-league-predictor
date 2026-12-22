@@ -24,6 +24,10 @@ Acciones (`.github/workflows/`): `jornada.yml` cada 3 h y ~55 min antes de cada 
 22:30 de Bogotá, `avisos.yml` (tag `premier`) y `ncdata.yml` (deploy hook). Secretos de la organización:
 `CF_DEPLOY_HOOK_NCDATA`, `ONESIGNAL_REST_API_KEY`, `ODDS_API_KEY`.
 
+Datos en R2 (22-dic-2026): la web lee `/premier/data/*` del bucket `ncdata` de Cloudflare R2. Jornada y Recuento suben ahí lo
+que cambió (`scripts/publicar_datos.sh` de serieA-predictor) antes de los avisos y solo piden un build si cambió la web misma.
+Para subirlos a mano: acción "Datos a R2".
+
 ## El modelo (`futbol/modelo/`, versión `futbol-0.2`)
 
 Mismo motor que la Serie A (`futbol-0.1`): contexto por estadística, jugadores, simulación Monte Carlo minuto a minuto
