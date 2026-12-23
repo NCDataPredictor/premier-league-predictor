@@ -27,18 +27,11 @@
  "bajas": {
   "CRY": [
    {
-    "jugador": "CRY-1664722",
-    "nombre": "Jaydee Canvot",
-    "motivo": "lesion",
-    "regreso": "Illness - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "CRY-1120224",
     "nombre": "Tyrick Mitchell",
     "motivo": "lesion",
-    "regreso": "Knee injury - 25% chance of playing",
-    "p_juega": 0.25
+    "regreso": "Knee injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "CRY-1187506",
@@ -62,11 +55,18 @@
     "p_juega": 0.75
    },
    {
+    "jugador": "CRY-821100",
+    "nombre": "Jørgen Strand Larsen",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "CRY-706297",
     "nombre": "Jean-Philippe Mateta",
     "motivo": "lesion",
-    "regreso": "Thigh injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
    },
    {
     "jugador": "CRY-1669629",
@@ -79,8 +79,8 @@
     "jugador": "CRY-672469",
     "nombre": "Ben Chilwell",
     "motivo": "lesion",
-    "regreso": "Leg injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Calf injury - Unknown return date",
+    "p_juega": 0.0
    },
    {
     "jugador": "CRY-970563",
@@ -95,7 +95,7 @@
     "jugador": "ARS-961995",
     "nombre": "Bukayo Saka",
     "motivo": "lesion",
-    "regreso": "Thigh injury - Expected back 27 Dec",
+    "regreso": "Thigh injury - Expected back 30 Dec",
     "p_juega": 0.0
    }
   ]

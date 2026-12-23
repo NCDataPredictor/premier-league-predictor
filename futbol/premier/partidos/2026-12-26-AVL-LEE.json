@@ -57,11 +57,25 @@
   ],
   "LEE": [
    {
+    "jugador": "LEE-744494",
+    "nombre": "Gabriel Gudmundsson",
+    "motivo": "lesion",
+    "regreso": "Groin injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "LEE-881735",
+    "nombre": "Anton Stach",
+    "motivo": "lesion",
+    "regreso": "Knock - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
     "jugador": "LEE-915797",
     "nombre": "Noah Okafor",
     "motivo": "lesion",
-    "regreso": "Thigh injury - Expected back 1 Jan",
-    "p_juega": 0.0
+    "regreso": "Thigh injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "LEE-952322",
@@ -83,6 +97,13 @@
     "motivo": "lesion",
     "regreso": "Knee injury - Unknown return date",
     "p_juega": 0.0
+   },
+   {
+    "jugador": "LEE-1393672",
+    "nombre": "Jean-Mattéo Bahoya",
+    "motivo": "lesion",
+    "regreso": "Groin injury - 75% chance of playing",
+    "p_juega": 0.75
    }
   ]
  },

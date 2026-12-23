@@ -44,8 +44,8 @@
     "jugador": "NEW-188058",
     "nombre": "Daniel Burn",
     "motivo": "lesion",
-    "regreso": "Ankle injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Ankle injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "NEW-1107910",

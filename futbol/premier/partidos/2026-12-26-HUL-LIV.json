@@ -34,11 +34,18 @@
     "p_juega": 0.0
    },
    {
+    "jugador": "HUL-709148",
+    "nombre": "Lewie Coyle",
+    "motivo": "lesion",
+    "regreso": "Concussion - Expected back 29 Dec",
+    "p_juega": 0.0
+   },
+   {
     "jugador": "HUL-933635",
     "nombre": "Ryan Giles",
     "motivo": "lesion",
-    "regreso": "Calf injury - Expected back 26 Dec",
-    "p_juega": 0.0
+    "regreso": "Calf injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "HUL-fpl291",
@@ -109,8 +116,8 @@
     "jugador": "LIV-1609209",
     "nombre": "Giovanni Leoni",
     "motivo": "lesion",
-    "regreso": "Knee injury - Expected back 30 Dec",
-    "p_juega": 0.0
+    "regreso": "Knee injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "LIV-956683",

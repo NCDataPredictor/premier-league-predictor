@@ -95,8 +95,8 @@
     "jugador": "SUN-940446",
     "nombre": "Brian Brobbey",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
    },
    {
     "jugador": "SUN-887703",

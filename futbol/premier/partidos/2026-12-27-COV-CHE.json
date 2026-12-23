@@ -34,6 +34,13 @@
     "p_juega": 0.0
    },
    {
+    "jugador": "COV-1030830",
+    "nombre": "Jack Rudoni",
+    "motivo": "lesion",
+    "regreso": "Shoulder injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "COV-962000",
     "nombre": "Josh Eccles",
     "motivo": "lesion",

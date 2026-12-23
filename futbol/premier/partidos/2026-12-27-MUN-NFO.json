@@ -81,15 +81,15 @@
     "jugador": "NFO-1107648",
     "nombre": "James McAtee",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - Expected back 2 Jan",
-    "p_juega": 0.0
+    "regreso": "Hamstring injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "NFO-827315",
     "nombre": "Nicolás Domínguez",
     "motivo": "lesion",
-    "regreso": "Muscular injury - Expected back 30 Dec",
-    "p_juega": 0.0
+    "regreso": "Muscular injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "NFO-169719",

@@ -30,7 +30,7 @@
     "jugador": "TOT-683402",
     "nombre": "Tosin Adarabioyo",
     "motivo": "lesion",
-    "regreso": "Calf injury - Unknown return date",
+    "regreso": "Calf injury - Expected back 6 Jan",
     "p_juega": 0.0
    },
    {
@@ -60,30 +60,9 @@
     "motivo": "lesion",
     "regreso": "Ankle injury - Unknown return date",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "TOT-1636112",
-    "nombre": "Lucá Williams-Barnett",
-    "motivo": "lesion",
-    "regreso": "Fatigue - Expected back 26 Dec",
-    "p_juega": 0.0
    }
   ],
   "BOU": [
-   {
-    "jugador": "BOU-1027447",
-    "nombre": "Julián Araujo",
-    "motivo": "lesion",
-    "regreso": "Thigh injury - Unknown return date",
-    "p_juega": 0.0
-   },
-   {
-    "jugador": "BOU-1233655",
-    "nombre": "Alex Scott",
-    "motivo": "lesion",
-    "regreso": "Head injury - 75% chance of playing",
-    "p_juega": 0.75
-   },
    {
     "jugador": "BOU-1449690",
     "nombre": "Alex Tóth",
