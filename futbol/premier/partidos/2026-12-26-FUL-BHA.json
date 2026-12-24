@@ -41,13 +41,6 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "FUL-889534",
-    "nombre": "Emile Smith Rowe",
-    "motivo": "lesion",
-    "regreso": "Hip injury - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "FUL-1113790",
     "nombre": "Oscar Bobb",
     "motivo": "lesion",
@@ -74,13 +67,6 @@
     "motivo": "sancion",
     "regreso": "Suspended until 30 Dec",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "FUL-1339269",
-    "nombre": "Hugo Larsson",
-    "motivo": "lesion",
-    "regreso": "Muscular injury - 75% chance of playing",
-    "p_juega": 0.75
    }
   ],
   "BHA": [

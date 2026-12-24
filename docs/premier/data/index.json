@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-24T10:26Z",
+ "actualizado": "2026-12-24T17:57Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -2045,18 +2045,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.222,
-    0.274,
-    0.504
+    0.208,
+    0.28,
+    0.513
    ],
-   "goles": 2.8,
-   "over25": 0.525,
-   "ambos": 0.574,
-   "corners": 9.54,
-   "amarillas": 3.97,
+   "goles": 2.76,
+   "over25": 0.514,
+   "ambos": 0.568,
+   "corners": 9.43,
+   "amarillas": 3.94,
    "marcador": [
     "1-1",
-    0.126
+    0.129
    ],
    "n_picks": 0,
    "picks_desde": "2026-12-25T11:00Z",
@@ -2068,7 +2068,7 @@
     "BHA": "prevista (últimos 10)"
    },
    "bajas": {
-    "FUL": 8,
+    "FUL": 6,
     "BHA": 3
    }
   },
@@ -2084,18 +2084,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.193,
+    0.186,
     0.255,
-    0.553
+    0.559
    ],
-   "goles": 2.99,
-   "over25": 0.569,
-   "ambos": 0.597,
-   "corners": 8.61,
-   "amarillas": 4.28,
+   "goles": 2.97,
+   "over25": 0.567,
+   "ambos": 0.592,
+   "corners": 8.57,
+   "amarillas": 4.3,
    "marcador": [
     "1-1",
-    0.116
+    0.114
    ],
    "n_picks": 0,
    "picks_desde": "2026-12-25T11:00Z",
@@ -2107,7 +2107,7 @@
     "BRE": "prevista (últimos 10)"
    },
    "bajas": {
-    "IPS": 4,
+    "IPS": 2,
     "BRE": 6
    }
   },
