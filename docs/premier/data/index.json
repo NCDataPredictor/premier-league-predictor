@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-25T10:35Z",
+ "actualizado": "2026-12-25T17:57Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -1981,10 +1981,10 @@
     0.146
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-25T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-25T10:32Z",
+   "cuotas_capturadas": "2026-12-25T17:55Z",
    "alineacion": {
     "AVL": "prevista (últimos 10)",
     "LEE": "prevista (últimos 10)"
@@ -2019,11 +2019,11 @@
     "1-1",
     0.14
    ],
-   "n_picks": 0,
-   "picks_desde": "2026-12-25T11:00Z",
+   "n_picks": 3,
+   "picks_desde": null,
    "ejemplo": false,
-   "n_errores": 0,
-   "cuotas_capturadas": "2026-12-25T10:33Z",
+   "n_errores": 1,
+   "cuotas_capturadas": "2026-12-25T17:55Z",
    "alineacion": {
     "EVE": "prevista (últimos 10)",
     "SUN": "prevista (últimos 10)"
@@ -2059,10 +2059,10 @@
     0.129
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-25T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-25T10:33Z",
+   "cuotas_capturadas": "2026-12-25T17:55Z",
    "alineacion": {
     "FUL": "prevista (últimos 10)",
     "BHA": "prevista (últimos 10)"
@@ -2098,10 +2098,10 @@
     0.114
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-25T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-25T10:33Z",
+   "cuotas_capturadas": "2026-12-25T17:55Z",
    "alineacion": {
     "IPS": "prevista (últimos 10)",
     "BRE": "prevista (últimos 10)"
@@ -2137,10 +2137,10 @@
     0.128
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-25T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-25T10:33Z",
+   "cuotas_capturadas": "2026-12-25T17:55Z",
    "alineacion": {
     "TOT": "prevista (últimos 10)",
     "BOU": "prevista (últimos 10)"
@@ -2176,10 +2176,10 @@
     0.115
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-25T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-25T10:33Z",
+   "cuotas_capturadas": "2026-12-25T17:55Z",
    "alineacion": {
     "HUL": "prevista (últimos 10)",
     "LIV": "prevista (últimos 10)"
@@ -2214,11 +2214,11 @@
     "1-1",
     0.118
    ],
-   "n_picks": 0,
-   "picks_desde": "2026-12-25T11:00Z",
+   "n_picks": 1,
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-25T10:33Z",
+   "cuotas_capturadas": "2026-12-25T17:55Z",
    "alineacion": {
     "NEW": "prevista (últimos 10)",
     "MCI": "prevista (últimos 10)"
@@ -2254,10 +2254,10 @@
     0.107
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-25T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-25T10:33Z",
+   "cuotas_capturadas": "2026-12-25T17:55Z",
    "alineacion": {
     "COV": "prevista (últimos 10)",
     "CHE": "prevista (últimos 10)"
@@ -2293,10 +2293,10 @@
     0.113
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-25T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-25T10:33Z",
+   "cuotas_capturadas": "2026-12-25T17:55Z",
    "alineacion": {
     "MUN": "prevista (últimos 10)",
     "NFO": "prevista (últimos 10)"
@@ -2332,10 +2332,10 @@
     0.124
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-25T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-25T10:33Z",
+   "cuotas_capturadas": "2026-12-25T17:55Z",
    "alineacion": {
     "CRY": "prevista (últimos 10)",
     "ARS": "prevista (últimos 10)"
@@ -2346,5 +2346,92 @@
    }
   }
  ],
- "sonador": {}
+ "sonador": {
+  "2026-12-26": {
+   "estilo": "proyeccion",
+   "n": 2,
+   "cuota": 1.45,
+   "p": 0.65448,
+   "ev": -0.05,
+   "patas": [
+    {
+     "tipo": "equipo",
+     "jugador": "BRE",
+     "equipo": "BRE",
+     "stat": "corners",
+     "linea": 7.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.2,
+     "p_modelo": 0.919,
+     "p": 0.811,
+     "ev": -0.026,
+     "media": 4.14,
+     "prom": 4.95,
+     "margen": 1.15,
+     "id": "2026-12-26-IPS-BRE",
+     "game": "IPS–BRE",
+     "fecha": "2026-12-26",
+     "hora": "10:00"
+    },
+    {
+     "tipo": "equipo",
+     "jugador": "NEW",
+     "equipo": "NEW",
+     "stat": "corners",
+     "linea": 2.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "over",
+     "cuota": 1.21,
+     "p_modelo": 0.887,
+     "p": 0.807,
+     "ev": -0.023,
+     "media": 5.66,
+     "prom": 5.15,
+     "margen": 1.17,
+     "id": "2026-12-26-NEW-MCI",
+     "game": "NEW–MCI",
+     "fecha": "2026-12-26",
+     "hora": "15:00"
+    }
+   ],
+   "resto": [],
+   "todas": {
+    "n": 2,
+    "cuota": 1.45,
+    "p": 0.65448,
+    "ev": -0.05
+   },
+   "saltados": [
+    {
+     "id": "2026-12-26-AVL-LEE",
+     "game": "AVL–LEE",
+     "por": "margen"
+    },
+    {
+     "id": "2026-12-26-EVE-SUN",
+     "game": "EVE–SUN",
+     "por": "margen"
+    },
+    {
+     "id": "2026-12-26-FUL-BHA",
+     "game": "FUL–BHA",
+     "por": "margen"
+    },
+    {
+     "id": "2026-12-26-TOT-BOU",
+     "game": "TOT–BOU",
+     "por": "margen"
+    },
+    {
+     "id": "2026-12-26-HUL-LIV",
+     "game": "HUL–LIV",
+     "por": "margen"
+    }
+   ],
+   "armado": "2026-12-25T17:57Z"
+  }
+ }
 }
