@@ -1415,6 +1415,30 @@
    "estado": "ganado",
    "real": 6,
    "u": 0.95
+  },
+  "2026-12-26-AVL-LEE|equipo|AVL|remates|14.5|under": {
+   "id": "2026-12-26-AVL-LEE",
+   "jornada": 17,
+   "fecha": "2026-12-26",
+   "local": "AVL",
+   "visitante": "LEE",
+   "tipo": "equipo",
+   "jugador": "AVL",
+   "equipo": "AVL",
+   "stat": "remates",
+   "linea": 14.5,
+   "lado": "under",
+   "cuota": 1.95,
+   "casa": "Kambi (Unibet)",
+   "p": 0.534,
+   "p_modelo": 0.762,
+   "p_casa": 0.461,
+   "ev": 0.042,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 19,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -2716,6 +2740,32 @@
     0.2688859639122369
    ],
    "over25_modelo": 0.609,
+   "goles": 2
+  },
+  "2026-12-26-AVL-LEE": {
+   "id": "2026-12-26-AVL-LEE",
+   "jornada": 17,
+   "fecha": "2026-12-26",
+   "local": "AVL",
+   "visitante": "LEE",
+   "marcador": "2-0",
+   "resultado": 0,
+   "modelo": [
+    0.399,
+    0.305,
+    0.296
+   ],
+   "mercado": [
+    0.4311,
+    0.2758,
+    0.2931
+   ],
+   "pinnacle": [
+    0.4385439224091973,
+    0.2730090333871341,
+    0.28844704420366846
+   ],
+   "over25_modelo": 0.437,
    "goles": 2
   }
  }
