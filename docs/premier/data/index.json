@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-26T11:36Z",
+ "actualizado": "2026-12-26T14:07Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -2006,15 +2006,15 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.45,
-    0.298,
-    0.252
+    0.471,
+    0.291,
+    0.238
    ],
-   "goles": 2.54,
-   "over25": 0.462,
-   "ambos": 0.541,
-   "corners": 7.78,
-   "amarillas": 4.06,
+   "goles": 2.69,
+   "over25": 0.498,
+   "ambos": 0.573,
+   "corners": 7.92,
+   "amarillas": 4.38,
    "marcador": [
     "1-1",
     0.14
@@ -2023,14 +2023,14 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2026-12-26T11:34Z",
+   "cuotas_capturadas": "2026-12-26T14:04Z",
    "alineacion": {
-    "EVE": "prevista (últimos 10)",
-    "SUN": "prevista (últimos 10)"
+    "EVE": "oficial",
+    "SUN": "oficial"
    },
    "bajas": {
     "EVE": 2,
-    "SUN": 9
+    "SUN": 7
    }
   },
   {
@@ -2046,26 +2046,26 @@
    "arbitro": null,
    "1x2": [
     0.208,
-    0.28,
-    0.513
+    0.281,
+    0.511
    ],
-   "goles": 2.76,
-   "over25": 0.514,
-   "ambos": 0.568,
-   "corners": 9.43,
-   "amarillas": 3.94,
+   "goles": 2.78,
+   "over25": 0.518,
+   "ambos": 0.573,
+   "corners": 9.57,
+   "amarillas": 4.03,
    "marcador": [
     "1-1",
-    0.129
+    0.13
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T11:34Z",
+   "cuotas_capturadas": "2026-12-26T14:04Z",
    "alineacion": {
-    "FUL": "prevista (últimos 10)",
-    "BHA": "prevista (últimos 10)"
+    "FUL": "oficial",
+    "BHA": "oficial"
    },
    "bajas": {
     "FUL": 6,
@@ -2084,27 +2084,27 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.186,
-    0.255,
-    0.559
+    0.183,
+    0.257,
+    0.56
    ],
-   "goles": 2.97,
-   "over25": 0.567,
-   "ambos": 0.592,
-   "corners": 8.57,
-   "amarillas": 4.3,
+   "goles": 2.96,
+   "over25": 0.561,
+   "ambos": 0.59,
+   "corners": 8.6,
+   "amarillas": 4.36,
    "marcador": [
     "1-1",
-    0.114
+    0.119
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T11:34Z",
+   "cuotas_capturadas": "2026-12-26T14:04Z",
    "alineacion": {
-    "IPS": "prevista (últimos 10)",
-    "BRE": "prevista (últimos 10)"
+    "IPS": "oficial",
+    "BRE": "oficial"
    },
    "bajas": {
     "IPS": 2,
@@ -2123,27 +2123,27 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.417,
-    0.28,
-    0.304
+    0.418,
+    0.284,
+    0.298
    ],
-   "goles": 2.96,
-   "over25": 0.558,
-   "ambos": 0.626,
-   "corners": 10.07,
-   "amarillas": 5.21,
+   "goles": 2.89,
+   "over25": 0.546,
+   "ambos": 0.613,
+   "corners": 10.15,
+   "amarillas": 5.33,
    "marcador": [
     "1-1",
-    0.128
+    0.129
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T11:34Z",
+   "cuotas_capturadas": "2026-12-26T14:04Z",
    "alineacion": {
-    "TOT": "prevista (últimos 10)",
-    "BOU": "prevista (últimos 10)"
+    "TOT": "oficial",
+    "BOU": "oficial"
    },
    "bajas": {
     "TOT": 3,
@@ -2179,7 +2179,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T11:34Z",
+   "cuotas_capturadas": "2026-12-26T14:04Z",
    "alineacion": {
     "HUL": "prevista (últimos 10)",
     "LIV": "prevista (últimos 10)"
@@ -2214,11 +2214,11 @@
     "1-1",
     0.118
    ],
-   "n_picks": 0,
+   "n_picks": 1,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T11:34Z",
+   "cuotas_capturadas": "2026-12-26T14:04Z",
    "alineacion": {
     "NEW": "prevista (últimos 10)",
     "MCI": "prevista (últimos 10)"
@@ -2257,7 +2257,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T11:34Z",
+   "cuotas_capturadas": "2026-12-26T14:04Z",
    "alineacion": {
     "COV": "prevista (últimos 10)",
     "CHE": "prevista (últimos 10)"
@@ -2296,7 +2296,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T11:34Z",
+   "cuotas_capturadas": "2026-12-26T14:04Z",
    "alineacion": {
     "MUN": "prevista (últimos 10)",
     "NFO": "prevista (últimos 10)"
@@ -2335,7 +2335,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T11:34Z",
+   "cuotas_capturadas": "2026-12-26T14:04Z",
    "alineacion": {
     "CRY": "prevista (últimos 10)",
     "ARS": "prevista (últimos 10)"
@@ -2431,7 +2431,8 @@
      "por": "margen"
     }
    ],
-   "armado": "2026-12-26T11:36Z"
+   "armado": "2026-12-26T11:36Z",
+   "congelado": true
   }
  }
 }
