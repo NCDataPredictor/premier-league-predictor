@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-26T01:14Z",
+ "actualizado": "2026-12-26T10:01Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -1984,7 +1984,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T01:11Z",
+   "cuotas_capturadas": "2026-12-26T09:59Z",
    "alineacion": {
     "AVL": "prevista (últimos 10)",
     "LEE": "prevista (últimos 10)"
@@ -2023,7 +2023,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2026-12-26T01:11Z",
+   "cuotas_capturadas": "2026-12-26T09:59Z",
    "alineacion": {
     "EVE": "prevista (últimos 10)",
     "SUN": "prevista (últimos 10)"
@@ -2062,7 +2062,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T01:11Z",
+   "cuotas_capturadas": "2026-12-26T09:59Z",
    "alineacion": {
     "FUL": "prevista (últimos 10)",
     "BHA": "prevista (últimos 10)"
@@ -2101,7 +2101,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T01:11Z",
+   "cuotas_capturadas": "2026-12-26T09:59Z",
    "alineacion": {
     "IPS": "prevista (últimos 10)",
     "BRE": "prevista (últimos 10)"
@@ -2140,7 +2140,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T01:11Z",
+   "cuotas_capturadas": "2026-12-26T09:59Z",
    "alineacion": {
     "TOT": "prevista (últimos 10)",
     "BOU": "prevista (últimos 10)"
@@ -2175,11 +2175,11 @@
     "0-1",
     0.115
    ],
-   "n_picks": 0,
+   "n_picks": 2,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T01:11Z",
+   "cuotas_capturadas": "2026-12-26T09:59Z",
    "alineacion": {
     "HUL": "prevista (últimos 10)",
     "LIV": "prevista (últimos 10)"
@@ -2218,7 +2218,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T01:11Z",
+   "cuotas_capturadas": "2026-12-26T09:59Z",
    "alineacion": {
     "NEW": "prevista (últimos 10)",
     "MCI": "prevista (últimos 10)"
@@ -2257,7 +2257,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T01:11Z",
+   "cuotas_capturadas": "2026-12-26T09:59Z",
    "alineacion": {
     "COV": "prevista (últimos 10)",
     "CHE": "prevista (últimos 10)"
@@ -2296,7 +2296,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T01:11Z",
+   "cuotas_capturadas": "2026-12-26T09:59Z",
    "alineacion": {
     "MUN": "prevista (últimos 10)",
     "NFO": "prevista (últimos 10)"
@@ -2335,7 +2335,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T01:11Z",
+   "cuotas_capturadas": "2026-12-26T09:59Z",
    "alineacion": {
     "CRY": "prevista (últimos 10)",
     "ARS": "prevista (últimos 10)"
@@ -2349,10 +2349,10 @@
  "sonador": {
   "2026-12-26": {
    "estilo": "proyeccion",
-   "n": 2,
-   "cuota": 1.45,
-   "p": 0.65367,
-   "ev": -0.051,
+   "n": 3,
+   "cuota": 1.73,
+   "p": 0.5367,
+   "ev": -0.073,
    "patas": [
     {
      "tipo": "equipo",
@@ -2377,6 +2377,27 @@
     },
     {
      "tipo": "equipo",
+     "jugador": "LIV",
+     "equipo": "LIV",
+     "stat": "goles",
+     "linea": 3.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.2,
+     "p_modelo": 0.873,
+     "p": 0.817,
+     "ev": -0.02,
+     "media": 1.96,
+     "prom": 1.3,
+     "margen": 1.1,
+     "id": "2026-12-26-HUL-LIV",
+     "game": "HUL–LIV",
+     "fecha": "2026-12-26",
+     "hora": "12:30"
+    },
+    {
+     "tipo": "equipo",
      "jugador": "NEW",
      "equipo": "NEW",
      "stat": "corners",
@@ -2384,10 +2405,10 @@
      "casa": "Kambi (Unibet)",
      "suplente_oro": false,
      "lado": "over",
-     "cuota": 1.21,
+     "cuota": 1.2,
      "p_modelo": 0.887,
-     "p": 0.807,
-     "ev": -0.023,
+     "p": 0.811,
+     "ev": -0.026,
      "media": 5.66,
      "prom": 5.15,
      "margen": 1.17,
@@ -2399,10 +2420,10 @@
    ],
    "resto": [],
    "todas": {
-    "n": 2,
-    "cuota": 1.45,
-    "p": 0.65367,
-    "ev": -0.051
+    "n": 3,
+    "cuota": 1.73,
+    "p": 0.5367,
+    "ev": -0.073
    },
    "saltados": [
     {
@@ -2424,14 +2445,9 @@
      "id": "2026-12-26-TOT-BOU",
      "game": "TOT–BOU",
      "por": "margen"
-    },
-    {
-     "id": "2026-12-26-HUL-LIV",
-     "game": "HUL–LIV",
-     "por": "margen"
     }
    ],
-   "armado": "2026-12-26T01:14Z"
+   "armado": "2026-12-26T10:01Z"
   }
  }
 }
