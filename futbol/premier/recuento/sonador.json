@@ -51,14 +51,15 @@
     "game": "HUL–LIV",
     "fecha": "2026-12-26",
     "hora": "12:30",
-    "estado": "pendiente",
-    "real": null
+    "estado": "ganado",
+    "real": 1,
+    "u": 0.2
    }
   ],
-  "estado": "pendiente",
+  "estado": "ganada",
   "cuota_final": 1.44,
-  "ganadas": 1,
-  "u": null,
+  "ganadas": 2,
+  "u": 0.44,
   "estilo": "proyeccion",
   "resto": [],
   "todas": {
@@ -66,9 +67,9 @@
    "cuota": 1.44,
    "p": 0.66177,
    "ev": -0.047,
-   "estado": "pendiente",
+   "estado": "ganada",
    "cuota_final": 1.44,
-   "u": null
+   "u": 0.44
   }
  }
 }
