@@ -27,8 +27,9 @@
     "game": "IPS–BRE",
     "fecha": "2026-12-26",
     "hora": "10:00",
-    "estado": "pendiente",
-    "real": null
+    "estado": "ganado",
+    "real": 3,
+    "u": 0.2
    },
    {
     "tipo": "equipo",
@@ -56,7 +57,7 @@
   ],
   "estado": "pendiente",
   "cuota_final": 1.44,
-  "ganadas": 0,
+  "ganadas": 1,
   "u": null,
   "estilo": "proyeccion",
   "resto": [],
