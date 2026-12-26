@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-26T21:51Z",
+ "actualizado": "2026-12-26T22:41Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -2240,15 +2240,15 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.19,
-    0.243,
-    0.567
+    0.198,
+    0.242,
+    0.56
    ],
-   "goles": 3.28,
-   "over25": 0.627,
+   "goles": 3.29,
+   "over25": 0.633,
    "ambos": 0.647,
-   "corners": 10.27,
-   "amarillas": 4.33,
+   "corners": 10.26,
+   "amarillas": 4.35,
    "marcador": [
     "1-2",
     0.109
@@ -2257,7 +2257,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T21:50Z",
+   "cuotas_capturadas": "2026-12-26T22:40Z",
    "alineacion": {
     "COV": "prevista (últimos 10)",
     "CHE": "prevista (últimos 10)"
@@ -2279,24 +2279,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.413,
-    0.27,
-    0.317
+    0.411,
+    0.275,
+    0.315
    ],
-   "goles": 3.33,
-   "over25": 0.64,
-   "ambos": 0.686,
-   "corners": 10.66,
+   "goles": 3.31,
+   "over25": 0.633,
+   "ambos": 0.685,
+   "corners": 10.64,
    "amarillas": 3.93,
    "marcador": [
     "1-1",
-    0.113
+    0.115
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T21:50Z",
+   "cuotas_capturadas": "2026-12-26T22:40Z",
    "alineacion": {
     "MUN": "prevista (últimos 10)",
     "NFO": "prevista (últimos 10)"
@@ -2318,24 +2318,24 @@
    "derbi": "Derbi de Londres",
    "arbitro": null,
    "1x2": [
-    0.137,
-    0.243,
-    0.62
+    0.135,
+    0.242,
+    0.623
    ],
-   "goles": 2.79,
-   "over25": 0.523,
-   "ambos": 0.526,
+   "goles": 2.77,
+   "over25": 0.518,
+   "ambos": 0.522,
    "corners": 9.26,
-   "amarillas": 3.5,
+   "amarillas": 3.51,
    "marcador": [
     "0-1",
-    0.128
+    0.132
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-26T21:50Z",
+   "cuotas_capturadas": "2026-12-26T22:40Z",
    "alineacion": {
     "CRY": "prevista (últimos 10)",
     "ARS": "prevista (últimos 10)"
