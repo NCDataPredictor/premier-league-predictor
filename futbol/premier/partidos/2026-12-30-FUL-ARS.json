@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-30-FUL-ARS",
+ "fuente": "espn",
+ "fuente_id": "401879191",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 18,
+  "fecha": "2026-12-30",
+  "hora_local": "19:30",
+  "hora_bogota": "14:30",
+  "utc": "2026-12-30T19:30:00Z",
+  "local": "FUL",
+  "visitante": "ARS",
+  "estadio": "Craven Cottage",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "FUL": [
+   {
+    "jugador": "FUL-210114",
+    "nombre": "Benjamin Lecomte",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-1113790",
+    "nombre": "Oscar Bobb",
+    "motivo": "lesion",
+    "regreso": "Groin injury - Expected back 16 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-1422593",
+    "nombre": "Joshua King",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Expected back 16 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "FUL-773991",
+    "nombre": "Ryan Sessegnon",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "ARS": [
+   {
+    "jugador": "ARS-961995",
+    "nombre": "Bukayo Saka",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Expected back 30 Dec",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-30-AVL-LIV",
+ "fuente": "espn",
+ "fuente_id": "401879194",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 18,
+  "fecha": "2026-12-30",
+  "hora_local": "20:15",
+  "hora_bogota": "15:15",
+  "utc": "2026-12-30T20:15:00Z",
+  "local": "AVL",
+  "visitante": "LIV",
+  "estadio": "Villa Park",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "AVL": [
+   {
+    "jugador": "AVL-258269",
+    "nombre": "Victor Nilsson Lindelöf",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "AVL-1185748",
+    "nombre": "Amadou Onana",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "AVL-1656860",
+    "nombre": "Alysson Edward",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "AVL-1174672",
+    "nombre": "João Gomes",
+    "motivo": "sancion",
+    "regreso": "Suspended until 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "AVL-343748",
+    "nombre": "Leon Goretzka",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Expected back 16 Jan",
+    "p_juega": 0.0
+   }
+  ],
+  "LIV": [
+   {
+    "jugador": "LIV-fpl354",
+    "nombre": "Vitezslav Jaros",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-209405",
+    "nombre": "Virgil van Dijk",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 25% chance of playing",
+    "p_juega": 0.25
+   },
+   {
+    "jugador": "LIV-1195281",
+    "nombre": "Miloš Kerkez",
+    "motivo": "sancion",
+    "regreso": "Suspended until 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1113690",
+    "nombre": "Conor Bradley",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-806552",
+    "nombre": "Cody Gakpo",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "LIV-956683",
+    "nombre": "Ryan Gravenberch",
+    "motivo": "lesion",
+    "regreso": "Foot injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-202643",
+    "nombre": "Wataru Endo",
+    "motivo": "lesion",
+    "regreso": "Muscular injury - Expected back 30 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1197030",
+    "nombre": "Hugo Ekitiké",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1297165",
+    "nombre": "Bradley Barcola",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

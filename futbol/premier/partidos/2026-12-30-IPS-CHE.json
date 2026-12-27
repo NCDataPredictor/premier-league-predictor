@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-30-IPS-CHE",
+ "fuente": "espn",
+ "fuente_id": "401879189",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 18,
+  "fecha": "2026-12-30",
+  "hora_local": "20:15",
+  "hora_bogota": "15:15",
+  "utc": "2026-12-30T20:15:00Z",
+  "local": "IPS",
+  "visitante": "CHE",
+  "estadio": "Portman Road",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "IPS": [
+   {
+    "jugador": "IPS-609733",
+    "nombre": "Darnell Furlong",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "IPS-1320949",
+    "nombre": "Emersonn",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "IPS-693599",
+    "nombre": "Exequiel Palacios",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "CHE": [
+   {
+    "jugador": "CHE-807729",
+    "nombre": "Reece James",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1413846",
+    "nombre": "Jorrel Hato",
+    "motivo": "lesion",
+    "regreso": "Back injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1021382",
+    "nombre": "João Pedro",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "CHE-1183148",
+    "nombre": "Emanuel Emegha",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1494947",
+    "nombre": "Aaron Anselmino",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}
