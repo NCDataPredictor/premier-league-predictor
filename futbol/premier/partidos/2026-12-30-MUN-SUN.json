@@ -34,6 +34,13 @@
     "p_juega": 0.0
    },
    {
+    "jugador": "MUN-1526560",
+    "nombre": "Patrick Dorgu",
+    "motivo": "lesion",
+    "regreso": "Knock - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "MUN-769895",
     "nombre": "Matthijs de Ligt",
     "motivo": "lesion",
