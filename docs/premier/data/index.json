@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-27T05:46Z",
+ "actualizado": "2026-12-27T13:18Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -2240,31 +2240,31 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.198,
-    0.242,
-    0.56
+    0.212,
+    0.246,
+    0.542
    ],
-   "goles": 3.29,
-   "over25": 0.633,
-   "ambos": 0.647,
-   "corners": 10.26,
-   "amarillas": 4.35,
+   "goles": 3.34,
+   "over25": 0.642,
+   "ambos": 0.661,
+   "corners": 10.32,
+   "amarillas": 4.23,
    "marcador": [
     "1-2",
-    0.109
+    0.105
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-27T05:45Z",
+   "cuotas_capturadas": "2026-12-27T13:17Z",
    "alineacion": {
-    "COV": "prevista (últimos 10)",
-    "CHE": "prevista (últimos 10)"
+    "COV": "oficial",
+    "CHE": "oficial"
    },
    "bajas": {
-    "COV": 2,
-    "CHE": 6
+    "COV": 1,
+    "CHE": 5
    }
   },
   {
@@ -2279,24 +2279,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.411,
-    0.275,
-    0.315
+    0.409,
+    0.272,
+    0.319
    ],
-   "goles": 3.31,
+   "goles": 3.32,
    "over25": 0.633,
-   "ambos": 0.685,
-   "corners": 10.64,
-   "amarillas": 3.93,
+   "ambos": 0.686,
+   "corners": 10.61,
+   "amarillas": 3.95,
    "marcador": [
     "1-1",
-    0.115
+    0.114
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-27T05:45Z",
+   "cuotas_capturadas": "2026-12-27T13:17Z",
    "alineacion": {
     "MUN": "prevista (últimos 10)",
     "NFO": "prevista (últimos 10)"
@@ -2335,7 +2335,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-27T05:45Z",
+   "cuotas_capturadas": "2026-12-27T13:17Z",
    "alineacion": {
     "CRY": "prevista (últimos 10)",
     "ARS": "prevista (últimos 10)"
@@ -2433,6 +2433,56 @@
    ],
    "armado": "2026-12-26T11:36Z",
    "congelado": true
+  },
+  "2026-12-27": {
+   "estilo": "proyeccion",
+   "n": 0,
+   "cuota": 1,
+   "p": 1,
+   "ev": 0,
+   "patas": [],
+   "resto": [
+    {
+     "tipo": "equipo",
+     "jugador": "partido",
+     "equipo": "partido",
+     "stat": "tarjetas",
+     "linea": 6.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.16,
+     "p_modelo": 0.874,
+     "p": 0.836,
+     "ev": -0.03,
+     "media": 4.13,
+     "prom": 3.95,
+     "margen": 1.17,
+     "id": "2026-12-27-MUN-NFO",
+     "game": "MUN–NFO",
+     "fecha": "2026-12-27",
+     "hora": "11:30"
+    }
+   ],
+   "todas": {
+    "n": 1,
+    "cuota": 1.16,
+    "p": 0.836,
+    "ev": -0.03
+   },
+   "saltados": [
+    {
+     "id": "2026-12-27-COV-CHE",
+     "game": "COV–CHE",
+     "por": "margen"
+    },
+    {
+     "id": "2026-12-27-CRY-ARS",
+     "game": "CRY–ARS",
+     "por": "margen"
+    }
+   ],
+   "armado": "2026-12-27T13:18Z"
   }
  }
 }
