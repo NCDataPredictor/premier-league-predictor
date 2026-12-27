@@ -71,5 +71,53 @@
    "cuota_final": 1.44,
    "u": 0.44
   }
+ },
+ "2026-12-27": {
+  "cuota": 1,
+  "p": 1,
+  "ev": 0,
+  "n": 0,
+  "armado": "2026-12-27T13:18Z",
+  "fecha": "2026-12-27",
+  "patas": [],
+  "estado": "sin combinada",
+  "cuota_final": 1,
+  "ganadas": 0,
+  "u": null,
+  "estilo": "proyeccion",
+  "resto": [
+   {
+    "tipo": "equipo",
+    "jugador": "partido",
+    "equipo": "partido",
+    "stat": "tarjetas",
+    "linea": 6.5,
+    "casa": "Kambi (Unibet)",
+    "suplente_oro": false,
+    "lado": "under",
+    "cuota": 1.16,
+    "p_modelo": 0.874,
+    "p": 0.836,
+    "ev": -0.03,
+    "media": 4.13,
+    "prom": 3.95,
+    "margen": 1.17,
+    "id": "2026-12-27-MUN-NFO",
+    "game": "MUN–NFO",
+    "fecha": "2026-12-27",
+    "hora": "11:30",
+    "estado": "pendiente",
+    "real": null
+   }
+  ],
+  "todas": {
+   "n": 1,
+   "cuota": 1.16,
+   "p": 0.836,
+   "ev": -0.03,
+   "estado": "pendiente",
+   "cuota_final": 1.16,
+   "u": null
+  }
  }
 }
