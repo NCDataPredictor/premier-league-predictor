@@ -106,8 +106,9 @@
     "game": "MUN–NFO",
     "fecha": "2026-12-27",
     "hora": "11:30",
-    "estado": "pendiente",
-    "real": null
+    "estado": "ganado",
+    "real": 4,
+    "u": 0.16
    }
   ],
   "todas": {
@@ -115,9 +116,9 @@
    "cuota": 1.16,
    "p": 0.836,
    "ev": -0.03,
-   "estado": "pendiente",
+   "estado": "ganada",
    "cuota_final": 1.16,
-   "u": null
+   "u": 0.16
   }
  }
 }
