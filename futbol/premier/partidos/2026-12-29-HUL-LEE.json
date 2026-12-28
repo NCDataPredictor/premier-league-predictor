@@ -37,8 +37,8 @@
     "jugador": "HUL-709148",
     "nombre": "Lewie Coyle",
     "motivo": "lesion",
-    "regreso": "Concussion - Expected back 29 Dec",
-    "p_juega": 0.0
+    "regreso": "Concussion - 25% chance of playing",
+    "p_juega": 0.25
    },
    {
     "jugador": "HUL-933635",

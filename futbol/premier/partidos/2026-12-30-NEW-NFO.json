@@ -50,6 +50,13 @@
   ],
   "NFO": [
    {
+    "jugador": "NFO-859282",
+    "nombre": "Daniel Muñoz",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "NFO-1391209",
     "nombre": "Jair Cunha",
     "motivo": "lesion",
@@ -64,18 +71,18 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "NFO-827315",
-    "nombre": "Nicolás Domínguez",
-    "motivo": "lesion",
-    "regreso": "Muscular injury - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "NFO-169719",
     "nombre": "Chris Wood",
     "motivo": "lesion",
     "regreso": "Hamstring injury - Expected back 5 Jan",
     "p_juega": 0.0
+   },
+   {
+    "jugador": "NFO-620027",
+    "nombre": "Xaver Schlager",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 75% chance of playing",
+    "p_juega": 0.75
    }
   ]
  },
