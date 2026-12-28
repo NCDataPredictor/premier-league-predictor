@@ -50,6 +50,13 @@
   ],
   "NFO": [
    {
+    "jugador": "NFO-1391209",
+    "nombre": "Jair Cunha",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "NFO-1622290",
     "nombre": "Nicolò Savona",
     "motivo": "lesion",

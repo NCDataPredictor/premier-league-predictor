@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-28T01:09Z",
+ "actualizado": "2026-12-28T11:33Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -2371,10 +2371,10 @@
     0.143
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-28T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-28T01:06Z",
+   "cuotas_capturadas": "2026-12-28T11:30Z",
    "alineacion": {
     "HUL": "prevista (últimos 10)",
     "LEE": "prevista (últimos 10)"
@@ -2410,10 +2410,10 @@
     0.115
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-28T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-28T01:06Z",
+   "cuotas_capturadas": "2026-12-28T11:30Z",
    "alineacion": {
     "TOT": "prevista (últimos 10)",
     "BHA": "prevista (últimos 10)"
@@ -2449,10 +2449,10 @@
     0.112
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-28T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-28T01:06Z",
+   "cuotas_capturadas": "2026-12-28T11:30Z",
    "alineacion": {
     "EVE": "prevista (últimos 10)",
     "MCI": "prevista (últimos 10)"
@@ -2488,10 +2488,10 @@
     0.116
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-28T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-28T01:06Z",
+   "cuotas_capturadas": "2026-12-28T11:30Z",
    "alineacion": {
     "COV": "prevista (últimos 10)",
     "BRE": "prevista (últimos 10)"
@@ -2526,11 +2526,11 @@
     "1-1",
     0.115
    ],
-   "n_picks": 0,
-   "picks_desde": "2026-12-28T11:00Z",
+   "n_picks": 1,
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-28T01:06Z",
+   "cuotas_capturadas": "2026-12-28T11:30Z",
    "alineacion": {
     "CRY": "prevista (últimos 10)",
     "BOU": "prevista (últimos 10)"
@@ -2566,10 +2566,10 @@
     0.126
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-28T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-28T01:06Z",
+   "cuotas_capturadas": "2026-12-28T11:30Z",
    "alineacion": {
     "FUL": "prevista (últimos 10)",
     "ARS": "prevista (últimos 10)"
@@ -2605,10 +2605,10 @@
     0.141
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-28T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-28T01:06Z",
+   "cuotas_capturadas": "2026-12-28T11:30Z",
    "alineacion": {
     "MUN": "prevista (últimos 10)",
     "SUN": "prevista (últimos 10)"
@@ -2630,31 +2630,31 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.415,
-    0.294,
-    0.291
+    0.411,
+    0.291,
+    0.298
    ],
    "goles": 2.79,
    "over25": 0.523,
-   "ambos": 0.599,
-   "corners": 7.73,
-   "amarillas": 4.85,
+   "ambos": 0.598,
+   "corners": 7.74,
+   "amarillas": 4.87,
    "marcador": [
     "1-1",
     0.135
    ],
-   "n_picks": 0,
-   "picks_desde": "2026-12-28T11:00Z",
+   "n_picks": 2,
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-28T01:06Z",
+   "cuotas_capturadas": "2026-12-28T11:30Z",
    "alineacion": {
     "NEW": "prevista (últimos 10)",
     "NFO": "prevista (últimos 10)"
    },
    "bajas": {
     "NEW": 2,
-    "NFO": 2
+    "NFO": 3
    }
   },
   {
@@ -2683,10 +2683,10 @@
     0.128
    ],
    "n_picks": 0,
-   "picks_desde": "2026-12-28T11:00Z",
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-28T01:06Z",
+   "cuotas_capturadas": "2026-12-28T11:30Z",
    "alineacion": {
     "AVL": "prevista (últimos 10)",
     "LIV": "prevista (últimos 10)"
@@ -2721,11 +2721,11 @@
     "1-2",
     0.111
    ],
-   "n_picks": 0,
-   "picks_desde": "2026-12-28T11:00Z",
+   "n_picks": 1,
+   "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-28T01:06Z",
+   "cuotas_capturadas": "2026-12-28T11:30Z",
    "alineacion": {
     "IPS": "prevista (últimos 10)",
     "CHE": "prevista (últimos 10)"
@@ -2874,6 +2874,195 @@
    ],
    "armado": "2026-12-27T13:18Z",
    "congelado": true
+  },
+  "2026-12-29": {
+   "estilo": "proyeccion",
+   "n": 0,
+   "cuota": 1,
+   "p": 1,
+   "ev": 0,
+   "patas": [],
+   "resto": [
+    {
+     "tipo": "equipo",
+     "jugador": "EVE",
+     "equipo": "EVE",
+     "stat": "corners",
+     "linea": 2.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "over",
+     "cuota": 1.27,
+     "p_modelo": 0.894,
+     "p": 0.776,
+     "ev": -0.014,
+     "media": 5.81,
+     "prom": 5.15,
+     "margen": 1.17,
+     "id": "2026-12-29-EVE-MCI",
+     "game": "EVE–MCI",
+     "fecha": "2026-12-29",
+     "hora": "15:15"
+    }
+   ],
+   "todas": {
+    "n": 1,
+    "cuota": 1.27,
+    "p": 0.776,
+    "ev": -0.014
+   },
+   "saltados": [
+    {
+     "id": "2026-12-29-HUL-LEE",
+     "game": "HUL–LEE",
+     "por": "margen"
+    },
+    {
+     "id": "2026-12-29-TOT-BHA",
+     "game": "TOT–BHA",
+     "por": "margen"
+    }
+   ],
+   "armado": "2026-12-28T11:33Z"
+  },
+  "2026-12-30": {
+   "estilo": "proyeccion",
+   "n": 5,
+   "cuota": 2.68,
+   "p": 0.33599,
+   "ev": -0.101,
+   "patas": [
+    {
+     "tipo": "equipo",
+     "jugador": "partido",
+     "equipo": "partido",
+     "stat": "tarjetas",
+     "linea": 5.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.23,
+     "p_modelo": 0.882,
+     "p": 0.799,
+     "ev": -0.017,
+     "media": 3.27,
+     "prom": 3.05,
+     "margen": 1.23,
+     "id": "2026-12-30-COV-BRE",
+     "game": "COV–BRE",
+     "fecha": "2026-12-30",
+     "hora": "14:30"
+    },
+    {
+     "tipo": "equipo",
+     "jugador": "BRE",
+     "equipo": "BRE",
+     "stat": "corners",
+     "linea": 7.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.22,
+     "p_modelo": 0.914,
+     "p": 0.8,
+     "ev": -0.024,
+     "media": 4.18,
+     "prom": 5.0,
+     "margen": 1.12,
+     "id": "2026-12-30-COV-BRE",
+     "game": "COV–BRE",
+     "fecha": "2026-12-30",
+     "hora": "14:30"
+    },
+    {
+     "tipo": "equipo",
+     "jugador": "BOU",
+     "equipo": "BOU",
+     "stat": "corners",
+     "linea": 3.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "over",
+     "cuota": 1.27,
+     "p_modelo": 0.901,
+     "p": 0.777,
+     "ev": -0.013,
+     "media": 7.58,
+     "prom": 7.5,
+     "margen": 1.46,
+     "id": "2026-12-30-CRY-BOU",
+     "game": "CRY–BOU",
+     "fecha": "2026-12-30",
+     "hora": "14:30"
+    },
+    {
+     "tipo": "equipo",
+     "jugador": "NEW",
+     "equipo": "NEW",
+     "stat": "corners",
+     "linea": 8.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.18,
+     "p_modelo": 0.9,
+     "p": 0.826,
+     "ev": -0.025,
+     "media": 5.07,
+     "prom": 5.15,
+     "margen": 1.48,
+     "id": "2026-12-30-NEW-NFO",
+     "game": "NEW–NFO",
+     "fecha": "2026-12-30",
+     "hora": "14:30"
+    },
+    {
+     "tipo": "equipo",
+     "jugador": "AVL",
+     "equipo": "AVL",
+     "stat": "corners",
+     "linea": 7.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.19,
+     "p_modelo": 0.924,
+     "p": 0.819,
+     "ev": -0.025,
+     "media": 4.06,
+     "prom": 4.85,
+     "margen": 1.2,
+     "id": "2026-12-30-AVL-LIV",
+     "game": "AVL–LIV",
+     "fecha": "2026-12-30",
+     "hora": "15:15"
+    }
+   ],
+   "resto": [],
+   "todas": {
+    "n": 5,
+    "cuota": 2.68,
+    "p": 0.33599,
+    "ev": -0.101
+   },
+   "saltados": [
+    {
+     "id": "2026-12-30-FUL-ARS",
+     "game": "FUL–ARS",
+     "por": "margen"
+    },
+    {
+     "id": "2026-12-30-MUN-SUN",
+     "game": "MUN–SUN",
+     "por": "margen"
+    },
+    {
+     "id": "2026-12-30-IPS-CHE",
+     "game": "IPS–CHE",
+     "por": "margen"
+    }
+   ],
+   "armado": "2026-12-28T11:33Z"
   }
  }
 }
