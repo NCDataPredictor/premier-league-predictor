@@ -120,5 +120,76 @@
    "cuota_final": 1.16,
    "u": 0.16
   }
+ },
+ "2026-12-29": {
+  "cuota": 1.61,
+  "p": 0.60217,
+  "ev": -0.029,
+  "n": 2,
+  "armado": "2026-12-29T19:06Z",
+  "fecha": "2026-12-29",
+  "patas": [
+   {
+    "tipo": "equipo",
+    "jugador": "EVE",
+    "equipo": "EVE",
+    "stat": "corners",
+    "linea": 2.5,
+    "casa": "Kambi (Unibet)",
+    "suplente_oro": false,
+    "lado": "over",
+    "cuota": 1.27,
+    "p_modelo": 0.894,
+    "p": 0.778,
+    "ev": -0.012,
+    "media": 5.81,
+    "prom": 5.15,
+    "margen": 1.17,
+    "id": "2026-12-29-EVE-MCI",
+    "game": "EVE–MCI",
+    "fecha": "2026-12-29",
+    "hora": "15:15",
+    "estado": "pendiente",
+    "real": null
+   },
+   {
+    "tipo": "equipo",
+    "jugador": "MCI",
+    "equipo": "MCI",
+    "stat": "remates_puerta",
+    "linea": 7.5,
+    "casa": "Kambi (Unibet)",
+    "suplente_oro": false,
+    "lado": "under",
+    "cuota": 1.27,
+    "p_modelo": 0.85,
+    "p": 0.774,
+    "ev": -0.017,
+    "media": 5.1,
+    "prom": 4.9,
+    "margen": 1.06,
+    "id": "2026-12-29-EVE-MCI",
+    "game": "EVE–MCI",
+    "fecha": "2026-12-29",
+    "hora": "15:15",
+    "estado": "pendiente",
+    "real": null
+   }
+  ],
+  "estado": "pendiente",
+  "cuota_final": 1.61,
+  "ganadas": 0,
+  "u": null,
+  "estilo": "proyeccion",
+  "resto": [],
+  "todas": {
+   "n": 2,
+   "cuota": 1.61,
+   "p": 0.60217,
+   "ev": -0.029,
+   "estado": "pendiente",
+   "cuota_final": 1.61,
+   "u": null
+  }
  }
 }
