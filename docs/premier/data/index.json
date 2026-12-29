@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-29T19:06Z",
+ "actualizado": "2026-12-29T21:08Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -2491,7 +2491,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T19:03Z",
+   "cuotas_capturadas": "2026-12-29T21:06Z",
    "alineacion": {
     "COV": "prevista (últimos 10)",
     "BRE": "prevista (últimos 10)"
@@ -2530,7 +2530,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T19:03Z",
+   "cuotas_capturadas": "2026-12-29T21:06Z",
    "alineacion": {
     "CRY": "prevista (últimos 10)",
     "BOU": "prevista (últimos 10)"
@@ -2569,7 +2569,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T19:04Z",
+   "cuotas_capturadas": "2026-12-29T21:06Z",
    "alineacion": {
     "FUL": "prevista (últimos 10)",
     "ARS": "prevista (últimos 10)"
@@ -2608,7 +2608,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T19:04Z",
+   "cuotas_capturadas": "2026-12-29T21:06Z",
    "alineacion": {
     "MUN": "prevista (últimos 10)",
     "SUN": "prevista (últimos 10)"
@@ -2647,7 +2647,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T19:04Z",
+   "cuotas_capturadas": "2026-12-29T21:06Z",
    "alineacion": {
     "NEW": "prevista (últimos 10)",
     "NFO": "prevista (últimos 10)"
@@ -2686,7 +2686,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T19:03Z",
+   "cuotas_capturadas": "2026-12-29T21:06Z",
    "alineacion": {
     "AVL": "prevista (últimos 10)",
     "LIV": "prevista (últimos 10)"
@@ -2725,7 +2725,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T19:04Z",
+   "cuotas_capturadas": "2026-12-29T21:06Z",
    "alineacion": {
     "IPS": "prevista (últimos 10)",
     "CHE": "prevista (últimos 10)"
@@ -2944,7 +2944,8 @@
      "por": "margen"
     }
    ],
-   "armado": "2026-12-29T19:06Z"
+   "armado": "2026-12-29T19:06Z",
+   "congelado": true
   },
   "2026-12-30": {
    "estilo": "proyeccion",
@@ -3083,7 +3084,7 @@
      "por": "margen"
     }
    ],
-   "armado": "2026-12-29T19:06Z"
+   "armado": "2026-12-29T21:08Z"
   }
  }
 }
