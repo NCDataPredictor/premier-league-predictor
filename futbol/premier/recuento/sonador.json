@@ -149,8 +149,9 @@
     "game": "EVE–MCI",
     "fecha": "2026-12-29",
     "hora": "15:15",
-    "estado": "pendiente",
-    "real": null
+    "estado": "ganado",
+    "real": 4,
+    "u": 0.27
    },
    {
     "tipo": "equipo",
@@ -172,14 +173,15 @@
     "game": "EVE–MCI",
     "fecha": "2026-12-29",
     "hora": "15:15",
-    "estado": "pendiente",
-    "real": null
+    "estado": "ganado",
+    "real": 1,
+    "u": 0.27
    }
   ],
-  "estado": "pendiente",
+  "estado": "ganada",
   "cuota_final": 1.61,
-  "ganadas": 0,
-  "u": null,
+  "ganadas": 2,
+  "u": 0.61,
   "estilo": "proyeccion",
   "resto": [],
   "todas": {
@@ -187,9 +189,9 @@
    "cuota": 1.61,
    "p": 0.60217,
    "ev": -0.029,
-   "estado": "pendiente",
+   "estado": "ganada",
    "cuota_final": 1.61,
-   "u": null
+   "u": 0.61
   }
  }
 }
