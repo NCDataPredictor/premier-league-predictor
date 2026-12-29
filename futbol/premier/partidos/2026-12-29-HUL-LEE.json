@@ -22,7 +22,179 @@
   "clima": null
  },
  "alineaciones": {
-  "estado": null
+  "estado": "oficial",
+  "HUL": {
+   "titulares": [
+    "HUL-1072068",
+    "HUL-575780",
+    "HUL-410836",
+    "HUL-933635",
+    "HUL-295062",
+    "HUL-956161",
+    "HUL-807930",
+    "HUL-280507",
+    "HUL-1515977",
+    "HUL-812982",
+    "HUL-1231090"
+   ],
+   "banco": [
+    "HUL-518500",
+    "HUL-e5339539",
+    "HUL-1574198",
+    "HUL-e326187",
+    "HUL-1180718",
+    "HUL-1377949",
+    "HUL-288880",
+    "HUL-e239750",
+    "HUL-1686118"
+   ],
+   "formacion": "4-2-3-1",
+   "xy": {
+    "HUL-1072068": [
+     0.1,
+     0.5
+    ],
+    "HUL-575780": [
+     0.3,
+     0.35
+    ],
+    "HUL-410836": [
+     0.3,
+     0.65
+    ],
+    "HUL-933635": [
+     0.3,
+     0.12
+    ],
+    "HUL-295062": [
+     0.3,
+     0.88
+    ],
+    "HUL-956161": [
+     0.68,
+     0.5
+    ],
+    "HUL-807930": [
+     0.52,
+     0.12
+    ],
+    "HUL-280507": [
+     0.52,
+     0.88
+    ],
+    "HUL-1515977": [
+     0.87,
+     0.5
+    ],
+    "HUL-812982": [
+     0.68,
+     0.12
+    ],
+    "HUL-1231090": [
+     0.68,
+     0.88
+    ]
+   },
+   "pos": {
+    "HUL-1072068": "POR",
+    "HUL-933635": "LI",
+    "HUL-575780": "DFC",
+    "HUL-410836": "DFC",
+    "HUL-295062": "LD",
+    "HUL-807930": "MCD",
+    "HUL-280507": "MCD",
+    "HUL-812982": "EI",
+    "HUL-956161": "MCO",
+    "HUL-1231090": "ED",
+    "HUL-1515977": "DC"
+   }
+  },
+  "LEE": {
+   "titulares": [
+    "LEE-1187213",
+    "LEE-517346",
+    "LEE-1250485",
+    "LEE-717174",
+    "LEE-935728",
+    "LEE-780432",
+    "LEE-710158",
+    "LEE-789646",
+    "LEE-612150",
+    "LEE-915797",
+    "LEE-820024"
+   ],
+   "banco": [
+    "LEE-494417",
+    "LEE-861197",
+    "LEE-744494",
+    "LEE-717176",
+    "LEE-1080983",
+    "LEE-1092403",
+    "LEE-861805",
+    "LEE-432435",
+    "LEE-881735"
+   ],
+   "formacion": "3-4-2-1",
+   "xy": {
+    "LEE-1187213": [
+     0.1,
+     0.5
+    ],
+    "LEE-517346": [
+     0.3,
+     0.5
+    ],
+    "LEE-1250485": [
+     0.3,
+     0.35
+    ],
+    "LEE-717174": [
+     0.3,
+     0.65
+    ],
+    "LEE-935728": [
+     0.52,
+     0.35
+    ],
+    "LEE-780432": [
+     0.52,
+     0.65
+    ],
+    "LEE-710158": [
+     0.52,
+     0.12
+    ],
+    "LEE-789646": [
+     0.52,
+     0.88
+    ],
+    "LEE-612150": [
+     0.87,
+     0.5
+    ],
+    "LEE-915797": [
+     0.87,
+     0.35
+    ],
+    "LEE-820024": [
+     0.87,
+     0.65
+    ]
+   },
+   "pos": {
+    "LEE-1187213": "POR",
+    "LEE-1250485": "DFC",
+    "LEE-517346": "DFC",
+    "LEE-717174": "DFC",
+    "LEE-710158": "CAR",
+    "LEE-935728": "MC",
+    "LEE-780432": "MC",
+    "LEE-789646": "CAR",
+    "LEE-915797": "MCO",
+    "LEE-612150": "MCO",
+    "LEE-820024": "DC"
+   }
+  }
  },
  "bajas": {
   "HUL": [
@@ -39,13 +211,6 @@
     "motivo": "lesion",
     "regreso": "Concussion - Expected back 2 Jan",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "HUL-933635",
-    "nombre": "Ryan Giles",
-    "motivo": "lesion",
-    "regreso": "Calf injury - 50% chance of playing",
-    "p_juega": 0.5
    },
    {
     "jugador": "HUL-fpl291",
@@ -112,20 +277,6 @@
    }
   ],
   "LEE": [
-   {
-    "jugador": "LEE-744494",
-    "nombre": "Gabriel Gudmundsson",
-    "motivo": "lesion",
-    "regreso": "Groin injury - 50% chance of playing",
-    "p_juega": 0.5
-   },
-   {
-    "jugador": "LEE-881735",
-    "nombre": "Anton Stach",
-    "motivo": "lesion",
-    "regreso": "Knock - 50% chance of playing",
-    "p_juega": 0.5
-   },
    {
     "jugador": "LEE-952322",
     "nombre": "Brenden Aaronson",
