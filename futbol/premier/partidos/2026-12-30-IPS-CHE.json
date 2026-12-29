@@ -34,13 +34,6 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "IPS-1320949",
-    "nombre": "Emersonn",
-    "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "IPS-693599",
     "nombre": "Exequiel Palacios",
     "motivo": "lesion",
@@ -61,6 +54,13 @@
     "nombre": "Jorrel Hato",
     "motivo": "lesion",
     "regreso": "Back injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CHE-1473806",
+    "nombre": "Marco Palestra",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
     "p_juega": 0.0
    },
    {

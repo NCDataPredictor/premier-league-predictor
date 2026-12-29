@@ -41,10 +41,17 @@
     "p_juega": 0.0
    },
    {
+    "jugador": "TOT-862993",
+    "nombre": "Brandon Austin",
+    "motivo": "lesion",
+    "regreso": "Calf injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
     "jugador": "TOT-72241",
     "nombre": "Martin Dúbravka",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - Expected back 3 Jan",
+    "regreso": "Knee injury - Expected back 3 Jan",
     "p_juega": 0.0
    },
    {

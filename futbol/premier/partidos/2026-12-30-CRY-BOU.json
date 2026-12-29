@@ -65,8 +65,8 @@
     "jugador": "CRY-672469",
     "nombre": "Ben Chilwell",
     "motivo": "lesion",
-    "regreso": "Calf injury - Unknown return date",
-    "p_juega": 0.0
+    "regreso": "Calf injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "CRY-970563",

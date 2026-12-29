@@ -51,8 +51,8 @@
     "jugador": "MUN-847983",
     "nombre": "Lisandro Martínez",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "MUN-1358581",
@@ -64,6 +64,13 @@
    {
     "jugador": "MUN-863098",
     "nombre": "Matheus Cunha",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "MUN-750032",
+    "nombre": "Mason Mount",
     "motivo": "lesion",
     "regreso": "Unspecified injury - 75% chance of playing",
     "p_juega": 0.75
@@ -81,6 +88,13 @@
     "motivo": "lesion",
     "regreso": "Shin injury - Unknown return date",
     "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-950830",
+    "nombre": "Joshua Zirkzee",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
    }
   ],
   "SUN": [
@@ -123,8 +137,8 @@
     "jugador": "SUN-1327319",
     "nombre": "Chris Rigg",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Unspecified injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "SUN-1368654",

@@ -30,8 +30,8 @@
     "jugador": "AVL-258269",
     "nombre": "Victor Nilsson Lindelöf",
     "motivo": "lesion",
-    "regreso": "Hamstring injury - Expected back 2 Jan",
-    "p_juega": 0.0
+    "regreso": "Hamstring injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "AVL-1185748",
@@ -74,8 +74,8 @@
     "jugador": "LIV-209405",
     "nombre": "Virgil van Dijk",
     "motivo": "lesion",
-    "regreso": "Knee injury - 25% chance of playing",
-    "p_juega": 0.25
+    "regreso": "Knee injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "LIV-1195281",
