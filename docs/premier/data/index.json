@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2026-12-29T23:40Z",
+ "actualizado": "2026-12-30T06:28Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -2491,7 +2491,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T23:38Z",
+   "cuotas_capturadas": "2026-12-30T06:26Z",
    "alineacion": {
     "COV": "prevista (últimos 10)",
     "BRE": "prevista (últimos 10)"
@@ -2530,7 +2530,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T23:38Z",
+   "cuotas_capturadas": "2026-12-30T06:26Z",
    "alineacion": {
     "CRY": "prevista (últimos 10)",
     "BOU": "prevista (últimos 10)"
@@ -2569,7 +2569,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T23:38Z",
+   "cuotas_capturadas": "2026-12-30T06:26Z",
    "alineacion": {
     "FUL": "prevista (últimos 10)",
     "ARS": "prevista (últimos 10)"
@@ -2608,7 +2608,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T23:38Z",
+   "cuotas_capturadas": "2026-12-30T06:26Z",
    "alineacion": {
     "MUN": "prevista (últimos 10)",
     "SUN": "prevista (últimos 10)"
@@ -2647,7 +2647,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T23:38Z",
+   "cuotas_capturadas": "2026-12-30T06:26Z",
    "alineacion": {
     "NEW": "prevista (últimos 10)",
     "NFO": "prevista (últimos 10)"
@@ -2686,7 +2686,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T23:38Z",
+   "cuotas_capturadas": "2026-12-30T06:26Z",
    "alineacion": {
     "AVL": "prevista (últimos 10)",
     "LIV": "prevista (últimos 10)"
@@ -2725,7 +2725,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-29T23:38Z",
+   "cuotas_capturadas": "2026-12-30T06:26Z",
    "alineacion": {
     "IPS": "prevista (últimos 10)",
     "CHE": "prevista (últimos 10)"
@@ -2950,9 +2950,9 @@
   "2026-12-30": {
    "estilo": "proyeccion",
    "n": 5,
-   "cuota": 2.7,
-   "p": 0.33446,
-   "ev": -0.097,
+   "cuota": 2.68,
+   "p": 0.33487,
+   "ev": -0.104,
    "patas": [
     {
      "tipo": "equipo",
@@ -3026,10 +3026,10 @@
      "casa": "Kambi (Unibet)",
      "suplente_oro": false,
      "lado": "under",
-     "cuota": 1.19,
+     "cuota": 1.18,
      "p_modelo": 0.898,
-     "p": 0.822,
-     "ev": -0.022,
+     "p": 0.823,
+     "ev": -0.029,
      "media": 5.07,
      "prom": 5.15,
      "margen": 1.48,
@@ -3063,9 +3063,9 @@
    "resto": [],
    "todas": {
     "n": 5,
-    "cuota": 2.7,
-    "p": 0.33446,
-    "ev": -0.097
+    "cuota": 2.68,
+    "p": 0.33487,
+    "ev": -0.104
    },
    "saltados": [
     {
@@ -3084,7 +3084,7 @@
      "por": "margen"
     }
    ],
-   "armado": "2026-12-29T23:40Z"
+   "armado": "2026-12-30T06:28Z"
   }
  }
 }
