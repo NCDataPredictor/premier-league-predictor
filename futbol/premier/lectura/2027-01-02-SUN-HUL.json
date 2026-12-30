@@ -1,0 +1,76 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Dos equipos golpeados por las bajas: partido de detalles.",
+ "como_juegan": {
+  "SUN": "Le Bris vive de la intensidad y el balón parado (36% de sus remates). Siguen fuera Xhaka y Brobbey, y Talbi es duda; Angulo vuelve de sanción.",
+  "HUL": "Jakirović cede la pelota como nadie (31%), se cierra y sale a la contra con Belloumi. Viene de un 0-5 contra Leeds y pierde a Gourna-Douath, sancionado, y a McBurnie."
+ },
+ "desarrollo": "Sunderland tendrá una pelota que no le gusta tener y Hull esperará su contra. Pocas ocasiones y un gol puede decidir.",
+ "lineas": [
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 2.5,
+   "por": "ninguno arriesga"
+  },
+  {
+   "tipo": "resultado",
+   "stat": "doble",
+   "lado": "1X",
+   "por": "Hull llega golpeado y con bajas"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "HUL",
+   "equipo": "HUL",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "ataca con muy poca gente"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "HUL",
+   "equipo": "HUL",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "equipo duro que defiende mucho"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Mohamed Belloumi",
+   "equipo": "HUL",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "lidera las contras"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Mohamed Belloumi",
+  "equipo": "HUL",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "cuatro goles, el más peligroso de Hull"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Gambler (bajas)",
+   "u": "https://www.sportsgambler.com/injuries/football/england-premier-league/"
+  },
+  {
+   "t": "Fantasy Football Pundit (onces)",
+   "u": "https://www.fantasyfootballpundit.com/fantasy-premier-league-team-news/"
+  },
+  {
+   "t": "Entrenadores de la Premier",
+   "u": "https://sport-news.co.uk/premier-league/managers/"
+  }
+ ]
+}

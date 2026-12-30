@@ -1,0 +1,76 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Dos equipos que quieren la pelota; solo uno tiene a Haaland.",
+ "como_juegan": {
+  "MCI": "Maresca domina con posesión (62%) y extremos que encaran, y Haaland lleva 16 goles en 18 partidos. Ganó 10 de 18. Falta Kovačić.",
+  "TOT": "De Zerbi sale jugando y tiene tanta pelota como City (61%), pero marca poco: sus partidos promedian 2,1 goles. Kudus y Tonali, en duda; Savio y Simons, fuera."
+ },
+ "desarrollo": "Lucha por la pelota: si City roba arriba, tendrá ocasiones claras. Spurs llegará a zonas buenas, pero le cuesta convertir.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "1",
+   "por": "más pegada y en casa"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "MCI",
+   "equipo": "MCI",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "presiona alto a un rival que sale jugando"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "TOT",
+   "equipo": "TOT",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "hace muchas faltas para cortar"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Erling Haaland",
+   "equipo": "MCI",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "recibe todo"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "TOT",
+   "equipo": "TOT",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "mucha pelota y poco gol"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Erling Haaland",
+  "equipo": "MCI",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "5 goles en sus últimos 5"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Gambler (bajas)",
+   "u": "https://www.sportsgambler.com/injuries/football/england-premier-league/"
+  },
+  {
+   "t": "Fantasy Football Pundit (onces)",
+   "u": "https://www.fantasyfootballpundit.com/fantasy-premier-league-team-news/"
+  },
+  {
+   "t": "Entrenadores de la Premier",
+   "u": "https://sport-news.co.uk/premier-league/managers/"
+  }
+ ]
+}

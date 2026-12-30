@@ -1,0 +1,72 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Leeds, invicto en casa, contra un Everton que no gana desde noviembre.",
+ "como_juegan": {
+  "LEE": "Farke usa tres centrales y mucho centro y balón parado para Calvert-Lewin, que lleva 11 goles. Es cuarto y viene de golear 5-0 a Hull. Sin Aaronson.",
+  "EVE": "Moyes ordena un bloque que concede poco pero marca menos: ganó solo uno de nueve partidos fuera. Vuelve Grealish y se espera a Barry de 9."
+ },
+ "desarrollo": "Leeds empujará con centros y segundas jugadas; Everton buscará un partido corto. Favorece al local en un marcador bajo.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "doble",
+   "lado": "1X",
+   "por": "Leeds no perdió en casa"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 2.5,
+   "por": "Everton hace partidos cerrados"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "EVE",
+   "equipo": "EVE",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "un gol en sus últimos tres partidos"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Dominic Calvert-Lewin",
+   "equipo": "LEE",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "todos los centros van a él"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "EVE",
+   "equipo": "EVE",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "le tocará defender mucho"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Dominic Calvert-Lewin",
+  "equipo": "LEE",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "5 goles en sus últimos 5 y contra su ex equipo"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Mole (Leeds–Everton)",
+   "u": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html"
+  },
+  {
+   "t": "Sports Gambler (bajas)",
+   "u": "https://www.sportsgambler.com/injuries/football/england-premier-league/"
+  }
+ ]
+}

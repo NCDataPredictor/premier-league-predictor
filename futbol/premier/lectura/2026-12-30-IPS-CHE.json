@@ -1,0 +1,76 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "El colista, con técnico interino, contra el ataque de Palmer y Rogers.",
+ "como_juegan": {
+  "IPS": "Aluko dirige de forma interina tras la salida de O'Neil. Ipswich se repliega, cede la pelota (45%) y solo ganó 3 de 17. Akpom es la referencia; falta Palacios.",
+  "CHE": "Xabi Alonso quiere la pelota y junta a Palmer, Rogers y Neto cerca del área. Es irregular (7 derrotas) y sus partidos promedian 3,7 goles. Faltan James, Hato y Palestra."
+ },
+ "desarrollo": "Chelsea vivirá en campo contrario; Ipswich buscará una contra o una pelota quieta. El modelo ve claro al visitante, aunque Chelsea suele dejar espacios. (Escrita con el partido ya empezado, solo con las alineaciones y los datos de antes del inicio.)",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "2",
+   "por": "mucha diferencia de calidad"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "CHE",
+   "equipo": "CHE",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "Ipswich recibió 7 en sus dos últimas derrotas"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "CHE",
+   "equipo": "CHE",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 5.5,
+   "por": "ataque continuo ante un bloque bajo"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Cole Palmer",
+   "equipo": "CHE",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "todo pasa por él"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Morgan Rogers",
+   "equipo": "CHE",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "el que más pisa el área"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Morgan Rogers",
+  "equipo": "CHE",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "el goleador más probable del partido"
+ },
+ "fuentes": [
+  {
+   "t": "Last Word on Sports (previa J18)",
+   "u": "https://lastwordonsports.com/football/2026/12/30/premier-league-predictions-arsenal-man-utd-liverpool/"
+  },
+  {
+   "t": "Sports Gambler (bajas)",
+   "u": "https://www.sportsgambler.com/injuries/football/england-premier-league/"
+  },
+  {
+   "t": "Entrenadores de la Premier",
+   "u": "https://sport-news.co.uk/premier-league/managers/"
+  }
+ ]
+}

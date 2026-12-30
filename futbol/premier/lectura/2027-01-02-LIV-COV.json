@@ -1,0 +1,76 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Anfield, un rival que encaja mucho y Liverpool con ganas de goleada.",
+ "como_juegan": {
+  "LIV": "Iraola tiene uno de los ataques que más remata, con Isak, Wirtz y Szoboszlai. Kerkez vuelve de sanción; Van Dijk y Gakpo siguen en duda.",
+  "COV": "Lampard cede la pelota (40%) y defiende bajo. Encajó 6 de Villa y 3 de Chelsea en diciembre. Wright y Awoniyi están lesionados; Yirenkyi vuelve de sanción."
+ },
+ "desarrollo": "Liverpool vivirá en el área rival, con muchos córners y remates. Coventry puede encontrar alguna contra, porque la defensa local concede.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "1",
+   "por": "mucha diferencia"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "LIV",
+   "equipo": "LIV",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "Coventry encaja mucho"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "los de Coventry promedian 3,2 goles"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "LIV",
+   "equipo": "LIV",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 6.5,
+   "por": "asedio en casa"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Alexander Isak",
+   "equipo": "LIV",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "tendrá muchas"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Alexander Isak",
+  "equipo": "LIV",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "siete goles y el rival ideal para volver a marcar"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Gambler (bajas)",
+   "u": "https://www.sportsgambler.com/injuries/football/england-premier-league/"
+  },
+  {
+   "t": "Fantasy Football Pundit (onces)",
+   "u": "https://www.fantasyfootballpundit.com/fantasy-premier-league-team-news/"
+  },
+  {
+   "t": "Entrenadores de la Premier",
+   "u": "https://sport-news.co.uk/premier-league/managers/"
+  }
+ ]
+}
