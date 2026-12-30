@@ -1,0 +1,170 @@
+{
+ "id": "2027-01-02-SUN-HUL",
+ "fuente": "espn",
+ "fuente_id": "401879178",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 19,
+  "fecha": "2027-01-02",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2027-01-02T15:00:00Z",
+  "local": "SUN",
+  "visitante": "HUL",
+  "estadio": "Stadium of Light",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "SUN": [
+   {
+    "jugador": "SUN-751998",
+    "nombre": "Omar Alderete",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "SUN-277771",
+    "nombre": "Thomas Meunier",
+    "motivo": "lesion",
+    "regreso": "Muscular injury - 25% chance of playing",
+    "p_juega": 0.25
+   },
+   {
+    "jugador": "SUN-1285866",
+    "nombre": "Habib Diarra",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "SUN-207236",
+    "nombre": "Granit Xhaka",
+    "motivo": "lesion",
+    "regreso": "Calf injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-1123947",
+    "nombre": "Romaine Mundle",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Expected back 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-1327319",
+    "nombre": "Chris Rigg",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "SUN-1368654",
+    "nombre": "Chemsdine Talbi",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 16 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-1287010",
+    "nombre": "Nilson Angulo",
+    "motivo": "sancion",
+    "regreso": "Suspended until 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-940446",
+    "nombre": "Brian Brobbey",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-434498",
+    "nombre": "Alan Browne",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "HUL": [
+   {
+    "jugador": "HUL-1203512",
+    "nombre": "Tim Iroegbunam",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-709148",
+    "nombre": "Lewie Coyle",
+    "motivo": "lesion",
+    "regreso": "Concussion - Expected back 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-fpl291",
+    "nombre": "Eliot Matazo",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-509151",
+    "nombre": "Oli McBurnie",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-fpl297",
+    "nombre": "Darko Gyabi",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "HUL-538112",
+    "nombre": "Matt Targett",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-915102",
+    "nombre": "Hidemasa Morita",
+    "motivo": "lesion",
+    "regreso": "Groin injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-1272349",
+    "nombre": "Elliot Stroud",
+    "motivo": "lesion",
+    "regreso": "Calf injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "HUL-1428427",
+    "nombre": "Nobel Mendy",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - 75% chance of playing",
+    "p_juega": 0.75
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

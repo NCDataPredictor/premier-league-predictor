@@ -1,0 +1,100 @@
+{
+ "id": "2027-01-02-BOU-AVL",
+ "fuente": "espn",
+ "fuente_id": "401878729",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 19,
+  "fecha": "2027-01-02",
+  "hora_local": "17:30",
+  "hora_bogota": "12:30",
+  "utc": "2027-01-02T17:30:00Z",
+  "local": "BOU",
+  "visitante": "AVL",
+  "estadio": "Vitality Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "BOU": [
+   {
+    "jugador": "BOU-959407",
+    "nombre": "James Hill",
+    "motivo": "lesion",
+    "regreso": "Head injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "BOU-1177358",
+    "nombre": "Adrien Truffert",
+    "motivo": "sancion",
+    "regreso": "Suspended until 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOU-439369",
+    "nombre": "Ryan Christie",
+    "motivo": "sancion",
+    "regreso": "Suspended until 5 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOU-1449690",
+    "nombre": "Alex Tóth",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOU-1158512",
+    "nombre": "Juanlu Sánchez",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "AVL": [
+   {
+    "jugador": "AVL-258269",
+    "nombre": "Victor Nilsson Lindelöf",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "AVL-1185748",
+    "nombre": "Amadou Onana",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "AVL-1174672",
+    "nombre": "João Gomes",
+    "motivo": "sancion",
+    "regreso": "Suspended until 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "AVL-343748",
+    "nombre": "Leon Goretzka",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Expected back 16 Jan",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

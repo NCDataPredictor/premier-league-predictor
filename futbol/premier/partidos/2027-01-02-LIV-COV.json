@@ -1,0 +1,135 @@
+{
+ "id": "2027-01-02-LIV-COV",
+ "fuente": "espn",
+ "fuente_id": "401879181",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 19,
+  "fecha": "2027-01-02",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2027-01-02T15:00:00Z",
+  "local": "LIV",
+  "visitante": "COV",
+  "estadio": "Anfield",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "LIV": [
+   {
+    "jugador": "LIV-fpl354",
+    "nombre": "Vitezslav Jaros",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-209405",
+    "nombre": "Virgil van Dijk",
+    "motivo": "lesion",
+    "regreso": "Knee injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "LIV-1195281",
+    "nombre": "Miloš Kerkez",
+    "motivo": "sancion",
+    "regreso": "Suspended until 2 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1113690",
+    "nombre": "Conor Bradley",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-806552",
+    "nombre": "Cody Gakpo",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "LIV-956683",
+    "nombre": "Ryan Gravenberch",
+    "motivo": "lesion",
+    "regreso": "Foot injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-202643",
+    "nombre": "Wataru Endo",
+    "motivo": "lesion",
+    "regreso": "Muscular injury - Expected back 30 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1553105",
+    "nombre": "Víctor Muñoz",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "LIV-1197030",
+    "nombre": "Hugo Ekitiké",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "COV": [
+   {
+    "jugador": "COV-fpl180",
+    "nombre": "Luke Woolfenden",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-962000",
+    "nombre": "Josh Eccles",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-fpl193",
+    "nombre": "Haji Wright",
+    "motivo": "lesion",
+    "regreso": "Lack of match fitness - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-643717",
+    "nombre": "Taiwo Awoniyi",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "COV-1615927",
+    "nombre": "Caleb Yirenkyi",
+    "motivo": "sancion",
+    "regreso": "Suspended until 2 Jan",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

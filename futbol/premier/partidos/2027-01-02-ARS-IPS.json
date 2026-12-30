@@ -1,0 +1,58 @@
+{
+ "id": "2027-01-02-ARS-IPS",
+ "fuente": "espn",
+ "fuente_id": "401879185",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 19,
+  "fecha": "2027-01-02",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2027-01-02T15:00:00Z",
+  "local": "ARS",
+  "visitante": "IPS",
+  "estadio": "Emirates Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "ARS": [
+   {
+    "jugador": "ARS-961995",
+    "nombre": "Bukayo Saka",
+    "motivo": "lesion",
+    "regreso": "Thigh injury - Expected back 2 Jan",
+    "p_juega": 0.0
+   }
+  ],
+  "IPS": [
+   {
+    "jugador": "IPS-609733",
+    "nombre": "Darnell Furlong",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "IPS-693599",
+    "nombre": "Exequiel Palacios",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

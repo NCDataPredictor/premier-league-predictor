@@ -1,0 +1,135 @@
+{
+ "id": "2027-01-02-BHA-MUN",
+ "fuente": "espn",
+ "fuente_id": "401878728",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 19,
+  "fecha": "2027-01-02",
+  "hora_local": "12:30",
+  "hora_bogota": "07:30",
+  "utc": "2027-01-02T12:30:00Z",
+  "local": "BHA",
+  "visitante": "MUN",
+  "estadio": "American Express Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "BHA": [
+   {
+    "jugador": "BHA-201690",
+    "nombre": "Lewis Dunk",
+    "motivo": "lesion",
+    "regreso": "Hip injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BHA-862608",
+    "nombre": "Kaoru Mitoma",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BHA-1782648",
+    "nombre": "Zadok Yohanna",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BHA-1423616",
+    "nombre": "Stefanos Tzimas",
+    "motivo": "lesion",
+    "regreso": "Lack of match fitness - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "BHA-fpl139",
+    "nombre": "Evan Ferguson",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BHA-1602352",
+    "nombre": "Malick Junior Yalcouyé",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "MUN": [
+   {
+    "jugador": "MUN-1352713",
+    "nombre": "Carlos Baleba",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 1 Feb",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-769895",
+    "nombre": "Matthijs de Ligt",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 25% chance of playing",
+    "p_juega": 0.25
+   },
+   {
+    "jugador": "MUN-847983",
+    "nombre": "Lisandro Martínez",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "MUN-1358581",
+    "nombre": "Leny Yoro",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-863098",
+    "nombre": "Matheus Cunha",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "MUN-750032",
+    "nombre": "Mason Mount",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-1035614",
+    "nombre": "Manuel Ugarte",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MUN-1073977",
+    "nombre": "Benjamin Šeško",
+    "motivo": "lesion",
+    "regreso": "Shin injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

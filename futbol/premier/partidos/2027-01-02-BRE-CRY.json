@@ -1,0 +1,135 @@
+{
+ "id": "2027-01-02-BRE-CRY",
+ "fuente": "espn",
+ "fuente_id": "401879184",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 19,
+  "fecha": "2027-01-02",
+  "hora_local": "15:00",
+  "hora_bogota": "10:00",
+  "utc": "2027-01-02T15:00:00Z",
+  "local": "BRE",
+  "visitante": "CRY",
+  "estadio": "Gtech Community Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "BRE": [
+   {
+    "jugador": "BRE-961306",
+    "nombre": "Nathan Collins",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-562892",
+    "nombre": "Rico Henry",
+    "motivo": "lesion",
+    "regreso": "Hip injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1002039",
+    "nombre": "Aaron Hickey",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-1572340",
+    "nombre": "Jannik Schuster",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-650616",
+    "nombre": "Mathias Jensen",
+    "motivo": "lesion",
+    "regreso": "Knock - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BRE-184321",
+    "nombre": "Callum Wilson",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "CRY": [
+   {
+    "jugador": "CRY-1187506",
+    "nombre": "Chadi Riad",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CRY-771294",
+    "nombre": "Ismaïla Sarr",
+    "motivo": "lesion",
+    "regreso": "Groin injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CRY-621515",
+    "nombre": "Daichi Kamada",
+    "motivo": "sancion",
+    "regreso": "Suspended until 6 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CRY-951954",
+    "nombre": "Cheick Oumar Doucouré",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
+    "jugador": "CRY-706297",
+    "nombre": "Jean-Philippe Mateta",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CRY-1669629",
+    "nombre": "Honest Ahanor",
+    "motivo": "lesion",
+    "regreso": "Hamstring injury - Expected back 6 Jan",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "CRY-672469",
+    "nombre": "Ben Chilwell",
+    "motivo": "lesion",
+    "regreso": "Calf injury - 50% chance of playing",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "CRY-970563",
+    "nombre": "Quinten Timber",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - Expected back 2 Jan",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

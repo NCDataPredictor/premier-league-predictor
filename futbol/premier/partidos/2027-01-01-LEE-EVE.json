@@ -1,0 +1,58 @@
+{
+ "id": "2027-01-01-LEE-EVE",
+ "fuente": "espn",
+ "fuente_id": "401879182",
+ "match": {
+  "liga": "premier",
+  "temporada": "2026-27",
+  "jornada": 19,
+  "fecha": "2027-01-01",
+  "hora_local": "20:00",
+  "hora_bogota": "15:00",
+  "utc": "2027-01-01T20:00:00Z",
+  "local": "LEE",
+  "visitante": "EVE",
+  "estadio": "Elland Road",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "LEE": [
+   {
+    "jugador": "LEE-952322",
+    "nombre": "Brenden Aaronson",
+    "motivo": "lesion",
+    "regreso": "Foot injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LEE-fpl349",
+    "nombre": "Mateo Joseph Fernández-Regatillo",
+    "motivo": "lesion",
+    "regreso": "Knee injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ],
+  "EVE": [
+   {
+    "jugador": "EVE-266520",
+    "nombre": "Christian Nørgaard",
+    "motivo": "lesion",
+    "regreso": "Achilles injury - Unknown return date",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}
