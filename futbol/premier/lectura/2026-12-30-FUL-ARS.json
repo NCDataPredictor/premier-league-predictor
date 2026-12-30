@@ -1,0 +1,76 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "El líder visita a un Fulham sin victorias desde octubre.",
+ "como_juegan": {
+  "FUL": "Arbeloa, muy cuestionado, cambia a tres centrales. Tiene la pelota (54%) pero genera poco, y recibió nueve goles en los últimos tres partidos. Sin King, Sessegnon ni Bobb.",
+  "ARS": "Arteta domina con la pelota y concede poco; hace casi un 30% de sus remates a balón parado. Sin Saka, pesan Ødegaard y Madueke, con Havertz de 9 en racha de tres partidos marcando."
+ },
+ "desarrollo": "Arsenal llevará el partido a campo de Fulham y lo cerrará con posesión. Se espera un visitante superior y pocos goles del local. (Escrita con el partido ya empezado, solo con las alineaciones y los datos de antes del inicio.)",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "2",
+   "por": "solo perdió 1 de 17"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "FUL",
+   "equipo": "FUL",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "le cuesta crear y Arsenal concede poco"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "ARS",
+   "equipo": "ARS",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "Fulham recibió 9 en sus últimos 3"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "ARS",
+   "equipo": "ARS",
+   "stat": "tarjetas",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "de los equipos que menos pega"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Noni Madueke",
+   "equipo": "ARS",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "hereda el rol de Saka"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Kai Havertz",
+  "equipo": "ARS",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "marcó en sus últimos tres"
+ },
+ "fuentes": [
+  {
+   "t": "Last Word on Sports (previa J18)",
+   "u": "https://lastwordonsports.com/football/2026/12/30/premier-league-predictions-arsenal-man-utd-liverpool/"
+  },
+  {
+   "t": "Sports Gambler (bajas)",
+   "u": "https://www.sportsgambler.com/injuries/football/england-premier-league/"
+  },
+  {
+   "t": "Entrenadores de la Premier",
+   "u": "https://sport-news.co.uk/premier-league/managers/"
+  }
+ ]
+}

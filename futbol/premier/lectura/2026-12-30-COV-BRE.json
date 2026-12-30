@@ -1,0 +1,73 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Coventry remata mucho y defiende poco; Brentford tiene más oficio para aprovecharlo.",
+ "como_juegan": {
+  "COV": "El equipo de Lampard cede la pelota (40% de posesión) pero remata mucho con Thomas-Asante. Recibió nueve goles en sus dos últimos partidos en casa. Sin Yirenkyi, sancionado.",
+  "BRE": "Andrews apuesta por juego directo: más de un tercio de sus remates nace a balón parado y es de los que más contragolpea. Sale con Schade, Anthony y Damsgaard detrás de Thiago; faltan Collins, Henry y Jensen."
+ },
+ "desarrollo": "Ida y vuelta, con Coventry empujando en casa y Brentford haciendo daño a balón parado y al espacio. Favorece al visitante y a que haya goles. (Escrita con el partido ya empezado, solo con las alineaciones y los datos de antes del inicio.)",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "doble",
+   "lado": "X2",
+   "por": "Coventry perdió 11 de 17"
+  },
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "los dos generan y los dos conceden"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "BRE",
+   "equipo": "BRE",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "la defensa local viene muy golpeada"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Brandon Thomas-Asante",
+   "equipo": "COV",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "termina casi todo lo de Coventry"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Igor Thiago",
+   "equipo": "BRE",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "9 fijo en un partido de centros"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Kevin Schade",
+  "equipo": "BRE",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "velocidad al espacio, el más probable del partido"
+ },
+ "fuentes": [
+  {
+   "t": "Last Word on Sports (previa J18)",
+   "u": "https://lastwordonsports.com/football/2026/12/30/premier-league-predictions-arsenal-man-utd-liverpool/"
+  },
+  {
+   "t": "Sports Gambler (bajas)",
+   "u": "https://www.sportsgambler.com/injuries/football/england-premier-league/"
+  },
+  {
+   "t": "Entrenadores de la Premier",
+   "u": "https://sport-news.co.uk/premier-league/managers/"
+  }
+ ]
+}

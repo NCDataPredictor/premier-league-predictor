@@ -1,0 +1,76 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Balón parado de Brentford contra una de las defensas que más sufre.",
+ "como_juegan": {
+  "BRE": "Andrews juega directo y saca más de un tercio de sus remates a balón parado. Thiago fija centrales. Hickey, Henry y Wilson podrían volver; Collins y Jensen no.",
+  "CRY": "Thomas Frank vuelve a su antiguo estadio con tres centrales y poca pelota (43%). Sin Mateta ni Kamada (sancionado) y con Sarr en duda, el gol recae en Pino y Strand Larsen."
+ },
+ "desarrollo": "Brentford cargará el área con centros y faltas laterales; Palace esperará para salir directo. Favorece al local y a que haya goles.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "1",
+   "por": "Palace ganó solo 3 de 17 hasta la J17"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "los de Palace promedian 3,6 goles"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "BRE",
+   "equipo": "BRE",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "Palace defiende mal el área"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "BRE",
+   "equipo": "BRE",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 5.5,
+   "por": "ataca por fuera y carga"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Igor Thiago",
+   "equipo": "BRE",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "todo termina en él"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Igor Thiago",
+  "equipo": "BRE",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "ideal para un partido de centros"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Gambler (bajas)",
+   "u": "https://www.sportsgambler.com/injuries/football/england-premier-league/"
+  },
+  {
+   "t": "Fantasy Football Pundit (onces)",
+   "u": "https://www.fantasyfootballpundit.com/fantasy-premier-league-team-news/"
+  },
+  {
+   "t": "Entrenadores de la Premier",
+   "u": "https://sport-news.co.uk/premier-league/managers/"
+  }
+ ]
+}

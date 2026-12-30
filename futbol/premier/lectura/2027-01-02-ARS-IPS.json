@@ -1,0 +1,76 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "El líder en casa contra el colista: la duda es por cuántos.",
+ "como_juegan": {
+  "ARS": "Arteta somete con la pelota (59%) y aprovecha el balón parado. Hasta la jornada 17 solo había perdido un partido. Saka apunta a volver por estas fechas, pero aún es duda.",
+  "IPS": "Ipswich echó a O'Neil el 20 de diciembre y lo dirige Aluko como interino. Se defiende muy atrás, sufre fuera y tiene en duda a Palacios y Emersonn."
+ },
+ "desarrollo": "Monólogo de Arsenal ante un bloque bajo, con muchos córners y remates. Si marca pronto, puede ser goleada.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "1",
+   "por": "el primero contra el último"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "ARS",
+   "equipo": "ARS",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "Ipswich encajó 4 en Brighton y 3 de Newcastle"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "IPS",
+   "equipo": "IPS",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 0.5,
+   "por": "crea muy poco fuera"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "ARS",
+   "equipo": "ARS",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 5.5,
+   "por": "ataque continuo"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Noni Madueke",
+   "equipo": "ARS",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "el extremo más rematador"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Christos Tzolis",
+  "equipo": "ARS",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "el que más opciones tiene de marcar según el modelo"
+ },
+ "fuentes": [
+  {
+   "t": "Sports Gambler (bajas)",
+   "u": "https://www.sportsgambler.com/injuries/football/england-premier-league/"
+  },
+  {
+   "t": "Fantasy Football Pundit (onces)",
+   "u": "https://www.fantasyfootballpundit.com/fantasy-premier-league-team-news/"
+  },
+  {
+   "t": "Entrenadores de la Premier",
+   "u": "https://sport-news.co.uk/premier-league/managers/"
+  }
+ ]
+}

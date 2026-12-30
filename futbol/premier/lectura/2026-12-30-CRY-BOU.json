@@ -1,0 +1,76 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Palace, diezmado arriba, espera a un Bournemouth que ataca mucho y gana poco.",
+ "como_juegan": {
+  "CRY": "Thomas Frank mantiene los tres centrales con Strand Larsen de 9. Sin Mateta ni Sarr, el gol depende de Osorio y Pino. Llega con cuatro partidos sin perder.",
+  "BOU": "Marco Rose propone ritmo alto y muchos remates, con Kluivert, Kroupi y Rayan detrás de Evanilson. Lleva cinco partidos sin ganar y no tiene a Truffert, sancionado."
+ },
+ "desarrollo": "Bournemouth tendrá más pelota, más córners y más remates; Palace cerrará por dentro y saldrá directo. Los partidos de Palace suelen romperse: promedian 3,6 goles. (Escrita con el partido ya empezado, solo con las alineaciones y los datos de antes del inicio.)",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "Palace concede mucho, también en casa"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "es el partido tipo de Palace"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "BOU",
+   "equipo": "BOU",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 5.5,
+   "por": "carga por fuera ante un bloque bajo"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "BOU",
+   "equipo": "BOU",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 14.5,
+   "por": "mucho volumen"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Evanilson",
+   "equipo": "BOU",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "la referencia en el área"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Junior Kroupi",
+  "equipo": "BOU",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "llega libre desde atrás; apuesta larga, aún no marca en liga"
+ },
+ "fuentes": [
+  {
+   "t": "Last Word on Sports (previa J18)",
+   "u": "https://lastwordonsports.com/football/2026/12/30/premier-league-predictions-arsenal-man-utd-liverpool/"
+  },
+  {
+   "t": "Sports Gambler (bajas)",
+   "u": "https://www.sportsgambler.com/injuries/football/england-premier-league/"
+  },
+  {
+   "t": "Entrenadores de la Premier",
+   "u": "https://sport-news.co.uk/premier-league/managers/"
+  }
+ ]
+}
