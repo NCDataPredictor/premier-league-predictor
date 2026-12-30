@@ -27,6 +27,13 @@
  "bajas": {
   "CHE": [
    {
+    "jugador": "CHE-113836",
+    "nombre": "Danny Welbeck",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "CHE-807729",
     "nombre": "Reece James",
     "motivo": "lesion",
@@ -68,6 +75,13 @@
     "nombre": "Ewen Jaouen",
     "motivo": "lesion",
     "regreso": "Hamstring injury - Unknown return date",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NEW-188058",
+    "nombre": "Daniel Burn",
+    "motivo": "sancion",
+    "regreso": "Suspended until 16 Jan",
     "p_juega": 0.0
    },
    {

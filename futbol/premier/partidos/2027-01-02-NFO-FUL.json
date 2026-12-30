@@ -46,6 +46,13 @@
     "motivo": "lesion",
     "regreso": "Thigh injury - 75% chance of playing",
     "p_juega": 0.75
+   },
+   {
+    "jugador": "NFO-1425182",
+    "nombre": "Ousmane Diomande",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
    }
   ],
   "FUL": [

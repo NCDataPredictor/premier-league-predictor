@@ -34,13 +34,6 @@
     "p_juega": 0.75
    },
    {
-    "jugador": "BOU-1177358",
-    "nombre": "Adrien Truffert",
-    "motivo": "sancion",
-    "regreso": "Suspended until 2 Jan",
-    "p_juega": 0.0
-   },
-   {
     "jugador": "BOU-439369",
     "nombre": "Ryan Christie",
     "motivo": "sancion",
@@ -64,6 +57,13 @@
   ],
   "AVL": [
    {
+    "jugador": "AVL-419664",
+    "nombre": "Tyrone Mings",
+    "motivo": "sancion",
+    "regreso": "Suspended until 16 Jan",
+    "p_juega": 0.0
+   },
+   {
     "jugador": "AVL-258269",
     "nombre": "Victor Nilsson Lindelöf",
     "motivo": "lesion",
@@ -75,13 +75,6 @@
     "nombre": "Amadou Onana",
     "motivo": "lesion",
     "regreso": "Knee injury - Unknown return date",
-    "p_juega": 0.0
-   },
-   {
-    "jugador": "AVL-1174672",
-    "nombre": "João Gomes",
-    "motivo": "sancion",
-    "regreso": "Suspended until 2 Jan",
     "p_juega": 0.0
    },
    {

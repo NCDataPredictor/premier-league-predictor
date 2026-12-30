@@ -44,8 +44,8 @@
     "jugador": "SUN-1285866",
     "nombre": "Habib Diarra",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Unspecified injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "SUN-207236",
@@ -76,18 +76,18 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "SUN-1287010",
-    "nombre": "Nilson Angulo",
-    "motivo": "sancion",
-    "regreso": "Suspended until 2 Jan",
-    "p_juega": 0.0
-   },
-   {
     "jugador": "SUN-940446",
     "nombre": "Brian Brobbey",
     "motivo": "lesion",
     "regreso": "Unspecified injury - Unknown return date",
     "p_juega": 0.0
+   },
+   {
+    "jugador": "SUN-1664716",
+    "nombre": "Dayann Méthalie",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "SUN-434498",
@@ -158,8 +158,8 @@
     "jugador": "HUL-1428427",
     "nombre": "Nobel Mendy",
     "motivo": "lesion",
-    "regreso": "Thigh injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Hamstring injury - Expected back 31 Jan",
+    "p_juega": 0.0
    }
   ]
  },

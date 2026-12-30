@@ -41,13 +41,6 @@
     "p_juega": 0.5
    },
    {
-    "jugador": "LIV-1195281",
-    "nombre": "Miloš Kerkez",
-    "motivo": "sancion",
-    "regreso": "Suspended until 2 Jan",
-    "p_juega": 0.0
-   },
-   {
     "jugador": "LIV-1113690",
     "nombre": "Conor Bradley",
     "motivo": "lesion",
@@ -88,9 +81,23 @@
     "motivo": "lesion",
     "regreso": "Achilles injury - Unknown return date",
     "p_juega": 0.0
+   },
+   {
+    "jugador": "LIV-1297165",
+    "nombre": "Bradley Barcola",
+    "motivo": "lesion",
+    "regreso": "Leg injury - 75% chance of playing",
+    "p_juega": 0.75
    }
   ],
   "COV": [
+   {
+    "jugador": "COV-856685",
+    "nombre": "Frank Onyeka",
+    "motivo": "sancion",
+    "regreso": "Suspended until 6 Jan",
+    "p_juega": 0.0
+   },
    {
     "jugador": "COV-fpl180",
     "nombre": "Luke Woolfenden",
@@ -117,13 +124,6 @@
     "nombre": "Taiwo Awoniyi",
     "motivo": "lesion",
     "regreso": "Ankle injury - Unknown return date",
-    "p_juega": 0.0
-   },
-   {
-    "jugador": "COV-1615927",
-    "nombre": "Caleb Yirenkyi",
-    "motivo": "sancion",
-    "regreso": "Suspended until 2 Jan",
     "p_juega": 0.0
    }
   ]

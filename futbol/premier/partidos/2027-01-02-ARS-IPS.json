@@ -36,6 +36,13 @@
   ],
   "IPS": [
    {
+    "jugador": "IPS-556972",
+    "nombre": "Saša Lukić",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "IPS-609733",
     "nombre": "Darnell Furlong",
     "motivo": "lesion",
