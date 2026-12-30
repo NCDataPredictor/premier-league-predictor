@@ -22,7 +22,179 @@
   "clima": null
  },
  "alineaciones": {
-  "estado": null
+  "estado": "oficial",
+  "NEW": {
+   "titulares": [
+    "NEW-1186978",
+    "NEW-188058",
+    "NEW-1137407",
+    "NEW-1197655",
+    "NEW-1296763",
+    "NEW-860975",
+    "NEW-1021929",
+    "NEW-1280132",
+    "NEW-1444231",
+    "NEW-760359",
+    "NEW-521148"
+   ],
+   "banco": [
+    "NEW-666857",
+    "NEW-189982",
+    "NEW-1695681",
+    "NEW-535936",
+    "NEW-1050166",
+    "NEW-958010",
+    "NEW-280484",
+    "NEW-956682",
+    "NEW-1258092"
+   ],
+   "formacion": "4-2-3-1",
+   "xy": {
+    "NEW-1186978": [
+     0.1,
+     0.5
+    ],
+    "NEW-188058": [
+     0.3,
+     0.35
+    ],
+    "NEW-1137407": [
+     0.3,
+     0.65
+    ],
+    "NEW-1197655": [
+     0.3,
+     0.12
+    ],
+    "NEW-1296763": [
+     0.3,
+     0.88
+    ],
+    "NEW-860975": [
+     0.68,
+     0.5
+    ],
+    "NEW-1021929": [
+     0.52,
+     0.12
+    ],
+    "NEW-1280132": [
+     0.52,
+     0.88
+    ],
+    "NEW-1444231": [
+     0.87,
+     0.5
+    ],
+    "NEW-760359": [
+     0.68,
+     0.12
+    ],
+    "NEW-521148": [
+     0.68,
+     0.88
+    ]
+   },
+   "pos": {
+    "NEW-1186978": "POR",
+    "NEW-1197655": "LI",
+    "NEW-188058": "DFC",
+    "NEW-1137407": "DFC",
+    "NEW-1296763": "LD",
+    "NEW-1021929": "MCD",
+    "NEW-1280132": "MCD",
+    "NEW-760359": "EI",
+    "NEW-860975": "MCO",
+    "NEW-521148": "ED",
+    "NEW-1444231": "DC"
+   }
+  },
+  "NFO": {
+   "titulares": [
+    "NFO-181069",
+    "NFO-766611",
+    "NFO-1458711",
+    "NFO-1391209",
+    "NFO-795371",
+    "NFO-1107648",
+    "NFO-1155130",
+    "NFO-1078788",
+    "NFO-1113903",
+    "NFO-789502",
+    "NFO-1022649"
+   ],
+   "banco": [
+    "NFO-846383",
+    "NFO-775614",
+    "NFO-749834",
+    "NFO-620027",
+    "NFO-1082102",
+    "NFO-682548",
+    "NFO-169719",
+    "NFO-1095445",
+    "NFO-827315"
+   ],
+   "formacion": "3-4-2-1",
+   "xy": {
+    "NFO-181069": [
+     0.1,
+     0.5
+    ],
+    "NFO-766611": [
+     0.3,
+     0.5
+    ],
+    "NFO-1458711": [
+     0.3,
+     0.35
+    ],
+    "NFO-1391209": [
+     0.3,
+     0.65
+    ],
+    "NFO-795371": [
+     0.52,
+     0.35
+    ],
+    "NFO-1107648": [
+     0.52,
+     0.65
+    ],
+    "NFO-1155130": [
+     0.52,
+     0.12
+    ],
+    "NFO-1078788": [
+     0.52,
+     0.88
+    ],
+    "NFO-1113903": [
+     0.87,
+     0.5
+    ],
+    "NFO-789502": [
+     0.87,
+     0.35
+    ],
+    "NFO-1022649": [
+     0.87,
+     0.65
+    ]
+   },
+   "pos": {
+    "NFO-181069": "POR",
+    "NFO-1458711": "DFC",
+    "NFO-766611": "DFC",
+    "NFO-1391209": "DFC",
+    "NFO-1155130": "CAR",
+    "NFO-795371": "MC",
+    "NFO-1107648": "MC",
+    "NFO-1078788": "CAR",
+    "NFO-789502": "MCO",
+    "NFO-1113903": "MCO",
+    "NFO-1022649": "DC"
+   }
+  }
  },
  "bajas": {
   "NEW": [
@@ -32,13 +204,6 @@
     "motivo": "lesion",
     "regreso": "Hamstring injury - Unknown return date",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "NEW-1137407",
-    "nombre": "Malick Thiaw",
-    "motivo": "lesion",
-    "regreso": "Head injury - 75% chance of playing",
-    "p_juega": 0.75
    },
    {
     "jugador": "NEW-1107910",
@@ -57,32 +222,11 @@
     "p_juega": 0.75
    },
    {
-    "jugador": "NFO-1391209",
-    "nombre": "Jair Cunha",
-    "motivo": "lesion",
-    "regreso": "Knee injury - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "NFO-1622290",
     "nombre": "Nicolò Savona",
     "motivo": "lesion",
     "regreso": "Knee injury - Unknown return date",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "NFO-169719",
-    "nombre": "Chris Wood",
-    "motivo": "lesion",
-    "regreso": "Hamstring injury - Expected back 5 Jan",
-    "p_juega": 0.0
-   },
-   {
-    "jugador": "NFO-620027",
-    "nombre": "Xaver Schlager",
-    "motivo": "lesion",
-    "regreso": "Knee injury - 75% chance of playing",
-    "p_juega": 0.75
    }
   ]
  },
