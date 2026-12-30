@@ -271,6 +271,13 @@
     "p_juega": 0.25
    },
    {
+    "jugador": "SUN-1285866",
+    "nombre": "Habib Diarra",
+    "motivo": "lesion",
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "SUN-207236",
     "nombre": "Granit Xhaka",
     "motivo": "lesion",
