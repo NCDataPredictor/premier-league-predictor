@@ -34,6 +34,13 @@
     "p_juega": 0.75
    },
    {
+    "jugador": "NFO-766611",
+    "nombre": "Nikola Milenković",
+    "motivo": "lesion",
+    "regreso": "Ankle injury - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "NFO-1622290",
     "nombre": "Nicolò Savona",
     "motivo": "lesion",
@@ -44,8 +51,8 @@
     "jugador": "NFO-1022649",
     "nombre": "Dan Ndoye",
     "motivo": "lesion",
-    "regreso": "Thigh injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Thigh injury - 25% chance of playing",
+    "p_juega": 0.25
    },
    {
     "jugador": "NFO-1425182",

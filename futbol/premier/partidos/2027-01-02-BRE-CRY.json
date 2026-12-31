@@ -116,15 +116,15 @@
     "jugador": "CRY-672469",
     "nombre": "Ben Chilwell",
     "motivo": "lesion",
-    "regreso": "Calf injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Calf injury - Expected back 24 Jan",
+    "p_juega": 0.0
    },
    {
     "jugador": "CRY-970563",
     "nombre": "Quinten Timber",
     "motivo": "lesion",
-    "regreso": "Ankle injury - Expected back 2 Jan",
-    "p_juega": 0.0
+    "regreso": "Ankle injury - 50% chance of playing",
+    "p_juega": 0.5
    }
   ]
  },
