@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2027-01-01T17:28Z",
+ "actualizado": "2027-01-01T19:03Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -2747,24 +2747,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.491,
-    0.306,
-    0.203
+    0.498,
+    0.303,
+    0.198
    ],
-   "goles": 2.21,
-   "over25": 0.378,
-   "ambos": 0.454,
-   "corners": 9.11,
+   "goles": 2.15,
+   "over25": 0.363,
+   "ambos": 0.44,
+   "corners": 9.1,
    "amarillas": 3.65,
    "marcador": [
     "1-0",
-    0.159
+    0.168
    ],
-   "n_picks": 1,
+   "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T17:25Z",
+   "cuotas_capturadas": "2027-01-01T19:00Z",
    "alineacion": {
     "LEE": "prevista (últimos 10)",
     "EVE": "prevista (últimos 10)"
@@ -2786,15 +2786,15 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.512,
-    0.248,
-    0.24
+    0.514,
+    0.252,
+    0.234
    ],
    "goles": 3.46,
-   "over25": 0.662,
-   "ambos": 0.69,
-   "corners": 8.31,
-   "amarillas": 4.17,
+   "over25": 0.66,
+   "ambos": 0.688,
+   "corners": 8.29,
+   "amarillas": 4.16,
    "marcador": [
     "1-1",
     0.103
@@ -2803,7 +2803,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T17:25Z",
+   "cuotas_capturadas": "2027-01-01T19:00Z",
    "alineacion": {
     "BHA": "prevista (últimos 10)",
     "MUN": "prevista (últimos 10)"
@@ -2842,7 +2842,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2027-01-01T17:25Z",
+   "cuotas_capturadas": "2027-01-01T19:00Z",
    "alineacion": {
     "ARS": "prevista (últimos 10)",
     "IPS": "prevista (últimos 10)"
@@ -2881,7 +2881,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T17:25Z",
+   "cuotas_capturadas": "2027-01-01T19:00Z",
    "alineacion": {
     "BRE": "prevista (últimos 10)",
     "CRY": "prevista (últimos 10)"
@@ -2920,7 +2920,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2027-01-01T17:25Z",
+   "cuotas_capturadas": "2027-01-01T19:00Z",
    "alineacion": {
     "LIV": "prevista (últimos 10)",
     "COV": "prevista (últimos 10)"
@@ -2955,11 +2955,11 @@
     "1-0",
     0.152
    ],
-   "n_picks": 1,
+   "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T17:25Z",
+   "cuotas_capturadas": "2027-01-01T19:00Z",
    "alineacion": {
     "NFO": "prevista (últimos 10)",
     "FUL": "prevista (últimos 10)"
@@ -2998,7 +2998,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T17:25Z",
+   "cuotas_capturadas": "2027-01-01T19:00Z",
    "alineacion": {
     "SUN": "prevista (últimos 10)",
     "HUL": "prevista (últimos 10)"
@@ -3037,7 +3037,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T17:25Z",
+   "cuotas_capturadas": "2027-01-01T19:00Z",
    "alineacion": {
     "BOU": "prevista (últimos 10)",
     "AVL": "prevista (últimos 10)"
@@ -3076,7 +3076,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T17:25Z",
+   "cuotas_capturadas": "2027-01-01T19:00Z",
    "alineacion": {
     "CHE": "prevista (últimos 10)",
     "NEW": "prevista (últimos 10)"
@@ -3115,7 +3115,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2027-01-01T17:25Z",
+   "cuotas_capturadas": "2027-01-01T19:00Z",
    "alineacion": {
     "MCI": "prevista (últimos 10)",
     "TOT": "prevista (últimos 10)"
@@ -3461,12 +3461,51 @@
    "armado": "2026-12-30T19:18Z",
    "congelado": true
   },
+  "2027-01-01": {
+   "estilo": "proyeccion",
+   "n": 0,
+   "cuota": 1,
+   "p": 1,
+   "ev": 0,
+   "patas": [],
+   "resto": [
+    {
+     "tipo": "equipo",
+     "jugador": "LEE",
+     "equipo": "LEE",
+     "stat": "corners",
+     "linea": 7.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.27,
+     "p_modelo": 0.842,
+     "p": 0.764,
+     "ev": -0.03,
+     "media": 4.99,
+     "prom": 4.85,
+     "margen": 1.12,
+     "id": "2027-01-01-LEE-EVE",
+     "game": "LEE–EVE",
+     "fecha": "2027-01-01",
+     "hora": "15:00"
+    }
+   ],
+   "todas": {
+    "n": 1,
+    "cuota": 1.27,
+    "p": 0.764,
+    "ev": -0.03
+   },
+   "saltados": [],
+   "armado": "2027-01-01T19:03Z"
+  },
   "2027-01-02": {
    "estilo": "proyeccion",
-   "n": 7,
-   "cuota": 4.66,
-   "p": 0.19536,
-   "ev": -0.09,
+   "n": 6,
+   "cuota": 3.82,
+   "p": 0.23884,
+   "ev": -0.088,
    "patas": [
     {
      "tipo": "equipo",
@@ -3521,8 +3560,8 @@
      "lado": "over",
      "cuota": 1.2,
      "p_modelo": 0.857,
-     "p": 0.815,
-     "ev": -0.022,
+     "p": 0.814,
+     "ev": -0.024,
      "media": 3.72,
      "prom": 4.1,
      "margen": 1.15,
@@ -3540,36 +3579,15 @@
      "casa": "Kambi (Unibet)",
      "suplente_oro": false,
      "lado": "over",
-     "cuota": 1.21,
+     "cuota": 1.17,
      "p_modelo": 0.873,
-     "p": 0.814,
-     "ev": -0.015,
+     "p": 0.83,
+     "ev": -0.029,
      "media": 3.58,
      "prom": 3.85,
      "margen": 1.1,
      "id": "2027-01-02-LIV-COV",
      "game": "LIV–COV",
-     "fecha": "2027-01-02",
-     "hora": "10:00"
-    },
-    {
-     "tipo": "equipo",
-     "jugador": "NFO",
-     "equipo": "NFO",
-     "stat": "tarjetas",
-     "linea": 0.5,
-     "casa": "Kambi (Unibet)",
-     "suplente_oro": false,
-     "lado": "over",
-     "cuota": 1.18,
-     "p_modelo": 0.911,
-     "p": 0.833,
-     "ev": -0.017,
-     "media": 2.37,
-     "prom": 2.05,
-     "margen": 1.08,
-     "id": "2027-01-02-NFO-FUL",
-     "game": "NFO–FUL",
      "fecha": "2027-01-02",
      "hora": "10:00"
     },
@@ -3618,10 +3636,10 @@
    ],
    "resto": [],
    "todas": {
-    "n": 7,
-    "cuota": 4.66,
-    "p": 0.19536,
-    "ev": -0.09
+    "n": 6,
+    "cuota": 3.82,
+    "p": 0.23884,
+    "ev": -0.088
    },
    "saltados": [
     {
@@ -3633,9 +3651,14 @@
      "id": "2027-01-02-BRE-CRY",
      "game": "BRE–CRY",
      "por": "margen"
+    },
+    {
+     "id": "2027-01-02-NFO-FUL",
+     "game": "NFO–FUL",
+     "por": "margen"
     }
    ],
-   "armado": "2027-01-01T17:28Z"
+   "armado": "2027-01-01T19:03Z"
   },
   "2027-01-03": {
    "estilo": "proyeccion",
@@ -3701,7 +3724,7 @@
      "por": "margen"
     }
    ],
-   "armado": "2027-01-01T17:28Z"
+   "armado": "2027-01-01T19:03Z"
   }
  }
 }
