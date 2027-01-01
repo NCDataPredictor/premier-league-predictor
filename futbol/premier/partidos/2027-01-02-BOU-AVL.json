@@ -55,6 +55,13 @@
     "p_juega": 0.0
    },
    {
+    "jugador": "BOU-1079557",
+    "nombre": "Amine Adli",
+    "motivo": "lesion",
+    "regreso": "Illness - 75% chance of playing",
+    "p_juega": 0.75
+   },
+   {
     "jugador": "BOU-1158512",
     "nombre": "Juanlu Sánchez",
     "motivo": "lesion",

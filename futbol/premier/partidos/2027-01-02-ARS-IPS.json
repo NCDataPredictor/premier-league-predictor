@@ -39,8 +39,8 @@
     "jugador": "IPS-556972",
     "nombre": "Saša Lukić",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
-    "p_juega": 0.75
+    "regreso": "Hamstring injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "IPS-609733",

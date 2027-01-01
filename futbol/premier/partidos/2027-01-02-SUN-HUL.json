@@ -37,8 +37,8 @@
     "jugador": "SUN-277771",
     "nombre": "Thomas Meunier",
     "motivo": "lesion",
-    "regreso": "Muscular injury - 25% chance of playing",
-    "p_juega": 0.25
+    "regreso": "Muscular injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "SUN-1285866",
@@ -58,15 +58,15 @@
     "jugador": "SUN-1123947",
     "nombre": "Romaine Mundle",
     "motivo": "lesion",
-    "regreso": "Knee injury - Expected back 2 Jan",
-    "p_juega": 0.0
+    "regreso": "Knee injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "SUN-1327319",
     "nombre": "Chris Rigg",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Unspecified injury - 75% chance of playing",
+    "p_juega": 0.75
    },
    {
     "jugador": "SUN-1368654",
@@ -104,13 +104,6 @@
     "motivo": "lesion",
     "regreso": "Hamstring injury - Unknown return date",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "HUL-709148",
-    "nombre": "Lewie Coyle",
-    "motivo": "lesion",
-    "regreso": "Concussion - 75% chance of playing",
-    "p_juega": 0.75
    },
    {
     "jugador": "HUL-fpl291",
@@ -151,8 +144,8 @@
     "jugador": "HUL-1272349",
     "nombre": "Elliot Stroud",
     "motivo": "lesion",
-    "regreso": "Calf injury - Unknown return date",
-    "p_juega": 0.0
+    "regreso": "Calf injury - 50% chance of playing",
+    "p_juega": 0.5
    },
    {
     "jugador": "HUL-1428427",
