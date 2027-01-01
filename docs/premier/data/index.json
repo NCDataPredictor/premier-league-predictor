@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2027-01-01T19:03Z",
+ "actualizado": "2027-01-01T21:15Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -2803,7 +2803,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T19:00Z",
+   "cuotas_capturadas": "2027-01-01T21:13Z",
    "alineacion": {
     "BHA": "prevista (últimos 10)",
     "MUN": "prevista (últimos 10)"
@@ -2842,7 +2842,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2027-01-01T19:00Z",
+   "cuotas_capturadas": "2027-01-01T21:13Z",
    "alineacion": {
     "ARS": "prevista (últimos 10)",
     "IPS": "prevista (últimos 10)"
@@ -2881,7 +2881,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T19:00Z",
+   "cuotas_capturadas": "2027-01-01T21:13Z",
    "alineacion": {
     "BRE": "prevista (últimos 10)",
     "CRY": "prevista (últimos 10)"
@@ -2920,7 +2920,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2027-01-01T19:00Z",
+   "cuotas_capturadas": "2027-01-01T21:13Z",
    "alineacion": {
     "LIV": "prevista (últimos 10)",
     "COV": "prevista (últimos 10)"
@@ -2959,7 +2959,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T19:00Z",
+   "cuotas_capturadas": "2027-01-01T21:13Z",
    "alineacion": {
     "NFO": "prevista (últimos 10)",
     "FUL": "prevista (últimos 10)"
@@ -2998,7 +2998,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T19:00Z",
+   "cuotas_capturadas": "2027-01-01T21:13Z",
    "alineacion": {
     "SUN": "prevista (últimos 10)",
     "HUL": "prevista (últimos 10)"
@@ -3037,7 +3037,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T19:00Z",
+   "cuotas_capturadas": "2027-01-01T21:13Z",
    "alineacion": {
     "BOU": "prevista (últimos 10)",
     "AVL": "prevista (últimos 10)"
@@ -3076,7 +3076,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T19:00Z",
+   "cuotas_capturadas": "2027-01-01T21:13Z",
    "alineacion": {
     "CHE": "prevista (últimos 10)",
     "NEW": "prevista (últimos 10)"
@@ -3115,7 +3115,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2027-01-01T19:00Z",
+   "cuotas_capturadas": "2027-01-01T21:13Z",
    "alineacion": {
     "MCI": "prevista (últimos 10)",
     "TOT": "prevista (últimos 10)"
@@ -3498,14 +3498,15 @@
     "ev": -0.03
    },
    "saltados": [],
-   "armado": "2027-01-01T19:03Z"
+   "armado": "2027-01-01T19:03Z",
+   "congelado": true
   },
   "2027-01-02": {
    "estilo": "proyeccion",
-   "n": 6,
-   "cuota": 3.82,
-   "p": 0.23884,
-   "ev": -0.088,
+   "n": 4,
+   "cuota": 2.79,
+   "p": 0.34586,
+   "ev": -0.035,
    "patas": [
     {
      "tipo": "equipo",
@@ -3572,27 +3573,6 @@
     },
     {
      "tipo": "equipo",
-     "jugador": "partido",
-     "equipo": "partido",
-     "stat": "tarjetas",
-     "linea": 1.5,
-     "casa": "Kambi (Unibet)",
-     "suplente_oro": false,
-     "lado": "over",
-     "cuota": 1.17,
-     "p_modelo": 0.873,
-     "p": 0.83,
-     "ev": -0.029,
-     "media": 3.58,
-     "prom": 3.85,
-     "margen": 1.1,
-     "id": "2027-01-02-LIV-COV",
-     "game": "LIV–COV",
-     "fecha": "2027-01-02",
-     "hora": "10:00"
-    },
-    {
-     "tipo": "equipo",
      "jugador": "SUN",
      "equipo": "SUN",
      "stat": "corners",
@@ -3611,35 +3591,14 @@
      "game": "SUN–HUL",
      "fecha": "2027-01-02",
      "hora": "10:00"
-    },
-    {
-     "tipo": "equipo",
-     "jugador": "partido",
-     "equipo": "partido",
-     "stat": "tarjetas",
-     "linea": 7.5,
-     "casa": "Kambi (Unibet)",
-     "suplente_oro": false,
-     "lado": "under",
-     "cuota": 1.17,
-     "p_modelo": 0.884,
-     "p": 0.832,
-     "ev": -0.027,
-     "media": 4.79,
-     "prom": 4.4,
-     "margen": 1.24,
-     "id": "2027-01-02-BOU-AVL",
-     "game": "BOU–AVL",
-     "fecha": "2027-01-02",
-     "hora": "12:30"
     }
    ],
    "resto": [],
    "todas": {
-    "n": 6,
-    "cuota": 3.82,
-    "p": 0.23884,
-    "ev": -0.088
+    "n": 4,
+    "cuota": 2.79,
+    "p": 0.34586,
+    "ev": -0.035
    },
    "saltados": [
     {
@@ -3656,9 +3615,14 @@
      "id": "2027-01-02-NFO-FUL",
      "game": "NFO–FUL",
      "por": "margen"
+    },
+    {
+     "id": "2027-01-02-BOU-AVL",
+     "game": "BOU–AVL",
+     "por": "margen"
     }
    ],
-   "armado": "2027-01-01T19:03Z"
+   "armado": "2027-01-01T21:15Z"
   },
   "2027-01-03": {
    "estilo": "proyeccion",
@@ -3724,7 +3688,7 @@
      "por": "margen"
     }
    ],
-   "armado": "2027-01-01T19:03Z"
+   "armado": "2027-01-01T21:15Z"
   }
  }
 }
