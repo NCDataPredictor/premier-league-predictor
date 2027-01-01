@@ -314,5 +314,54 @@
    "cuota_final": 1.95,
    "u": -1.0
   }
+ },
+ "2027-01-01": {
+  "cuota": 1,
+  "p": 1,
+  "ev": 0,
+  "n": 0,
+  "armado": "2027-01-01T19:03Z",
+  "fecha": "2027-01-01",
+  "patas": [],
+  "estado": "sin combinada",
+  "cuota_final": 1,
+  "ganadas": 0,
+  "u": null,
+  "estilo": "proyeccion",
+  "resto": [
+   {
+    "tipo": "equipo",
+    "jugador": "LEE",
+    "equipo": "LEE",
+    "stat": "corners",
+    "linea": 7.5,
+    "casa": "Kambi (Unibet)",
+    "suplente_oro": false,
+    "lado": "under",
+    "cuota": 1.27,
+    "p_modelo": 0.842,
+    "p": 0.764,
+    "ev": -0.03,
+    "media": 4.99,
+    "prom": 4.85,
+    "margen": 1.12,
+    "id": "2027-01-01-LEE-EVE",
+    "game": "LEE–EVE",
+    "fecha": "2027-01-01",
+    "hora": "15:00",
+    "estado": "perdido",
+    "real": 9,
+    "u": -1.0
+   }
+  ],
+  "todas": {
+   "n": 1,
+   "cuota": 1.27,
+   "p": 0.764,
+   "ev": -0.03,
+   "estado": "perdida",
+   "cuota_final": 1.27,
+   "u": -1.0
+  }
  }
 }
