@@ -44,8 +44,8 @@
     "jugador": "SUN-1285866",
     "nombre": "Habib Diarra",
     "motivo": "lesion",
-    "regreso": "Unspecified injury - 50% chance of playing",
-    "p_juega": 0.5
+    "regreso": "Unspecified injury - Unknown return date",
+    "p_juega": 0.0
    },
    {
     "jugador": "SUN-207236",
