@@ -22,17 +22,182 @@
   "clima": null
  },
  "alineaciones": {
-  "estado": null
+  "estado": "oficial",
+  "BOU": {
+   "titulares": [
+    "BOU-1067256",
+    "BOU-160447",
+    "BOU-1177358",
+    "BOU-1292092",
+    "BOU-979752",
+    "BOU-794253",
+    "BOU-562724",
+    "BOU-789630",
+    "BOU-1478295",
+    "BOU-1233655",
+    "BOU-1098096"
+   ],
+   "banco": [
+    "BOU-766062",
+    "BOU-1358655",
+    "BOU-959407",
+    "BOU-e243725",
+    "BOU-674014",
+    "BOU-1666977",
+    "BOU-1327406",
+    "BOU-1079557",
+    "BOU-729769"
+   ],
+   "formacion": "4-2-3-1",
+   "xy": {
+    "BOU-1067256": [
+     0.1,
+     0.5
+    ],
+    "BOU-160447": [
+     0.3,
+     0.5
+    ],
+    "BOU-1177358": [
+     0.3,
+     0.5
+    ],
+    "BOU-1292092": [
+     0.3,
+     0.5
+    ],
+    "BOU-979752": [
+     0.3,
+     0.5
+    ],
+    "BOU-794253": [
+     0.52,
+     0.5
+    ],
+    "BOU-562724": [
+     0.52,
+     0.5
+    ],
+    "BOU-789630": [
+     0.52,
+     0.5
+    ],
+    "BOU-1478295": [
+     0.52,
+     0.5
+    ],
+    "BOU-1233655": [
+     0.52,
+     0.5
+    ],
+    "BOU-1098096": [
+     0.87,
+     0.5
+    ]
+   },
+   "pos": {
+    "BOU-1067256": "POR",
+    "BOU-160447": "LI",
+    "BOU-1177358": "DFC",
+    "BOU-1292092": "DFC",
+    "BOU-979752": "LD",
+    "BOU-794253": "MCD",
+    "BOU-562724": "MCD",
+    "BOU-789630": "EI",
+    "BOU-1478295": "MCO",
+    "BOU-1233655": "ED",
+    "BOU-1098096": "DC"
+   }
+  },
+  "AVL": {
+   "titulares": [
+    "AVL-1053679",
+    "AVL-966021",
+    "AVL-792645",
+    "AVL-966026",
+    "AVL-258269",
+    "AVL-1174672",
+    "AVL-356406",
+    "AVL-1656860",
+    "AVL-610184",
+    "AVL-816325",
+    "AVL-1197347"
+   ],
+   "banco": [
+    "AVL-1051097",
+    "AVL-1520063",
+    "AVL-1340673",
+    "AVL-195782",
+    "AVL-215384",
+    "AVL-1593857",
+    "AVL-1607333",
+    "AVL-1729841",
+    "AVL-1714552"
+   ],
+   "formacion": "4-2-3-1",
+   "xy": {
+    "AVL-1053679": [
+     0.1,
+     0.5
+    ],
+    "AVL-966021": [
+     0.3,
+     0.5
+    ],
+    "AVL-792645": [
+     0.3,
+     0.5
+    ],
+    "AVL-966026": [
+     0.3,
+     0.5
+    ],
+    "AVL-258269": [
+     0.3,
+     0.5
+    ],
+    "AVL-1174672": [
+     0.52,
+     0.5
+    ],
+    "AVL-356406": [
+     0.52,
+     0.5
+    ],
+    "AVL-1656860": [
+     0.52,
+     0.5
+    ],
+    "AVL-610184": [
+     0.52,
+     0.5
+    ],
+    "AVL-816325": [
+     0.52,
+     0.5
+    ],
+    "AVL-1197347": [
+     0.87,
+     0.5
+    ]
+   },
+   "pos": {
+    "AVL-1053679": "POR",
+    "AVL-966021": "LI",
+    "AVL-792645": "DFC",
+    "AVL-966026": "DFC",
+    "AVL-258269": "LD",
+    "AVL-1174672": "MCD",
+    "AVL-356406": "MCD",
+    "AVL-1656860": "EI",
+    "AVL-610184": "MCO",
+    "AVL-816325": "ED",
+    "AVL-1197347": "DC"
+   }
+  }
  },
  "bajas": {
   "BOU": [
-   {
-    "jugador": "BOU-959407",
-    "nombre": "James Hill",
-    "motivo": "lesion",
-    "regreso": "Head injury - 75% chance of playing",
-    "p_juega": 0.75
-   },
    {
     "jugador": "BOU-1324871",
     "nombre": "Ben Gannon-Doak",
@@ -55,13 +220,6 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "BOU-1079557",
-    "nombre": "Amine Adli",
-    "motivo": "lesion",
-    "regreso": "Illness - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "BOU-1158512",
     "nombre": "Juanlu Sánchez",
     "motivo": "lesion",
@@ -76,13 +234,6 @@
     "motivo": "sancion",
     "regreso": "Suspended until 16 Jan",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "AVL-258269",
-    "nombre": "Victor Nilsson Lindelöf",
-    "motivo": "lesion",
-    "regreso": "Hamstring injury - 50% chance of playing",
-    "p_juega": 0.5
    },
    {
     "jugador": "AVL-1185748",
