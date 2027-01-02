@@ -2,7 +2,7 @@
  "liga": "Premier League",
  "temporada": "2026-27",
  "version": "futbol-0.2",
- "actualizado": "2027-01-02T11:34Z",
+ "actualizado": "2027-01-02T13:56Z",
  "ejemplo": false,
  "partidos": [
   {
@@ -2826,23 +2826,23 @@
    "arbitro": null,
    "1x2": [
     0.832,
-    0.125,
-    0.043
+    0.128,
+    0.04
    ],
-   "goles": 3.28,
-   "over25": 0.632,
-   "ambos": 0.42,
-   "corners": 8.7,
+   "goles": 3.29,
+   "over25": 0.633,
+   "ambos": 0.429,
+   "corners": 8.68,
    "amarillas": 5.05,
    "marcador": [
     "2-0",
-    0.141
+    0.136
    ],
    "n_picks": 4,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2027-01-02T11:32Z",
+   "cuotas_capturadas": "2027-01-02T13:53Z",
    "alineacion": {
     "ARS": "prevista (últimos 10)",
     "IPS": "prevista (últimos 10)"
@@ -2864,24 +2864,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.64,
-    0.223,
-    0.137
+    0.632,
+    0.222,
+    0.146
    ],
    "goles": 3.18,
-   "over25": 0.609,
-   "ambos": 0.596,
-   "corners": 11.59,
-   "amarillas": 4.23,
+   "over25": 0.608,
+   "ambos": 0.598,
+   "corners": 11.61,
+   "amarillas": 4.27,
    "marcador": [
     "2-1",
-    0.112
+    0.113
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T11:32Z",
+   "cuotas_capturadas": "2027-01-02T13:53Z",
    "alineacion": {
     "BRE": "prevista (últimos 10)",
     "CRY": "prevista (últimos 10)"
@@ -2903,24 +2903,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.77,
-    0.156,
-    0.075
+    0.78,
+    0.154,
+    0.066
    ],
-   "goles": 3.67,
-   "over25": 0.705,
-   "ambos": 0.58,
-   "corners": 11.78,
-   "amarillas": 3.42,
+   "goles": 3.73,
+   "over25": 0.711,
+   "ambos": 0.585,
+   "corners": 11.8,
+   "amarillas": 3.43,
    "marcador": [
     "2-1",
-    0.102
+    0.1
    ],
    "n_picks": 2,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2027-01-02T11:32Z",
+   "cuotas_capturadas": "2027-01-02T13:53Z",
    "alineacion": {
     "LIV": "prevista (últimos 10)",
     "COV": "prevista (últimos 10)"
@@ -2942,24 +2942,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.478,
-    0.316,
-    0.206
+    0.481,
+    0.307,
+    0.211
    ],
-   "goles": 2.19,
-   "over25": 0.373,
-   "ambos": 0.455,
-   "corners": 8.61,
-   "amarillas": 5.2,
+   "goles": 2.18,
+   "over25": 0.372,
+   "ambos": 0.452,
+   "corners": 8.64,
+   "amarillas": 5.17,
    "marcador": [
     "1-0",
-    0.153
+    0.158
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T11:32Z",
+   "cuotas_capturadas": "2027-01-02T13:53Z",
    "alineacion": {
     "NFO": "prevista (últimos 10)",
     "FUL": "prevista (últimos 10)"
@@ -2981,24 +2981,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.434,
-    0.334,
-    0.232
+    0.436,
+    0.327,
+    0.237
    ],
    "goles": 2.01,
-   "over25": 0.325,
-   "ambos": 0.422,
-   "corners": 8.77,
-   "amarillas": 4.84,
+   "over25": 0.327,
+   "ambos": 0.418,
+   "corners": 8.76,
+   "amarillas": 4.86,
    "marcador": [
     "1-0",
-    0.162
+    0.168
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T11:32Z",
+   "cuotas_capturadas": "2027-01-02T13:53Z",
    "alineacion": {
     "SUN": "prevista (últimos 10)",
     "HUL": "prevista (últimos 10)"
@@ -3020,24 +3020,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.417,
-    0.281,
-    0.302
+    0.413,
+    0.28,
+    0.308
    ],
-   "goles": 2.97,
-   "over25": 0.56,
-   "ambos": 0.63,
-   "corners": 12.51,
-   "amarillas": 4.6,
+   "goles": 3.0,
+   "over25": 0.569,
+   "ambos": 0.632,
+   "corners": 12.49,
+   "amarillas": 4.58,
    "marcador": [
     "1-1",
-    0.128
+    0.127
    ],
    "n_picks": 0,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T11:32Z",
+   "cuotas_capturadas": "2027-01-02T13:53Z",
    "alineacion": {
     "BOU": "prevista (últimos 10)",
     "AVL": "prevista (últimos 10)"
@@ -3076,7 +3076,7 @@
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T11:32Z",
+   "cuotas_capturadas": "2027-01-02T13:53Z",
    "alineacion": {
     "CHE": "prevista (últimos 10)",
     "NEW": "prevista (últimos 10)"
@@ -3098,24 +3098,24 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.552,
-    0.257,
-    0.19
+    0.551,
+    0.255,
+    0.194
    ],
-   "goles": 3.06,
-   "over25": 0.581,
-   "ambos": 0.612,
+   "goles": 3.01,
+   "over25": 0.573,
+   "ambos": 0.603,
    "corners": 10.08,
    "amarillas": 4.92,
    "marcador": [
     "1-1",
-    0.117
+    0.116
    ],
    "n_picks": 4,
    "picks_desde": null,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2027-01-02T11:32Z",
+   "cuotas_capturadas": "2027-01-02T13:53Z",
    "alineacion": {
     "MCI": "prevista (últimos 10)",
     "TOT": "prevista (últimos 10)"
@@ -3659,7 +3659,8 @@
      "por": "margen"
     }
    ],
-   "armado": "2027-01-02T11:34Z"
+   "armado": "2027-01-02T11:34Z",
+   "congelado": true
   },
   "2027-01-03": {
    "estilo": "proyeccion",
@@ -3678,12 +3679,12 @@
      "suplente_oro": false,
      "lado": "under",
      "cuota": 1.16,
-     "p_modelo": 0.952,
+     "p_modelo": 0.95,
      "p": 0.845,
      "ev": -0.02,
-     "media": 4.9,
+     "media": 4.91,
      "prom": 4.9,
-     "margen": 2.08,
+     "margen": 2.07,
      "id": "2027-01-03-MCI-TOT",
      "game": "MCI–TOT",
      "fecha": "2027-01-03",
@@ -3699,12 +3700,12 @@
      "suplente_oro": false,
      "lado": "under",
      "cuota": 1.21,
-     "p_modelo": 0.934,
+     "p_modelo": 0.932,
      "p": 0.812,
-     "ev": -0.017,
-     "media": 4.23,
+     "ev": -0.018,
+     "media": 4.21,
      "prom": 4.15,
-     "margen": 1.59,
+     "margen": 1.6,
      "id": "2027-01-03-MCI-TOT",
      "game": "MCI–TOT",
      "fecha": "2027-01-03",
@@ -3725,7 +3726,7 @@
      "por": "margen"
     }
    ],
-   "armado": "2027-01-02T11:34Z"
+   "armado": "2027-01-02T13:56Z"
   }
  }
 }
