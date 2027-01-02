@@ -22,7 +22,179 @@
   "clima": null
  },
  "alineaciones": {
-  "estado": null
+  "estado": "oficial",
+  "SUN": {
+   "titulares": [
+    "SUN-1125720",
+    "SUN-480253",
+    "SUN-602304",
+    "SUN-754126",
+    "SUN-1359649",
+    "SUN-1811265",
+    "SUN-600524",
+    "SUN-1067763",
+    "SUN-887703",
+    "SUN-1287010",
+    "SUN-1049999"
+   ],
+   "banco": [
+    "SUN-1690655",
+    "SUN-1186615",
+    "SUN-974268",
+    "SUN-1364069",
+    "SUN-1720859",
+    "SUN-e387460",
+    "SUN-277771",
+    "SUN-1327319",
+    "SUN-1123947"
+   ],
+   "formacion": "3-4-2-1",
+   "xy": {
+    "SUN-1125720": [
+     0.1,
+     0.5
+    ],
+    "SUN-480253": [
+     0.3,
+     0.5
+    ],
+    "SUN-602304": [
+     0.3,
+     0.35
+    ],
+    "SUN-754126": [
+     0.3,
+     0.65
+    ],
+    "SUN-1359649": [
+     0.52,
+     0.35
+    ],
+    "SUN-1811265": [
+     0.52,
+     0.65
+    ],
+    "SUN-600524": [
+     0.52,
+     0.12
+    ],
+    "SUN-1067763": [
+     0.52,
+     0.88
+    ],
+    "SUN-887703": [
+     0.87,
+     0.5
+    ],
+    "SUN-1287010": [
+     0.87,
+     0.35
+    ],
+    "SUN-1049999": [
+     0.87,
+     0.65
+    ]
+   },
+   "pos": {
+    "SUN-1125720": "POR",
+    "SUN-602304": "DFC",
+    "SUN-480253": "DFC",
+    "SUN-754126": "DFC",
+    "SUN-600524": "CAR",
+    "SUN-1359649": "MC",
+    "SUN-1811265": "MC",
+    "SUN-1067763": "CAR",
+    "SUN-1287010": "MCO",
+    "SUN-887703": "MCO",
+    "SUN-1049999": "DC"
+   }
+  },
+  "HUL": {
+   "titulares": [
+    "HUL-1072068",
+    "HUL-410836",
+    "HUL-295062",
+    "HUL-1686118",
+    "HUL-709148",
+    "HUL-1214915",
+    "HUL-807930",
+    "HUL-1137106",
+    "HUL-280507",
+    "HUL-812982",
+    "HUL-1180718"
+   ],
+   "banco": [
+    "HUL-575780",
+    "HUL-1377949",
+    "HUL-1231090",
+    "HUL-933635",
+    "HUL-1515977",
+    "HUL-e326187",
+    "HUL-288880",
+    "HUL-e308216",
+    "HUL-956161"
+   ],
+   "formacion": "5-3-2",
+   "xy": {
+    "HUL-1072068": [
+     0.1,
+     0.5
+    ],
+    "HUL-410836": [
+     0.3,
+     0.5
+    ],
+    "HUL-295062": [
+     0.3,
+     0.35
+    ],
+    "HUL-1686118": [
+     0.3,
+     0.65
+    ],
+    "HUL-709148": [
+     0.3,
+     0.12
+    ],
+    "HUL-1214915": [
+     0.3,
+     0.88
+    ],
+    "HUL-807930": [
+     0.52,
+     0.5
+    ],
+    "HUL-1137106": [
+     0.52,
+     0.35
+    ],
+    "HUL-280507": [
+     0.52,
+     0.65
+    ],
+    "HUL-812982": [
+     0.87,
+     0.35
+    ],
+    "HUL-1180718": [
+     0.87,
+     0.65
+    ]
+   },
+   "pos": {
+    "HUL-1072068": "POR",
+    "HUL-709148": "CAR",
+    "HUL-295062": "DFC",
+    "HUL-410836": "DFC",
+    "HUL-1686118": "DFC",
+    "HUL-1214915": "CAR",
+    "HUL-1137106": "MC",
+    "HUL-807930": "MC",
+    "HUL-280507": "MC",
+    "HUL-812982": "DC",
+    "HUL-1180718": "DC"
+   }
+  }
  },
  "bajas": {
   "SUN": [
@@ -32,13 +204,6 @@
     "motivo": "lesion",
     "regreso": "Illness - 75% chance of playing",
     "p_juega": 0.75
-   },
-   {
-    "jugador": "SUN-277771",
-    "nombre": "Thomas Meunier",
-    "motivo": "lesion",
-    "regreso": "Muscular injury - 50% chance of playing",
-    "p_juega": 0.5
    },
    {
     "jugador": "SUN-1285866",
@@ -53,20 +218,6 @@
     "motivo": "lesion",
     "regreso": "Calf injury - Unknown return date",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "SUN-1123947",
-    "nombre": "Romaine Mundle",
-    "motivo": "lesion",
-    "regreso": "Knee injury - 50% chance of playing",
-    "p_juega": 0.5
-   },
-   {
-    "jugador": "SUN-1327319",
-    "nombre": "Chris Rigg",
-    "motivo": "lesion",
-    "regreso": "Unspecified injury - 75% chance of playing",
-    "p_juega": 0.75
    },
    {
     "jugador": "SUN-1368654",

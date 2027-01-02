@@ -22,7 +22,179 @@
   "clima": null
  },
  "alineaciones": {
-  "estado": null
+  "estado": "oficial",
+  "LIV": {
+   "titulares": [
+    "LIV-319784",
+    "LIV-1473534",
+    "LIV-921253",
+    "LIV-1195281",
+    "LIV-966018",
+    "LIV-1152455",
+    "LIV-831489",
+    "LIV-846005",
+    "LIV-690107",
+    "LIV-1297165",
+    "LIV-1597668"
+   ],
+   "banco": [
+    "LIV-568571",
+    "LIV-1553105",
+    "LIV-1436258",
+    "LIV-1231075",
+    "LIV-948800",
+    "LIV-671529",
+    "LIV-784510",
+    "LIV-1609209",
+    "LIV-1364042"
+   ],
+   "formacion": "4-2-3-1",
+   "xy": {
+    "LIV-319784": [
+     0.1,
+     0.5
+    ],
+    "LIV-1473534": [
+     0.3,
+     0.35
+    ],
+    "LIV-921253": [
+     0.3,
+     0.65
+    ],
+    "LIV-1195281": [
+     0.3,
+     0.12
+    ],
+    "LIV-966018": [
+     0.3,
+     0.88
+    ],
+    "LIV-1152455": [
+     0.68,
+     0.5
+    ],
+    "LIV-831489": [
+     0.52,
+     0.12
+    ],
+    "LIV-846005": [
+     0.52,
+     0.88
+    ],
+    "LIV-690107": [
+     0.87,
+     0.5
+    ],
+    "LIV-1297165": [
+     0.68,
+     0.12
+    ],
+    "LIV-1597668": [
+     0.68,
+     0.88
+    ]
+   },
+   "pos": {
+    "LIV-319784": "POR",
+    "LIV-1195281": "LI",
+    "LIV-1473534": "DFC",
+    "LIV-921253": "DFC",
+    "LIV-966018": "LD",
+    "LIV-831489": "MCD",
+    "LIV-846005": "MCD",
+    "LIV-1297165": "EI",
+    "LIV-1152455": "MCO",
+    "LIV-1597668": "ED",
+    "LIV-690107": "DC"
+   }
+  },
+  "COV": {
+   "titulares": [
+    "COV-1187236",
+    "COV-1161885",
+    "COV-1613300",
+    "COV-1257648",
+    "COV-1615927",
+    "COV-845985",
+    "COV-e206172",
+    "COV-1074750",
+    "COV-776184",
+    "COV-1030830",
+    "COV-775355"
+   ],
+   "banco": [
+    "COV-e220474",
+    "COV-1524069",
+    "COV-863822",
+    "COV-478357",
+    "COV-711357",
+    "COV-955411",
+    "COV-189103",
+    "COV-1025603",
+    "COV-982284"
+   ],
+   "formacion": "3-4-2-1",
+   "xy": {
+    "COV-1187236": [
+     0.1,
+     0.5
+    ],
+    "COV-1161885": [
+     0.3,
+     0.5
+    ],
+    "COV-1613300": [
+     0.3,
+     0.35
+    ],
+    "COV-1257648": [
+     0.3,
+     0.65
+    ],
+    "COV-1615927": [
+     0.52,
+     0.35
+    ],
+    "COV-845985": [
+     0.52,
+     0.65
+    ],
+    "COV-e206172": [
+     0.52,
+     0.12
+    ],
+    "COV-1074750": [
+     0.52,
+     0.88
+    ],
+    "COV-776184": [
+     0.87,
+     0.5
+    ],
+    "COV-1030830": [
+     0.87,
+     0.35
+    ],
+    "COV-775355": [
+     0.87,
+     0.65
+    ]
+   },
+   "pos": {
+    "COV-1187236": "POR",
+    "COV-1613300": "DFC",
+    "COV-1161885": "DFC",
+    "COV-1257648": "DFC",
+    "COV-e206172": "CAR",
+    "COV-1615927": "MC",
+    "COV-845985": "MC",
+    "COV-1074750": "CAR",
+    "COV-1030830": "MCO",
+    "COV-776184": "MCO",
+    "COV-775355": "DC"
+   }
+  }
  },
  "bajas": {
   "LIV": [
@@ -39,13 +211,6 @@
     "motivo": "lesion",
     "regreso": "Knee injury - 25% chance of playing",
     "p_juega": 0.25
-   },
-   {
-    "jugador": "LIV-1195281",
-    "nombre": "Miloš Kerkez",
-    "motivo": "lesion",
-    "regreso": "Illness - 75% chance of playing",
-    "p_juega": 0.75
    },
    {
     "jugador": "LIV-1113690",
@@ -76,25 +241,11 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "LIV-1553105",
-    "nombre": "Víctor Muñoz",
-    "motivo": "lesion",
-    "regreso": "Illness - 75% chance of playing",
-    "p_juega": 0.75
-   },
-   {
     "jugador": "LIV-1197030",
     "nombre": "Hugo Ekitiké",
     "motivo": "lesion",
     "regreso": "Achilles injury - Unknown return date",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "LIV-1297165",
-    "nombre": "Bradley Barcola",
-    "motivo": "lesion",
-    "regreso": "Leg injury - 75% chance of playing",
-    "p_juega": 0.75
    }
   ],
   "COV": [
@@ -117,13 +268,6 @@
     "nombre": "Josh Eccles",
     "motivo": "lesion",
     "regreso": "Ankle injury - Unknown return date",
-    "p_juega": 0.0
-   },
-   {
-    "jugador": "COV-fpl193",
-    "nombre": "Haji Wright",
-    "motivo": "lesion",
-    "regreso": "Lack of match fitness - Unknown return date",
     "p_juega": 0.0
    },
    {
